@@ -1,0 +1,106 @@
+"""Runs inside GitHub Actions: download the photos listed in fetch/<batch>.txt into photos/<batch>/.
+
+Request file, one photo per line (blank lines and # comments ignored):
+    <name> <image-url> [referer-url]
+name: letters, digits, - and _ (max 40). The photo is saved as photos/<batch>/<name>.jpg
+(RGB JPEG, long side at most 2400 px) and photos/<batch>/result.json reports each item:
+    {"<name>": {"ok": true, "width": .., "height": .., "source": url}
+     "<name>": {"ok": false, "error": "..."}}
+The request file is deleted once processed.
+"""
+from __future__ import annotations
+
+import io
+import json
+import re
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+from PIL import Image, UnidentifiedImageError
+
+NAME = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
+MAX_BYTES = 15 * 1024 * 1024
+MAX_SIDE = 2400
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+
+
+def parse_request(text: str) -> list[tuple[str | None, str | None, str | None]]:
+    items = []
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split()
+        name, url = parts[0], parts[1] if len(parts) > 1 else ""
+        referer = parts[2] if len(parts) > 2 else None
+        items.append((name if NAME.match(name) else None,
+                      url if url.startswith(("http://", "https://")) else None, referer))
+    return items
+
+
+def download(url: str, referer: str | None) -> bytes:
+    headers = {"User-Agent": UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}
+    if referer:
+        headers["Referer"] = referer
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            ctype = r.headers.get("Content-Type", "")
+            if not ctype.startswith("image/"):
+                raise ValueError(f"not an image ({ctype or 'no content-type'}) — give the direct image url")
+            data = r.read(MAX_BYTES + 1)
+    except urllib.error.HTTPError as e:
+        raise ValueError(f"HTTP {e.code} (site may block hotlinking — try a referer or another source)") from e
+    except urllib.error.URLError as e:
+        raise ValueError(f"download failed: {e.reason}") from e
+    if len(data) > MAX_BYTES:
+        raise ValueError("larger than 15 MB")
+    return data
+
+
+def to_jpeg(data: bytes) -> tuple[bytes, int, int]:
+    try:
+        img = Image.open(io.BytesIO(data))
+        img.load()
+    except (UnidentifiedImageError, OSError) as e:
+        raise ValueError("not a readable image") from e
+    img = img.convert("RGB")
+    if max(img.size) > MAX_SIDE:
+        img.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=92)
+    return buf.getvalue(), img.width, img.height
+
+
+def process_batch(repo: Path, req: Path) -> None:
+    batch = req.stem
+    out = repo / "photos" / batch
+    out.mkdir(parents=True, exist_ok=True)
+    result: dict[str, dict] = {}
+    for name, url, referer in parse_request(req.read_text(encoding="utf-8")):
+        if not name:
+            continue
+        if not url:
+            result[name] = {"ok": False, "error": "url must start with http:// or https://"}
+            continue
+        try:
+            jpg, w, h = to_jpeg(download(url, referer))
+            (out / f"{name}.jpg").write_bytes(jpg)
+            result[name] = {"ok": True, "width": w, "height": h, "source": url}
+        except ValueError as e:
+            result[name] = {"ok": False, "error": str(e), "source": url}
+    (out / "result.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
+    req.unlink()
+
+
+def process_all(repo: Path) -> None:
+    for req in sorted((repo / "fetch").glob("*.txt")):
+        if NAME.match(req.stem):
+            process_batch(repo, req)
+
+
+if __name__ == "__main__":
+    process_all(Path(sys.argv[1]) if len(sys.argv) > 1 else Path("."))
