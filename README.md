@@ -10,6 +10,7 @@
 | `music/warm/` | 温和的纯音乐，例如钢琴、木吉他，一般新闻用 |
 | `music/calm/` | 低沉安静的纯音乐，用于水灾、意外等沉重题材 |
 | `fetch/`、`photos/日期-批次/` | 新闻照片自动下载（见下方） |
+| `publish/`、`published/` | 直接发到 FB 和 IG（见下方） |
 | `tools/` | Claude 用的小工具（见下方） |
 | `test/` | 测试文件 |
 
@@ -23,6 +24,19 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 
 这个仓库是公开的，GitHub Actions 不收费。
 
+## 直接发到 FB 和 IG（自己的 Meta App）
+
+不经过 Buffer，帖子上就不会显示「Buffer」。做法跟照片下载一样：
+
+1. Claude 执行 `python3 tools/publish.py 批次名 job.json`，把要发的贴文写进 `publish/批次名.json` 并推送。
+2. 推送会触发 `.github/workflows/publish.yml`：GitHub 的机器用仓库密钥 `META_PAGE_TOKEN` 调用 Meta Graph API 发布，结果写进 `published/批次名.json`。
+3. 已经发成功的项目，同一个批次再跑也不会重发。
+
+`META_PAGE_TOKEN` 是主页的永久 Page Token，只放在仓库 Settings → Secrets and variables → Actions，不要贴进聊天或任何文件。
+测试 Token：`python3 tools/publish.py check-日期 --check`（不发任何东西）。
+
+`PRIVACY.md` 是 Meta App 上线时要填的隐私政策网址。
+
 ## 工具
 
 | 工具 | 用途 |
@@ -30,6 +44,8 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 | `tools/fetch_photos.py` | 请 GitHub 代为下载新闻照片（工作区用） |
 | `tools/fetch_worker.py` | GitHub Actions 里实际下载照片的程序 |
 | `tools/mix_music.py` | 把 `music/` 里的背景音乐混进无声的 Reels |
+| `tools/publish.py` | 请 GitHub 代为发布到 FB 主页和 IG（工作区用） |
+| `tools/publish_worker.py` | GitHub Actions 里实际调用 Meta API 的程序 |
 | `tools/story_image.py` | 把图卡做成 1080×1920 的快拍图（模糊照片当背景） |
 
 测试：`python3 -m pytest -q tools/`
