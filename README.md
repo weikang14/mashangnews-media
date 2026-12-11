@@ -1,12 +1,12 @@
 # 马上知 MaShang News · 素材仓库
 
-马上知用的公开素材仓库：Claude 把做好的图卡和 Reels 推到这里，再把文件链接交给 Buffer 发到 Facebook 和 Instagram。仓库必须保持**公开**，Buffer 才抓得到文件。
+马上知用的公开素材仓库：Claude 把做好的图卡和 Reels 推到这里，再由这个仓库的 GitHub 发布任务用自己的 Meta App（MASHANGNEWS）发到 Facebook 和 Instagram（2026-12-11 起取代 Buffer）。仓库必须保持**公开**，Instagram 才抓得到文件。
 
 ## 文件夹
 
 | 文件夹 | 放什么 |
 |---|---|
-| `posts/日期/` | 每一轮做好的图卡、快拍图、Reels。Buffer 抓过之后就可以清掉 |
+| `posts/日期/` | 每一轮做好的图卡、快拍图、Reels。发出后 3 天就可以清掉 |
 | `music/warm/` | 温和的纯音乐，例如钢琴、木吉他，一般新闻用 |
 | `music/calm/` | 低沉安静的纯音乐，用于水灾、意外等沉重题材 |
 | `fetch/`、`photos/日期-批次/` | 新闻照片自动下载（见下方） |
@@ -31,6 +31,24 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 1. Claude 执行 `python3 tools/publish.py 批次名 job.json`，把要发的贴文写进 `publish/批次名.json` 并推送。
 2. 推送会触发 `.github/workflows/publish.yml`：GitHub 的机器用仓库密钥 `META_PAGE_TOKEN` 调用 Meta Graph API 发布，结果写进 `published/批次名.json`。
 3. 已经发成功的项目，同一个批次再跑也不会重发。
+4. Instagram 有时发布时回错误（例如 2207051「限制特定活动」），但帖子其实已经发出。发布程序会再确认一次，已经发出就记为成功，不会重发。
+
+清单格式（每一项一个帖子，`target` 是 `fb` 或 `ig`，`type` 是 `post`、`story` 或 `reel`）：
+
+```json
+{"ai": true, "items": [
+  {"name": "短名-fb-post",  "target": "fb", "type": "post",  "file": "posts/日期/短名/card.jpg",  "text": "全文"},
+  {"name": "短名-ig-post",  "target": "ig", "type": "post",  "file": "posts/日期/短名/card.jpg",  "text": "全文"},
+  {"name": "短名-ig-story", "target": "ig", "type": "story", "file": "posts/日期/短名/story.jpg"},
+  {"name": "短名-ig-reel",  "target": "ig", "type": "reel",  "file": "posts/日期/短名/reel.mp4", "text": "文案", "thumb_offset_ms": 4800},
+  {"name": "短名-fb-reel",  "target": "fb", "type": "reel",  "file": "posts/日期/短名/reel.mp4", "text": "文案"},
+  {"name": "短名-fb-story", "target": "fb", "type": "story", "file": "posts/日期/短名/story.jpg"}
+]}
+```
+
+`"ai": true` 会给 IG 图文、IG 快拍、IG Reels 和 FB Reels 打开 AI 标签。FB 图文的 API 没有这个选项，要在 FB 网页上编辑帖子补开。
+
+**Meta App 设置（已完成，留作记录）**：App「MASHANGNEWS」，两个用例「管理公共主页的所有事务」「管理 Instagram 上的消息和内容」，已切到正式模式（开发模式发的帖只有自己看得到）。Token 要重拿时：Graph API Explorer 选这个 App → 勾 `pages_show_list`、`pages_read_engagement`、`pages_manage_posts`、`instagram_basic`、`instagram_content_publish`、`business_management` → Generate → Access Token 调试工具「Extend Access Token」→ 用延长后的 Token 查 `<主页ID>?fields=name,access_token`，得到永不过期的主页 Token → 存进 `META_PAGE_TOKEN`。
 
 `META_PAGE_TOKEN` 是主页的永久 Page Token，只放在仓库 Settings → Secrets and variables → Actions，不要贴进聊天或任何文件。
 测试 Token：`python3 tools/publish.py check-日期 --check`（不发任何东西）。
@@ -59,5 +77,5 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
   - 来源不明的「免版权音乐」。
 - **怎么选**：纯音乐、没有人声歌词，温馨轻柔，不要新闻感的配乐。
 - **数量**：`warm` 放 3–5 首、`calm` 放 2–3 首。每首 30 秒以上较好，太短的会自动循环播放。
-- **格式和档名**：mp3 或 m4a 都可以。档名用英文和数字，例如 `warm-piano-01.mp3`。
+- **格式和档名**：mp3、m4a 或 mp4 都可以。档名用英文和数字，例如 `warm-piano-01.mp3`。
 - **上传方法**：在 GitHub 网页打开 `music/warm` 或 `music/calm` 文件夹，按 Add file → Upload files 上传。
