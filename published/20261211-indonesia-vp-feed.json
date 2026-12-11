@@ -1,0 +1,18 @@
+{
+  "indonesia-vp-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122114754237558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122114754237558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "indonesia-vp-ig-post": {
+    "ok": false,
+    "error": "我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "indonesia-vp-ig-story": {
+    "ok": true,
+    "id": "18105825521179577",
+    "url": "https://www.instagram.com/stories/mashangnews/4049827069671791738"
+  }
+}
