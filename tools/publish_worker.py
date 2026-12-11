@@ -86,7 +86,12 @@ def fb_post(page: str, path: Path, text: str, ai: bool) -> dict:
         r = call("POST", f"{page}/photos", data={"message": text, "published": "true"},
                  files={"source": (path.name, f, "image/jpeg")})
     pid = r.get("post_id") or r["id"]
-    return {"id": pid, "url": f"https://www.facebook.com/{pid}",
+    try:  # which app Meta records as the post's source (shown as "via ..." where FB shows it)
+        info = call("GET", pid, params={"fields": "permalink_url,application"})
+    except MetaError:
+        info = {}
+    return {"id": pid, "url": info.get("permalink_url") or f"https://www.facebook.com/{pid}",
+            "app": (info.get("application") or {}).get("name", ""),
             "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开" if ai else ""}
 
 
