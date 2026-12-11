@@ -16,7 +16,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-AUDIO_EXT = {".mp3", ".m4a", ".wav", ".aac", ".ogg"}
+AUDIO_EXT = {".mp3", ".m4a", ".mp4", ".wav", ".aac", ".ogg"}  # .mp4: audio tracks exported as mp4
 
 
 def _tracks(folder: Path) -> list[Path]:
