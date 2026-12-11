@@ -7,8 +7,9 @@
     "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
   },
   "ecrl-launch-ig-post": {
-    "ok": false,
-    "error": "我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+    "ok": true,
+    "url": "https://www.instagram.com/p/Dgz9aQdmnbJ/",
+    "note": "API 回 403 code 4/2207051，但 --check 显示帖子已在 2026-12-11T14:37:17Z 发出；标记为已发，避免重跑时重复"
   },
   "ecrl-launch-ig-story": {
     "ok": true,
