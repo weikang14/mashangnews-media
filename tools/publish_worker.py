@@ -180,6 +180,14 @@ def check() -> dict:
         out["debug_token"] = str(e)
     if ig:
         try:
+            media = call("GET", f"{ig}/media", params={"fields": "id,caption,timestamp,permalink,media_product_type",
+                                                       "limit": "6"}).get("data", [])
+            out["ig_recent"] = [{"id": m["id"], "time": m.get("timestamp", ""), "type": m.get("media_product_type", ""),
+                                 "url": m.get("permalink", ""), "first_line": (m.get("caption") or "").split("\n")[0][:60]}
+                                for m in media]
+        except MetaError as e:
+            out["ig_recent"] = str(e)
+        try:
             out["ig_quota"] = call("GET", f"{ig}/content_publishing_limit",
                                    params={"fields": "quota_usage,config"}).get("data", [])
         except MetaError as e:
