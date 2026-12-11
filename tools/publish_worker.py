@@ -141,7 +141,18 @@ def ig_publish(ig: str, params: dict, wait_s: int) -> dict:
         time.sleep(10)
     if status != "FINISHED":
         raise MetaError(f"IG container still {status or 'unknown'} after {wait_s}s, not published")
-    mid = call("POST", f"{ig}/media_publish", data={"creation_id": c})["id"]
+    try:
+        mid = call("POST", f"{ig}/media_publish", data={"creation_id": c})["id"]
+    except MetaError as err:
+        # IG sometimes answers media_publish with an error (e.g. 2207051) yet publishes anyway.
+        # Never report such a post as failed, or a re-run would post it twice.
+        time.sleep(20)
+        if call("GET", c, params={"fields": "status_code"}).get("status_code") != "PUBLISHED":
+            raise
+        recent = call("GET", f"{ig}/media", params={"fields": "id,permalink", "limit": "1"}).get("data", [])
+        r = {"id": recent[0]["id"] if recent else c, "url": recent[0].get("permalink", "") if recent else "",
+             "note": f"published although media_publish answered: {err}"}
+        return r
     try:
         url = call("GET", mid, params={"fields": "permalink"}).get("permalink", "")
     except MetaError:

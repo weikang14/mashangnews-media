@@ -7,8 +7,10 @@
     "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
   },
   "indonesia-vp-ig-post": {
-    "ok": false,
-    "error": "我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+    "ok": true,
+    "id": "18488809060113353",
+    "url": "https://www.instagram.com/p/Dgz4C5_DBsr/",
+    "note": "media_publish answered 403 code 4/2207051, but the post was published (verified 2026-12-11 via IG media list)"
   },
   "indonesia-vp-ig-story": {
     "ok": true,
