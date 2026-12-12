@@ -1,0 +1,13 @@
+{
+ "mohbldg": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/12/379300.webp"
+ },
+ "clinic": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e7bd91e4bca0e7a781e4babae8af8ae68980e68b92e694b6e591bce590b8e59bb0e99abee682a3e88085-e58dabe983a8efbc9ae9a1bbe58588e680a5e69591-e4b88d-1-aspect-ratio-1600-900.jpg"
+ }
+}
