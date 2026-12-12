@@ -1,0 +1,26 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "clinic-emergency-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261212/clinic-emergency/reel.mp4",
+      "text": "【网传私人诊所拒收呼吸困难患者 卫部：须先急救再转诊】\n\n卫生部说，根据第586号法令，私人诊所必须按本身设施和能力先为紧急患者急救，不能没处理就拒收；超出能力就要安全转诊。卫部正调查网传事件，之后再决定是否采取行动。\n\n#卫生部 #私人诊所 #急救 #大马 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "clinic-emergency-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261212/clinic-emergency/reel.mp4",
+      "text": "【网传私人诊所拒收呼吸困难患者 卫部：须先急救再转诊】\n\n卫生部说，根据第586号法令，私人诊所必须按本身设施和能力先为紧急患者急救，不能没处理就拒收；超出能力就要安全转诊。卫部正调查网传事件，之后再决定是否采取行动。\n\n#卫生部 #私人诊所 #急救 #大马 #马上知"
+    },
+    {
+      "name": "clinic-emergency-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261212/clinic-emergency/story.jpg"
+    }
+  ]
+}
