@@ -1,0 +1,29 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "taiping-scam-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261212/taiping-scam/story.jpg"
+    },
+    {
+      "name": "serbia-blast-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261212/serbia-blast/story.jpg"
+    },
+    {
+      "name": "indo-repatriate-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261212/indo-repatriate/story.jpg"
+    },
+    {
+      "name": "sarawak-result-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261212/sarawak-result/story.jpg"
+    }
+  ]
+}
