@@ -1,0 +1,18 @@
+{
+  "kk-temple-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122114969079558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122114969079558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "kk-temple-ig-post": {
+    "ok": false,
+    "error": "我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "kk-temple-ig-story": {
+    "ok": true,
+    "id": "17893140882621901",
+    "url": "https://www.instagram.com/stories/mashangnews/4050214304393907996"
+  }
+}
