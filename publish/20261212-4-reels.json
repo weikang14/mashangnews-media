@@ -1,0 +1,18 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "lalamove-scam-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261212/lalamove-scam/reel.mp4",
+      "text": "【网传】有人冒充Lalamove司机讨20令吉“添油钱” 网民转账后才知受骗\n\n八打灵再也一名网民用 Lalamove 叫车运送榴梿，有人通过 WhatsApp 自称司机，说车子快没油，要事主扫码先转20令吉。真正的司机上门取货后，事主才知道受骗。费用尽量在 App 里付，怀疑被骗可拨打 997。\n\n完整内文请到主页帖子看\n\n#Lalamove #防骗提醒 #诈骗 #八打灵再也 #马上知"
+    },
+    {
+      "name": "lalamove-scam-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261212/lalamove-scam/story.jpg"
+    }
+  ]
+}
