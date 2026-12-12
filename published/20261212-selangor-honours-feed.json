@@ -1,0 +1,18 @@
+{
+  "selangor-honours-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122114972145558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122114972145558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "selangor-honours-ig-post": {
+    "ok": false,
+    "error": "An unexpected error has occurred. Please retry your request later. (HTTP 500, code 2/None)"
+  },
+  "selangor-honours-ig-story": {
+    "ok": true,
+    "id": "17930452713439303",
+    "url": "https://www.instagram.com/stories/mashangnews/4050221538350996588"
+  }
+}
