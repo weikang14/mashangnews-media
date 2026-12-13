@@ -1,0 +1,18 @@
+{
+ "sjk": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261213-my-10-SJK.jpg"
+ },
+ "sjk2": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261213-my-10-SJK-GN261213LCY01.jpg"
+ },
+ "tiger": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/13/379545.webp"
+ }
+}
