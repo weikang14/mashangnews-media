@@ -19,6 +19,7 @@ or {"check": true} to only test the token.
 Result published/<batch>.json, written after every item so a crash never causes a re-post:
     {"<name>": {"ok": true, "id": "...", "url": "..."} | {"ok": false, "error": "..."}}
 Items already ok in an earlier result are skipped. The job file is deleted once processed.
+IG feed posts and IG Reels are always published first in a batch, before the FB twins (see ig_first).
 """
 from __future__ import annotations
 
@@ -27,6 +28,7 @@ import os
 import re
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -35,6 +37,7 @@ API = os.environ.get("META_API_VERSION", "v26.0")
 GRAPH = f"https://graph.facebook.com/{API}"
 NAME = re.compile(r"^[A-Za-z0-9_-]{1,60}$")
 TOKEN = os.environ.get("META_PAGE_TOKEN", "")
+CONFIRM_TRIES, CONFIRM_WAIT_S = 6, 30  # after a media_publish error, check for 3 min whether it went live
 
 
 def scrub(s: str) -> str:
@@ -128,6 +131,44 @@ def fb_reel(page: str, path: Path, text: str, ai: bool) -> dict:
 
 # ---------- Instagram ----------
 
+def _first_line(text: str) -> str:
+    return (text or "").strip().split("\n")[0].strip()
+
+
+def _ts(value: str) -> float:
+    try:
+        return datetime.strptime(value, "%Y-%m-%dT%H:%M:%S%z").timestamp()
+    except (TypeError, ValueError):
+        return 0.0
+
+
+def ig_confirm(ig: str, container: str, caption: str, started: float) -> dict | None:
+    """After media_publish answered with an error, look for up to CONFIRM_TRIES x CONFIRM_WAIT_S
+    seconds whether the post went live anyway (IG often does this with 2207051).
+    Live = the container reads PUBLISHED, or a post published since `started` carries the same first caption line."""
+    first = _first_line(caption)
+    for _ in range(CONFIRM_TRIES):
+        time.sleep(CONFIRM_WAIT_S)
+        try:
+            status = call("GET", container, params={"fields": "status_code"}).get("status_code", "")
+        except MetaError:
+            status = ""
+        try:
+            recent = call("GET", f"{ig}/media", params={"fields": "id,permalink,timestamp,caption",
+                                                       "limit": "10"}).get("data", [])
+        except MetaError:
+            recent = []
+        for m in recent:
+            new_enough = _ts(m.get("timestamp", "")) >= started - 120
+            if new_enough and first and _first_line(m.get("caption", "")) == first:
+                return {"id": m["id"], "url": m.get("permalink", "")}
+        if status == "PUBLISHED":
+            fresh = [m for m in recent if _ts(m.get("timestamp", "")) >= started - 120]
+            m = fresh[0] if fresh else {}
+            return {"id": m.get("id", container), "url": m.get("permalink", "")}
+    return None
+
+
 def ig_publish(ig: str, params: dict, wait_s: int) -> dict:
     c = call("POST", f"{ig}/media", data=params)["id"]
     status = ""
@@ -141,18 +182,16 @@ def ig_publish(ig: str, params: dict, wait_s: int) -> dict:
         time.sleep(10)
     if status != "FINISHED":
         raise MetaError(f"IG container still {status or 'unknown'} after {wait_s}s, not published")
+    started = time.time()
     try:
         mid = call("POST", f"{ig}/media_publish", data={"creation_id": c})["id"]
     except MetaError as err:
-        # IG sometimes answers media_publish with an error (e.g. 2207051) yet publishes anyway.
-        # Never report such a post as failed, or a re-run would post it twice.
-        time.sleep(20)
-        if call("GET", c, params={"fields": "status_code"}).get("status_code") != "PUBLISHED":
-            raise
-        recent = call("GET", f"{ig}/media", params={"fields": "id,permalink", "limit": "1"}).get("data", [])
-        r = {"id": recent[0]["id"] if recent else c, "url": recent[0].get("permalink", "") if recent else "",
-             "note": f"published although media_publish answered: {err}"}
-        return r
+        # IG often answers media_publish with an error (e.g. 2207051) yet publishes anyway, sometimes
+        # only a minute or two later. Never report such a post as failed, or a re-run would post it twice.
+        found = ig_confirm(ig, c, params.get("caption", ""), started)
+        if not found:
+            raise MetaError(f"{err}; not live after {CONFIRM_TRIES * CONFIRM_WAIT_S}s of checking") from None
+        return {**found, "note": f"published although media_publish answered: {err}"}
     try:
         url = call("GET", mid, params={"fields": "permalink"}).get("permalink", "")
     except MetaError:
@@ -177,6 +216,16 @@ def ig_item(ig: str, it: dict, ai: bool) -> dict:
 
 
 # ---------- driver ----------
+
+def ig_first(items: list) -> list:
+    """IG feed posts and Reels go before everything else in the batch, so IG never gets an image and
+    caption the same Page posted to Facebook seconds earlier (every IG feed post sent after its FB twin
+    was answered with 2207051; IG Reels, always sent first, never were). Order is otherwise kept."""
+    def key(it):
+        return 0 if isinstance(it, dict) and it.get("target") == "ig" and it.get("type") in ("post", "reel") else 1
+    return sorted(items, key=key)
+
+
 
 def check() -> dict:
     page, ig, name = ids()
@@ -231,7 +280,7 @@ def run_job(repo: Path, job: dict, result_path: Path) -> None:
         save()
         return
     ai = bool(job.get("ai", True))
-    for it in job.get("items", []):
+    for it in ig_first(job.get("items", [])):
         name = it.get("name", "")
         if not NAME.match(name):
             result[f"bad-name-{len(result)}"] = {"ok": False, "error": f"bad name {name!r}"}

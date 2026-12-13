@@ -96,3 +96,66 @@ def test_error_is_scrubbed_and_others_continue(tmp_path, monkeypatch):
     assert not res["z"]["ok"] and "not found" in res["z"]["error"]
     assert res["d"]["ok"]
     assert "SECRET" not in txt
+
+
+def ig_fake(calls, live_after=None, caption_first="【标题】"):
+    """media_publish always errors with 2207051; the post shows up in the media list from the
+    `live_after`-th list call on (None = never)."""
+    seen = {"lists": 0}
+    base = fake(calls)
+
+    def req(method, url, data=None, params=None, files=None, headers=None, timeout=None):
+        if url.endswith("media_publish"):
+            calls.append((method, url, dict(data or {}), dict(params or {}), headers))
+            return Resp({"error": {"message": "我们对特定活动进行限制", "code": 4, "error_subcode": 2207051}}, 403)
+        if method == "GET" and url.endswith("IG/media"):
+            calls.append((method, url, None, dict(params or {}), headers))
+            seen["lists"] += 1
+            data_ = []
+            if live_after is not None and seen["lists"] >= live_after:
+                data_ = [{"id": "LIVE", "permalink": "https://instagram.com/p/live",
+                          "timestamp": pw.datetime.now(pw.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000"),
+                          "caption": caption_first + "\n正文"}]
+            data_.append({"id": "OLD", "permalink": "https://instagram.com/p/old",
+                          "timestamp": "2026-01-01T00:00:00+0000", "caption": caption_first + "\n旧帖"})
+            return Resp({"data": data_})
+        return base(method, url, data=data, params=params, files=files, headers=headers, timeout=timeout)
+    return req
+
+
+IG_POST = {"name": "p", "target": "ig", "type": "post", "file": "posts/card.jpg", "text": "【标题】\n正文"}
+
+
+def test_ig_error_but_live_later_counts_as_published(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch, [IG_POST])
+    calls = []
+    monkeypatch.setattr(pw.requests, "request", ig_fake(calls, live_after=3))
+    pw.sys.argv = ["x", str(tmp_path)]
+    pw.main()
+    res = json.loads((tmp_path / "published" / "b1.json").read_text())
+    assert res["p"]["ok"] and res["p"]["id"] == "LIVE", res
+    assert "2207051" in res["p"]["note"]
+    assert len([c for c in calls if c[1].endswith("media_publish")]) == 1  # never re-published
+
+
+def test_ig_error_never_live_is_failed_after_checking(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch, [IG_POST])
+    calls = []
+    monkeypatch.setattr(pw.requests, "request", ig_fake(calls, live_after=None))
+    pw.sys.argv = ["x", str(tmp_path)]
+    pw.main()
+    res = json.loads((tmp_path / "published" / "b1.json").read_text())
+    assert not res["p"]["ok"] and "not live after 180s" in res["p"]["error"], res
+    assert len([c for c in calls if c[0] == "GET" and c[1].endswith("IG/media")]) == pw.CONFIRM_TRIES
+
+
+def test_ig_feed_and_reels_go_before_fb(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch, ALL)
+    calls = []
+    monkeypatch.setattr(pw.requests, "request", fake(calls))
+    pw.sys.argv = ["x", str(tmp_path)]
+    pw.main()
+    posts = [c for c in calls if c[0] == "POST"]
+    first_fb = next(i for i, c in enumerate(posts) if "PAGE/" in c[1])
+    ig_feed = [i for i, c in enumerate(posts) if c[1].endswith("IG/media") and c[2].get("media_type") in (None, "REELS")]
+    assert ig_feed and max(ig_feed) < first_fb
