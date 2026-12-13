@@ -1,0 +1,24 @@
+{
+  "soul-concert-ig-post": {
+    "ok": true,
+    "id": "17889172548625857",
+    "url": "https://www.instagram.com/p/Dg4-Dj2IJpV/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "soul-concert-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122115521739558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122115521739558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "soul-concert-ig-story": {
+    "ok": true,
+    "id": "18343100164260709",
+    "url": "https://www.instagram.com/stories/mashangnews/4051261176063606334"
+  },
+  "soul-concert-fb-story": {
+    "ok": true,
+    "id": "1497903729193991"
+  }
+}
