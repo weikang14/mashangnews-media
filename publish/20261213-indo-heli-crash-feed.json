@@ -1,0 +1,31 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "indo-heli-crash-fb-post",
+      "target": "fb",
+      "type": "post",
+      "file": "posts/20261213/indo-heli-crash/card.jpg",
+      "text": "【印尼陆军直升机西爪哇坠毁 2人罹难】\n\n印尼一架陆军直升机今天（13日）当地时间下午约1时05分，在西爪哇万隆县（Bandung）Ciwidey 一带坠毁，两名陆军人员罹难，另一人被送院。当地媒体报道，坠机地点在 Rancabali 区 Patenggang 村。\n\n初步资料显示，失事的是一架 Bell-412EP 直升机，编号 HA-5176，当时正在支援军事训练。\n\n印尼国营通讯社安塔拉（Antara）引述当地警方说，机上相信有7人，但军方还没证实这个数字，正在核对飞行名单，确认机上人数和有没有平民。\n\n印尼陆军新闻处主任 Donny Pramono 准将说，失事原因还没确定，之后会公布搜救和调查进展，并向罹难者家属致哀。西里旺宜（Siliwangi）军区发言人说，目前首要任务是疏散伤者和看守残骸。\n\n最新的伤亡人数和调查结果，以印尼官方公布为准。\n\n小编：愿罹难者安息，也希望伤者早日康复。调查结果出来后，希望能找出原因，避免类似意外再发生。你对这次事故有什么想法？\n\n资料图：Antara（The Star）\n#印尼 #直升机 #西爪哇 #邻国新闻 #马上知"
+    },
+    {
+      "name": "indo-heli-crash-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261213/indo-heli-crash/card.jpg",
+      "text": "【印尼陆军直升机西爪哇坠毁 2人罹难】\n\n印尼一架陆军直升机今天（13日）当地时间下午约1时05分，在西爪哇万隆县（Bandung）Ciwidey 一带坠毁，两名陆军人员罹难，另一人被送院。当地媒体报道，坠机地点在 Rancabali 区 Patenggang 村。\n\n初步资料显示，失事的是一架 Bell-412EP 直升机，编号 HA-5176，当时正在支援军事训练。\n\n印尼国营通讯社安塔拉（Antara）引述当地警方说，机上相信有7人，但军方还没证实这个数字，正在核对飞行名单，确认机上人数和有没有平民。\n\n印尼陆军新闻处主任 Donny Pramono 准将说，失事原因还没确定，之后会公布搜救和调查进展，并向罹难者家属致哀。西里旺宜（Siliwangi）军区发言人说，目前首要任务是疏散伤者和看守残骸。\n\n最新的伤亡人数和调查结果，以印尼官方公布为准。\n\n小编：愿罹难者安息，也希望伤者早日康复。调查结果出来后，希望能找出原因，避免类似意外再发生。你对这次事故有什么想法？\n\n资料图：Antara（The Star）\n#印尼 #直升机 #西爪哇 #邻国新闻 #马上知"
+    },
+    {
+      "name": "indo-heli-crash-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261213/indo-heli-crash/story.jpg"
+    },
+    {
+      "name": "indo-heli-crash-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261213/indo-heli-crash/story.jpg"
+    }
+  ]
+}
