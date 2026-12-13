@@ -1,0 +1,14 @@
+{
+ "pcprice": {
+  "ok": true,
+  "width": 1600,
+  "height": 1200,
+  "source": "https://images.unsplash.com/photo-1676554565685-3aeb5d7ad1b7?w=1600"
+ },
+ "bangla": {
+  "ok": true,
+  "width": 1600,
+  "height": 900,
+  "source": "https://images.unsplash.com/photo-1608958435020-e8a7109ba809?w=1600"
+ }
+}
