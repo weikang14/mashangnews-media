@@ -1,0 +1,25 @@
+{
+ "sia": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e58db3e697b6e59bbde99985efbc88e58faae4be9be7bd91efbc89e79691e58ea8e688bfe59296e595a1e69cbae58692e7839f-e696b0e888aae5aea2e69cba-aspect-ratio-1600-900.jpg"
+ },
+ "troopy": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/12/379365.webp"
+ },
+ "bts": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/12/379452.webp"
+ },
+ "bts2": {
+  "ok": true,
+  "width": 898,
+  "height": 472,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261212/col290.png/fe1b31c6fbcd8a1d9a9e5abec02e25ae.png"
+ }
+}
