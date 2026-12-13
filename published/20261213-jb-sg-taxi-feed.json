@@ -1,0 +1,24 @@
+{
+  "jb-sg-taxi-ig-post": {
+    "ok": true,
+    "id": "18103601522400015",
+    "url": "https://www.instagram.com/p/Dg4N9nejP8p/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "jb-sg-taxi-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122115378411558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122115378411558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "jb-sg-taxi-ig-story": {
+    "ok": true,
+    "id": "18279447754309969",
+    "url": "https://www.instagram.com/stories/mashangnews/4051049646626262249"
+  },
+  "jb-sg-taxi-fb-story": {
+    "ok": true,
+    "id": "1022781520284901"
+  }
+}
