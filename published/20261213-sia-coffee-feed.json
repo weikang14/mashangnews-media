@@ -1,0 +1,18 @@
+{
+  "sia-coffee-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122115324441558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122115324441558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "sia-coffee-ig-story": {
+    "ok": true,
+    "id": "18147550816633694",
+    "url": "https://www.instagram.com/stories/mashangnews/4050912392514446730"
+  },
+  "sia-coffee-fb-story": {
+    "ok": true,
+    "id": "40485465297765687"
+  }
+}
