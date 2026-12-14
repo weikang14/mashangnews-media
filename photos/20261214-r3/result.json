@@ -1,0 +1,44 @@
+{
+ "carnival": {
+  "ok": true,
+  "width": 900,
+  "height": 506,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261214/79.jpg/d35b4e32db06d33fa02b42d7c94c5527.jpg"
+ },
+ "penangfire": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/14/379719.webp"
+ },
+ "powerbank": {
+  "ok": true,
+  "width": 899,
+  "height": 599,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261214/99f5ac709f8468b457d27b1e02a50d.jpeg/8f85167d28fd9b1b792c97006e56864c.jpeg"
+ },
+ "hormuz": {
+  "ok": true,
+  "width": 1035,
+  "height": 582,
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e99c8de5b3a1e4b89ce983a84e6b2b9e8bdaee8b5b7e781abe38080e4bc8ae69c97efbc9ae6b0b4e99bb7e68980e887b4-aspect-ratio-1600-900.jpg"
+ },
+ "goldscam": {
+  "ok": true,
+  "width": 1200,
+  "height": 628,
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/Photopea-FB-2026-12-14T215431.241.jpg"
+ },
+ "indodrug": {
+  "ok": true,
+  "width": 900,
+  "height": 598,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261214/74.jpg/bfb0b5eee374cec1998a87df3fcab8eb.jpg"
+ },
+ "goldscam2": {
+  "ok": true,
+  "width": 900,
+  "height": 567,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261214/81.jpg/96d9d7778bbcf528b0e7778df4c05f25.jpg"
+ }
+}
