@@ -1,0 +1,24 @@
+{
+  "bangkok-pm25-wfh-ig-post": {
+    "ok": true,
+    "id": "17901478419612438",
+    "url": "https://www.instagram.com/p/Dg6I-ZxjsJy/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "bangkok-pm25-wfh-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122115688941558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122115688941558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "bangkok-pm25-wfh-ig-story": {
+    "ok": true,
+    "id": "18159365146551155",
+    "url": "https://www.instagram.com/stories/mashangnews/4051590681340067843"
+  },
+  "bangkok-pm25-wfh-fb-story": {
+    "ok": true,
+    "id": "2609616446234229"
+  }
+}
