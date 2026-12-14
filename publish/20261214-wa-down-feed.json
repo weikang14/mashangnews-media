@@ -1,0 +1,31 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "wa-down-fb-post",
+      "target": "fb",
+      "type": "post",
+      "file": "posts/20261214/wa-down/card.jpg",
+      "text": "【你的WhatsApp也发不出去吗？】\n\n今天（12月14日）中午起，小编的 WhatsApp 讯息一直卡在时钟或 1 个勾，发不出去，也收不到新讯息，Facebook、Instagram 却照常能用。如果你也一样，可以先这样做：\n\n一、先问问身边的人，或换另一家电讯的网络试试，看是不是大家都一样。\n二、不要急着删掉 WhatsApp 重装。聊天记录没有备份的话，删了可能找不回来。\n三、讯息旁边显示时钟，代表还在排队，连线恢复后会自动发出，不用一直重发。\n四、急事先打电话或发 SMS。\n\n截至发稿，Meta 还没有发出断线通知。\n\n小编：WhatsApp 是很多人联络家人、做生意的主要工具，一卡住就很不方便，希望很快恢复。你那边的 WhatsApp 正常吗？用的是哪一家电讯、在哪一区？留言告诉小编，看看是不是全马都中了。\n\n示意图：Christian Wiediger / Unsplash\n\n#WhatsApp #断线 #Meta #马来西亚 #马上知"
+    },
+    {
+      "name": "wa-down-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261214/wa-down/card.jpg",
+      "text": "【你的WhatsApp也发不出去吗？】\n\n今天（12月14日）中午起，小编的 WhatsApp 讯息一直卡在时钟或 1 个勾，发不出去，也收不到新讯息，Facebook、Instagram 却照常能用。如果你也一样，可以先这样做：\n\n一、先问问身边的人，或换另一家电讯的网络试试，看是不是大家都一样。\n二、不要急着删掉 WhatsApp 重装。聊天记录没有备份的话，删了可能找不回来。\n三、讯息旁边显示时钟，代表还在排队，连线恢复后会自动发出，不用一直重发。\n四、急事先打电话或发 SMS。\n\n截至发稿，Meta 还没有发出断线通知。\n\n小编：WhatsApp 是很多人联络家人、做生意的主要工具，一卡住就很不方便，希望很快恢复。你那边的 WhatsApp 正常吗？用的是哪一家电讯、在哪一区？留言告诉小编，看看是不是全马都中了。\n\n示意图：Christian Wiediger / Unsplash\n\n#WhatsApp #断线 #Meta #马来西亚 #马上知"
+    },
+    {
+      "name": "wa-down-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261214/wa-down/story.jpg"
+    },
+    {
+      "name": "wa-down-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261214/wa-down/story.jpg"
+    }
+  ]
+}
