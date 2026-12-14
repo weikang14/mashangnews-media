@@ -1,0 +1,24 @@
+{
+  "gold-shop-scam-ig-post": {
+    "ok": true,
+    "id": "18149036836719644",
+    "url": "https://www.instagram.com/p/Dg7qS48l--X/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "gold-shop-scam-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122115887913558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122115887913558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "gold-shop-scam-ig-story": {
+    "ok": true,
+    "id": "18118772927582499",
+    "url": "https://www.instagram.com/stories/mashangnews/4052018671107164457"
+  },
+  "gold-shop-scam-fb-story": {
+    "ok": true,
+    "id": "2254249488832274"
+  }
+}
