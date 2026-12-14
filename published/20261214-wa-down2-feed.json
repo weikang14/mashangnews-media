@@ -1,7 +1,9 @@
 {
   "wa-down-ig-post": {
-    "ok": false,
-    "error": "An unexpected error has occurred. Please retry your request later. (HTTP 500, code 2/None)"
+    "ok": true,
+    "id": "18354534595250401",
+    "url": "https://www.instagram.com/p/Dg6y3izF65j/",
+    "note": "published although media_publish answered: An unexpected error has occurred. Please retry your request later. (HTTP 500, code 2/None)"
   },
   "wa-down-fb-post": {
     "ok": true,
@@ -11,8 +13,9 @@
     "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
   },
   "wa-down-ig-story": {
-    "ok": false,
-    "error": "An unexpected error has occurred. Please retry your request later. (HTTP 500, code 2/None); not live after 180s of checking"
+    "ok": true,
+    "id": "18430934326152649",
+    "url": "https://www.instagram.com/stories/mashangnews/4051774955578658674"
   },
   "wa-down-fb-story": {
     "ok": true,
