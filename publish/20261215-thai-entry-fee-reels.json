@@ -1,0 +1,20 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "thai-entry-fee-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261215/thai-entry-fee/reel.mp4",
+      "text": "【泰国内阁批准向外国游客收450泰铢入境费】\n缴一次就能在30天内多次出入境，费用含保险。搭飞机入境的在宪报公布后180天开始收，陆路和水路再晚一年。\n完整内文请到主页帖子看\n#泰国 #入境费 #泰国旅游 #合艾 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "thai-entry-fee-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261215/thai-entry-fee/reel.mp4",
+      "text": "【泰国内阁批准向外国游客收450泰铢入境费】\n缴一次就能在30天内多次出入境，费用含保险。搭飞机入境的在宪报公布后180天开始收，陆路和水路再晚一年。\n完整内文请到主页帖子看\n#泰国 #入境费 #泰国旅游 #合艾 #马上知"
+    }
+  ]
+}
