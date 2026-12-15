@@ -1,0 +1,20 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "redsys-hack-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261215/redsys-hack/reel.mp4",
+      "text": "【西班牙支付平台Redsys遭网攻 约50万张银行卡受影响】\n其中约39.7万张是本地卡、约10.3万张是国际卡。Redsys 说攻击当天已遏制，目前没有发现相关诈骗交易。\n完整内文请到主页帖子看\n#网络安全 #银行卡 #西班牙 #网购 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "redsys-hack-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261215/redsys-hack/reel.mp4",
+      "text": "【西班牙支付平台Redsys遭网攻 约50万张银行卡受影响】\n其中约39.7万张是本地卡、约10.3万张是国际卡。Redsys 说攻击当天已遏制，目前没有发现相关诈骗交易。\n完整内文请到主页帖子看\n#网络安全 #银行卡 #西班牙 #网购 #马上知"
+    }
+  ]
+}
