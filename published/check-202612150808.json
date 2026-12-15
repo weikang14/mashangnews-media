@@ -1,0 +1,73 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "18067637084647054",
+        "time": "2026-12-14T14:35:27+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/Dg7riPrIryi/",
+        "first_line": "【印尼瓦解2大冰毒集团 涉资约10亿令吉 大马男子疑是供应商】"
+      },
+      {
+        "id": "18028578608933679",
+        "time": "2026-12-14T14:33:22+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/Dg7rWBjjan4/",
+        "first_line": "【印尼瓦解2大冰毒集团 涉资约10亿令吉 大马男子疑是供应商】"
+      },
+      {
+        "id": "18069709373580945",
+        "time": "2026-12-14T14:32:12+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/Dg7rKePB4iz/",
+        "first_line": "【霍尔木兹海峡东部4艘油轮起火 伊朗称触雷 美方否认】"
+      },
+      {
+        "id": "18124642744755864",
+        "time": "2026-12-14T14:30:27+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/Dg7rAm-l_yO/",
+        "first_line": "【霍尔木兹海峡东部4艘油轮起火 伊朗称触雷 美方否认】"
+      },
+      {
+        "id": "18007614135042815",
+        "time": "2026-12-14T14:29:15+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/Dg7q1AdqVf-/",
+        "first_line": "【有3C标志也可能带不上机 中国民航局拟收紧充电宝新规】"
+      },
+      {
+        "id": "17916553716580657",
+        "time": "2026-12-14T14:27:26+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/Dg7qq0Fl6qe/",
+        "first_line": "【有3C标志也可能带不上机 中国民航局拟收紧充电宝新规】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 24,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
