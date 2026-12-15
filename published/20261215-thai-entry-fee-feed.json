@@ -1,0 +1,24 @@
+{
+  "thai-entry-fee-ig-post": {
+    "ok": true,
+    "id": "17934052395243977",
+    "url": "https://www.instagram.com/p/Dg-NwFilxN3/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "thai-entry-fee-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122116281507558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122116281507558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  },
+  "thai-entry-fee-ig-story": {
+    "ok": true,
+    "id": "18086601629718867",
+    "url": "https://www.instagram.com/stories/mashangnews/4052737563932703468"
+  },
+  "thai-entry-fee-fb-story": {
+    "ok": true,
+    "id": "1755301386056607"
+  }
+}
