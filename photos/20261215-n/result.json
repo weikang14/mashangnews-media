@@ -1,0 +1,38 @@
+{
+ "senai": {
+  "ok": true,
+  "width": 1080,
+  "height": 720,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/15/4264764.jpg"
+ },
+ "thai": {
+  "ok": true,
+  "width": 1240,
+  "height": 697,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/15/4264733.jpg"
+ },
+ "dosm": {
+  "ok": true,
+  "width": 800,
+  "height": 534,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/15/379865.webp"
+ },
+ "redsys": {
+  "ok": true,
+  "width": 1600,
+  "height": 1067,
+  "source": "https://images.unsplash.com/photo-1742836531220-40e35e3f4d3f?w=1600"
+ },
+ "elnino": {
+  "ok": true,
+  "width": 1600,
+  "height": 1067,
+  "source": "https://images.unsplash.com/photo-1626828169858-bc1d502e23b9?w=1600"
+ },
+ "umno": {
+  "ok": true,
+  "width": 899,
+  "height": 634,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261215/WhatsApp_Image_2026-12-15_at_9.50.31_PM.jpeg/112790f4c7ceef18e1ed2c7856488662.jpeg"
+ }
+}
