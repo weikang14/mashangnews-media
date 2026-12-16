@@ -1,0 +1,21 @@
+{
+  "indo-fire-haze-ig-reel": {
+    "ok": true,
+    "id": "18136380778768357",
+    "url": "https://www.instagram.com/reel/DhA4CYaxfDF/"
+  },
+  "indo-fire-haze-fb-reel": {
+    "ok": true,
+    "id": "1720526399664070",
+    "url": "https://www.facebook.com/reel/1720526399664070/"
+  },
+  "indo-fire-haze-ig-story": {
+    "ok": true,
+    "id": "17972587314228477",
+    "url": "https://www.instagram.com/stories/mashangnews/4053486729793144855"
+  },
+  "indo-fire-haze-fb-story": {
+    "ok": false,
+    "error": "Your photos couldn't be uploaded. Photos should be less than 10 MB and saved as JPG, PNG, GIF, TIFF, HEIF or WebP files. (HTTP 400, code 100/1366046)"
+  }
+}
