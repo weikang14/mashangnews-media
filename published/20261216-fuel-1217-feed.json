@@ -1,0 +1,15 @@
+{
+  "fuel-1217-ig-post": {
+    "ok": true,
+    "id": "18049050950834633",
+    "url": "https://www.instagram.com/p/DhA3Mf_D42S/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "fuel-1217-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122116665351558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122116665351558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  }
+}
