@@ -1,0 +1,11 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "umno-sc-result-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261216/umno-sc-result/story.jpg"
+    }
+  ]
+}
