@@ -1,0 +1,11 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "ru-ua-pow-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261216/ru-ua-pow/story.jpg"
+    }
+  ]
+}
