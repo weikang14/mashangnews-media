@@ -1,0 +1,21 @@
+{
+  "umno-sc-result-ig-reel": {
+    "ok": true,
+    "id": "18380813833215504",
+    "url": "https://www.instagram.com/reel/DhAz_-8BcZz/"
+  },
+  "umno-sc-result-fb-reel": {
+    "ok": true,
+    "id": "1210715728145293",
+    "url": "https://www.facebook.com/reel/1210715728145293/"
+  },
+  "umno-sc-result-ig-story": {
+    "ok": true,
+    "id": "17972957079213645",
+    "url": "https://www.instagram.com/stories/mashangnews/4053468921801970483"
+  },
+  "umno-sc-result-fb-story": {
+    "ok": false,
+    "error": "Your photos couldn't be uploaded. Photos should be less than 10 MB and saved as JPG, PNG, GIF, TIFF, HEIF or WebP files. (HTTP 400, code 100/1366046)"
+  }
+}
