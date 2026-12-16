@@ -1,0 +1,11 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "rmaf-devid-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261216/rmaf-devid/story.jpg"
+    }
+  ]
+}
