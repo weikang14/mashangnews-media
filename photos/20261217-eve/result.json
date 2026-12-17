@@ -1,0 +1,24 @@
+{
+ "sara": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e58f82e999a215e7a5a8e5bcb9e58abee589afe680bbe7bb9fe890a8e68b89-e88fb2e5be8be5aebee68190e999b7e694bfe6b2bbe9a38ee69ab4-aspect-ratio-1600-900.jpg"
+ },
+ "npe": {
+  "ok": true,
+  "width": 800,
+  "height": 450,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/17/380208.webp"
+ },
+ "byd": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://vega.enanyang.my/wp-content/uploads/2026/12/byd2834-aspect-ratio-600-3159485.jpg"
+ },
+ "squash": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/Muhammad-Hafiz-Zhafri-Abdul-Harif.jpg"
+ }
+}
