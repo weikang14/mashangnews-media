@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "pd-crocodile-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261217/pd-crocodile/reel.mp4",
+      "text": "【波德申渔人码头 450公斤巨鳄落网】\n\n森美兰波德申 Tanjung Agas 渔人码头捕获一条约450公斤、长3.5米的雌鳄，估计30岁。居民投诉它常出没后，森州野生动物局设陷阱捕获，已送往 Paya Indah 湿地。\n\n完整内文请到主页帖子看\n\n#波德申 #鳄鱼 #森美兰 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "pd-crocodile-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261217/pd-crocodile/reel.mp4",
+      "text": "【波德申渔人码头 450公斤巨鳄落网】\n\n森美兰波德申 Tanjung Agas 渔人码头捕获一条约450公斤、长3.5米的雌鳄，估计30岁。居民投诉它常出没后，森州野生动物局设陷阱捕获，已送往 Paya Indah 湿地。\n\n完整内文请到主页帖子看\n\n#波德申 #鳄鱼 #森美兰 #马上知"
+    },
+    {
+      "name": "pd-crocodile-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261217/pd-crocodile/reel.mp4"
+    },
+    {
+      "name": "pd-crocodile-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261217/pd-crocodile/reel.mp4"
+    }
+  ]
+}
