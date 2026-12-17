@@ -47,6 +47,8 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 ]}
 ```
 
+快拍的 `file` 可以是 `story.jpg`（照片快拍），也可以直接用 `reel.mp4`（视频快拍，会播放、有声音）：IG 用 `video_url` 发，FB 走主页的 `video_stories` 接口。以前快拍一律当照片发，IG 的 mp4 快拍只剩一张静止图，FB 则回错误 1366046（2026-12-17 起改好）。
+
 `"ai": true` 会给 IG 图文、IG 快拍、IG Reels 和 FB Reels 打开 AI 标签。FB 图文的 API 没有这个选项，要在 FB 网页上编辑帖子补开。
 
 **Meta App 设置（已完成，留作记录）**：App「MASHANGNEWS」，两个用例「管理公共主页的所有事务」「管理 Instagram 上的消息和内容」，已切到正式模式（开发模式发的帖只有自己看得到）。Token 要重拿时：Graph API Explorer 选这个 App → 勾 `pages_show_list`、`pages_read_engagement`、`pages_manage_posts`、`instagram_basic`、`instagram_content_publish`、`business_management` → Generate → Access Token 调试工具「Extend Access Token」→ 用延长后的 Token 查 `<主页ID>?fields=name,access_token`，得到永不过期的主页 Token → 存进 `META_PAGE_TOKEN`。

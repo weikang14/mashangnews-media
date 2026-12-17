@@ -27,6 +27,10 @@ def fake(calls, fail_on=None):
             return Resp({"success": True, "post_id": "PAGE_S"})
         if url.endswith("video_reels"):
             return Resp({"video_id": "V", "upload_url": "https://rupload.facebook.com/x/V"} if data.get("upload_phase") == "start" else {"success": True})
+        if url.endswith("video_stories"):
+            return Resp({"video_id": "VS", "upload_url": "https://rupload.facebook.com/x/VS"} if data.get("upload_phase") == "start" else {"success": True, "post_id": "PAGE_VS"})
+        if url.endswith("/VS"):
+            return Resp({"status": {"video_status": "ready"}})
         if "rupload" in url:
             return Resp({"success": True})
         if url.endswith("/V"):
@@ -159,3 +163,37 @@ def test_ig_feed_and_reels_go_before_fb(tmp_path, monkeypatch):
     first_fb = next(i for i, c in enumerate(posts) if "PAGE/" in c[1])
     ig_feed = [i for i, c in enumerate(posts) if c[1].endswith("IG/media") and c[2].get("media_type") in (None, "REELS")]
     assert ig_feed and max(ig_feed) < first_fb
+
+
+def test_video_stories(tmp_path, monkeypatch):
+    items = [{"name": "fs", "target": "fb", "type": "story", "file": "posts/reel.mp4"},
+             {"name": "is", "target": "ig", "type": "story", "file": "posts/reel.mp4"}]
+    setup(tmp_path, monkeypatch, items)
+    calls = []
+    monkeypatch.setattr(pw.requests, "request", fake(calls))
+    pw.sys.argv = ["x", str(tmp_path)]
+    pw.main()
+    res = json.loads((tmp_path / "published" / "b1.json").read_text())
+    assert res["fs"]["ok"] and res["fs"]["id"] == "PAGE_VS", res
+    assert res["is"]["ok"], res
+    posts = [c for c in calls if c[0] == "POST"]
+    assert not any("photo" in c[1] for c in posts)  # FB video story never goes through photos/photo_stories
+    vs = [c for c in posts if c[1].endswith("video_stories")]
+    assert [c[2]["upload_phase"] for c in vs] == ["start", "finish"] and vs[1][2]["video_id"] == "VS"
+    assert any("rupload.facebook.com/x/VS" in c[1] for c in posts)
+    ig_story = [c for c in posts if c[1].endswith("IG/media")][0]
+    assert ig_story[2]["media_type"] == "STORIES" and "image_url" not in ig_story[2]
+    assert ig_story[2]["video_url"] == "https://raw.githubusercontent.com/o/r/abc/posts/reel.mp4"
+
+
+def test_photo_stories_unchanged(tmp_path, monkeypatch):
+    setup(tmp_path, monkeypatch, [ALL[1], ALL[4]])
+    calls = []
+    monkeypatch.setattr(pw.requests, "request", fake(calls))
+    pw.sys.argv = ["x", str(tmp_path)]
+    pw.main()
+    posts = [c for c in calls if c[0] == "POST"]
+    assert any(c[1].endswith("photo_stories") for c in posts)
+    assert not any(c[1].endswith("video_stories") for c in posts)
+    ig_story = [c for c in posts if c[1].endswith("IG/media")][0]
+    assert "image_url" in ig_story[2] and "video_url" not in ig_story[2]

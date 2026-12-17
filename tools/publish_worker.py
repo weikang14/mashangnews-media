@@ -7,10 +7,10 @@ the linked Instagram account id are read from the token itself.
 Job file publish/<batch>.json:
     {"items": [
       {"name": "nanbei-fb-post", "target": "fb", "type": "post",  "file": "posts/.../card.jpg",  "text": "全文"},
-      {"name": "nanbei-fb-story","target": "fb", "type": "story", "file": "posts/.../story.jpg"},
+      {"name": "nanbei-fb-story","target": "fb", "type": "story", "file": "posts/.../story.jpg"},  # or reel.mp4
       {"name": "nanbei-fb-reel", "target": "fb", "type": "reel",  "file": "posts/.../reel.mp4", "text": "文案"},
       {"name": "nanbei-ig-post", "target": "ig", "type": "post",  "file": "posts/.../card.jpg",  "text": "全文"},
-      {"name": "nanbei-ig-story","target": "ig", "type": "story", "file": "posts/.../story.jpg"},
+      {"name": "nanbei-ig-story","target": "ig", "type": "story", "file": "posts/.../story.jpg"},  # or reel.mp4
       {"name": "nanbei-ig-reel", "target": "ig", "type": "reel",  "file": "posts/.../reel.mp4", "text": "文案",
        "thumb_offset_ms": 4800}
     ], "ai": true}
@@ -20,6 +20,7 @@ Result published/<batch>.json, written after every item so a crash never causes 
     {"<name>": {"ok": true, "id": "...", "url": "..."} | {"ok": false, "error": "..."}}
 Items already ok in an earlier result are skipped. The job file is deleted once processed.
 IG feed posts and IG Reels are always published first in a batch, before the FB twins (see ig_first).
+A story whose file is .mp4/.mov is sent as a video story (IG video_url, FB video_stories); otherwise as a photo story.
 """
 from __future__ import annotations
 
@@ -98,7 +99,22 @@ def fb_post(page: str, path: Path, text: str, ai: bool) -> dict:
             "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开" if ai else ""}
 
 
+def is_video(file: str) -> bool:
+    return file.lower().endswith((".mp4", ".mov"))
+
+
+def _rupload(start: dict, path: Path) -> str:
+    """Upload a video's bytes to the upload_url a video_reels / video_stories start call returned."""
+    vid = start["video_id"]
+    call("POST", "", url=start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{API}/{vid}",
+         headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(path.stat().st_size)},
+         data=path.read_bytes())
+    return vid
+
+
 def fb_story(page: str, path: Path) -> dict:
+    if is_video(path.name):
+        return fb_video_story(page, path)
     with path.open("rb") as f:
         photo = call("POST", f"{page}/photos", data={"published": "false"},
                      files={"source": (path.name, f, "image/jpeg")})
@@ -106,13 +122,27 @@ def fb_story(page: str, path: Path) -> dict:
     return {"id": r.get("post_id", photo["id"])}
 
 
+def fb_video_story(page: str, path: Path) -> dict:
+    """Page video story: start -> upload the bytes -> finish (photo_stories cannot take a video:
+    Meta answers 1366046). Then wait until Meta has processed it, so a broken video is reported."""
+    vid = _rupload(call("POST", f"{page}/video_stories", data={"upload_phase": "start"}), path)
+    r = call("POST", f"{page}/video_stories", data={"video_id": vid, "upload_phase": "finish"})
+    st = {}
+    for _ in range(18):  # up to 3 min
+        time.sleep(10)
+        st = call("GET", vid, params={"fields": "status"}).get("status", {})
+        if st.get("video_status") == "error" or (st.get("processing_phase") or {}).get("status") == "error":
+            raise MetaError(f"video story processing failed: {json.dumps(st, ensure_ascii=False)[:300]}")
+        if st.get("video_status") == "ready" or (st.get("publishing_phase") or {}).get("status") == "complete":
+            break
+    out = {"id": r.get("post_id") or vid, "video_id": vid}
+    if st.get("video_status") != "ready" and (st.get("publishing_phase") or {}).get("status") != "complete":
+        out["note"] = f"still processing after 3 min: {json.dumps(st, ensure_ascii=False)[:200]}"
+    return out
+
+
 def fb_reel(page: str, path: Path, text: str, ai: bool) -> dict:
-    start = call("POST", f"{page}/video_reels", data={"upload_phase": "start"})
-    vid = start["video_id"]
-    size = path.stat().st_size
-    call("POST", "", url=start.get("upload_url") or f"https://rupload.facebook.com/video-upload/{API}/{vid}",
-         headers={"Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)},
-         data=path.read_bytes())
+    vid = _rupload(call("POST", f"{page}/video_reels", data={"upload_phase": "start"}), path)
     call("POST", f"{page}/video_reels", data={
         "video_id": vid, "upload_phase": "finish", "video_state": "PUBLISHED",
         "description": text, "is_ai_generated": "true" if ai else "false"})
@@ -205,6 +235,8 @@ def ig_item(ig: str, it: dict, ai: bool) -> dict:
     if it["type"] == "post":
         return ig_publish(ig, {"image_url": url, "caption": it.get("text", ""), "is_ai_generated": flag}, 120)
     if it["type"] == "story":
+        if is_video(it["file"]):  # a video story plays; image_url would only show a still frame
+            return ig_publish(ig, {"media_type": "STORIES", "video_url": url, "is_ai_generated": flag}, 600)
         return ig_publish(ig, {"media_type": "STORIES", "image_url": url, "is_ai_generated": flag}, 120)
     if it["type"] == "reel":
         p = {"media_type": "REELS", "video_url": url, "caption": it.get("text", ""),
