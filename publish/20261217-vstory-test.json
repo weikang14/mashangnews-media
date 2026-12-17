@@ -1,0 +1,17 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "sabah-turtle-ig-vstory",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261216/sabah-turtle/reel.mp4"
+    },
+    {
+      "name": "sabah-turtle-fb-vstory",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261216/sabah-turtle/reel.mp4"
+    }
+  ]
+}
