@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "bkk-syabu-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261217/bkk-syabu/reel.mp4",
+      "text": "【3名大马男子曼谷被捕 涉藏148公斤冰毒】\n\n泰国警方12月13日在曼谷廊曼区一处住所逮捕3名马来西亚男子，起获148公斤冰毒，连同资产估值约230万令吉。警方是接获民众举报后展开监视。\n\n完整内文请到主页帖子看\n\n#曼谷 #冰毒 #泰国 #邻国新闻 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "bkk-syabu-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261217/bkk-syabu/reel.mp4",
+      "text": "【3名大马男子曼谷被捕 涉藏148公斤冰毒】\n\n泰国警方12月13日在曼谷廊曼区一处住所逮捕3名马来西亚男子，起获148公斤冰毒，连同资产估值约230万令吉。警方是接获民众举报后展开监视。\n\n完整内文请到主页帖子看\n\n#曼谷 #冰毒 #泰国 #邻国新闻 #马上知"
+    },
+    {
+      "name": "bkk-syabu-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261217/bkk-syabu/reel.mp4"
+    },
+    {
+      "name": "bkk-syabu-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261217/bkk-syabu/reel.mp4"
+    }
+  ]
+}
