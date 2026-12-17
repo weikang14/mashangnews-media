@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "tiktok-eu-fine-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261217/tiktok-eu-fine/reel.mp4",
+      "text": "【欧盟重罚TikTok 19.1亿欧元 指设计让用户上瘾】\n\n欧盟以违反《数字服务法》为由，对TikTok开出约85.5亿令吉罚款，指平台设计容易让人上瘾。TikTok须在明年5月前提出改动方案，并表示会上诉。\n\n完整内文请到主页帖子看\n\n#TikTok #欧盟 #罚款 #国际新闻 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "tiktok-eu-fine-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261217/tiktok-eu-fine/reel.mp4",
+      "text": "【欧盟重罚TikTok 19.1亿欧元 指设计让用户上瘾】\n\n欧盟以违反《数字服务法》为由，对TikTok开出约85.5亿令吉罚款，指平台设计容易让人上瘾。TikTok须在明年5月前提出改动方案，并表示会上诉。\n\n完整内文请到主页帖子看\n\n#TikTok #欧盟 #罚款 #国际新闻 #马上知"
+    },
+    {
+      "name": "tiktok-eu-fine-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261217/tiktok-eu-fine/reel.mp4"
+    },
+    {
+      "name": "tiktok-eu-fine-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261217/tiktok-eu-fine/reel.mp4"
+    }
+  ]
+}
