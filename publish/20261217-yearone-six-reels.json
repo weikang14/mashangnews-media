@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "yearone-six-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261217/yearone-six/reel.mp4",
+      "text": "【上议院通过教育法令修正案 孩子6岁就能读一年级】\n\n上议院通过教育法令修正案，家长可自愿让当年满6岁的孩子提早读一年级。2027和2028年是自愿报读的过渡期，政府建议2029年起强制实施。\n\n完整内文请到主页帖子看\n\n#教育 #一年级 #6岁入学 #家长 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "yearone-six-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261217/yearone-six/reel.mp4",
+      "text": "【上议院通过教育法令修正案 孩子6岁就能读一年级】\n\n上议院通过教育法令修正案，家长可自愿让当年满6岁的孩子提早读一年级。2027和2028年是自愿报读的过渡期，政府建议2029年起强制实施。\n\n完整内文请到主页帖子看\n\n#教育 #一年级 #6岁入学 #家长 #马上知"
+    },
+    {
+      "name": "yearone-six-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261217/yearone-six/reel.mp4"
+    },
+    {
+      "name": "yearone-six-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261217/yearone-six/reel.mp4"
+    }
+  ]
+}
