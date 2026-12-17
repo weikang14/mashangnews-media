@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "bap-rm200-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261217/bap-rm200/reel.mp4",
+      "text": "【明年开学援助金加到200令吉 523万名学生受惠】\n\n教育部宣布，2027年开学援助金每人从150令吉加到200令吉，不看家庭收入。A组学校1月10日、B组学校1月11日起以现金发放，2月28日截止。\n\n完整内文请到主页帖子看\n\n#开学援助金 #BAP2027 #教育部 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "bap-rm200-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261217/bap-rm200/reel.mp4",
+      "text": "【明年开学援助金加到200令吉 523万名学生受惠】\n\n教育部宣布，2027年开学援助金每人从150令吉加到200令吉，不看家庭收入。A组学校1月10日、B组学校1月11日起以现金发放，2月28日截止。\n\n完整内文请到主页帖子看\n\n#开学援助金 #BAP2027 #教育部 #马上知"
+    },
+    {
+      "name": "bap-rm200-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261217/bap-rm200/reel.mp4"
+    },
+    {
+      "name": "bap-rm200-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261217/bap-rm200/reel.mp4"
+    }
+  ]
+}
