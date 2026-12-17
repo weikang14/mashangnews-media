@@ -1,0 +1,31 @@
+{
+ "yearone": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/17/3746077.webp"
+ },
+ "puspakom": {
+  "ok": true,
+  "width": 1044,
+  "height": 680,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4267347.jpg"
+ },
+ "airasia": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://vega.enanyang.my/wp-content/uploads/2026/12/AirAsia15999.jpg"
+ },
+ "sgsoldier": {
+  "ok": true,
+  "width": 1200,
+  "height": 675,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4267345.jpg"
+ },
+ "tiktok": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/17/3746147.webp"
+ }
+}
