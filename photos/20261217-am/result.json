@@ -1,0 +1,32 @@
+{
+ "bap": {
+  "ok": true,
+  "width": 900,
+  "height": 592,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261216/c00b7903681.jpg/81cedd23e373ff21d56d8ac70634fd09.jpg"
+ },
+ "gold": {
+  "ok": true,
+  "width": 1080,
+  "height": 720,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-10.27.47-AM.jpeg"
+ },
+ "silat": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/2ND-2.jpg"
+ },
+ "bengkulu": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/17/3744963.webp"
+ },
+ "undof": {
+  "ok": true,
+  "width": 899,
+  "height": 599,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261217/AFP__20261216__E2PT37M__v2__HighRes__TopshotIsraelSyriaConflictUnNepal.jpg/624172d7d6d9624d393169df3d6120fa.jpg"
+ }
+}
