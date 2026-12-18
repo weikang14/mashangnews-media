@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "tng-mdr-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/tng-mdr/reel.mp4",
+      "text": "【TNG维持决定 明年起向商家收0.5%手续费】\n\nTNG明年起向商家收0.5%手续费，每月TNG收款4000令吉以内的商家可全额退款，约64%商家不受影响。消费者付款不需要额外付费。\n\n完整内文请到主页帖子看\n\n#TNG #电子钱包 #手续费 #商家 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "tng-mdr-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/tng-mdr/reel.mp4",
+      "text": "【TNG维持决定 明年起向商家收0.5%手续费】\n\nTNG明年起向商家收0.5%手续费，每月TNG收款4000令吉以内的商家可全额退款，约64%商家不受影响。消费者付款不需要额外付费。\n\n完整内文请到主页帖子看\n\n#TNG #电子钱包 #手续费 #商家 #马上知"
+    },
+    {
+      "name": "tng-mdr-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/tng-mdr/reel.mp4"
+    },
+    {
+      "name": "tng-mdr-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/tng-mdr/reel.mp4"
+    }
+  ]
+}
