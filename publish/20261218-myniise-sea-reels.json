@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "myniise-sea-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/myniise-sea/reel.mp4",
+      "text": "【MyNIISe二维码通关 明年起扩至4个海路关卡】\n\nMyNIISe二维码通关明年1月1日起扩大到马六甲、槟城、巴生港和兰卡威4个海路关卡。旅客要先下载App注册，不强制使用，持护照照常到柜台办理。\n\n完整内文请到主页帖子看\n\n#MyNIISe #移民局 #二维码通关 #旅游 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "myniise-sea-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/myniise-sea/reel.mp4",
+      "text": "【MyNIISe二维码通关 明年起扩至4个海路关卡】\n\nMyNIISe二维码通关明年1月1日起扩大到马六甲、槟城、巴生港和兰卡威4个海路关卡。旅客要先下载App注册，不强制使用，持护照照常到柜台办理。\n\n完整内文请到主页帖子看\n\n#MyNIISe #移民局 #二维码通关 #旅游 #马上知"
+    },
+    {
+      "name": "myniise-sea-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/myniise-sea/reel.mp4"
+    },
+    {
+      "name": "myniise-sea-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/myniise-sea/reel.mp4"
+    }
+  ]
+}
