@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "pahang-flood-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/pahang-flood/reel.mp4",
+      "text": "【关丹、北根、云冰明起或有水灾 预测持续到21日】\n\n国家水灾预报与预警中心预测，彭亨州关丹、北根和云冰明天起可能发生水灾，持续到21日，主要影响低洼地区。居民要留意警告，听从当局指示。\n\n完整内文请到主页帖子看\n\n#彭亨 #水灾 #关丹 #东海岸 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "pahang-flood-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/pahang-flood/reel.mp4",
+      "text": "【关丹、北根、云冰明起或有水灾 预测持续到21日】\n\n国家水灾预报与预警中心预测，彭亨州关丹、北根和云冰明天起可能发生水灾，持续到21日，主要影响低洼地区。居民要留意警告，听从当局指示。\n\n完整内文请到主页帖子看\n\n#彭亨 #水灾 #关丹 #东海岸 #马上知"
+    },
+    {
+      "name": "pahang-flood-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/pahang-flood/reel.mp4"
+    },
+    {
+      "name": "pahang-flood-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/pahang-flood/reel.mp4"
+    }
+  ]
+}
