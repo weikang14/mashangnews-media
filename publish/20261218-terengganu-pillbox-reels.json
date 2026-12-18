@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "terengganu-pillbox-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/terengganu-pillbox/reel.mp4",
+      "text": "【海岸侵蚀 登嘉楼海边露出80多年前二战碉堡】\n\n登嘉楼瓜拉勿述海边因海岸侵蚀，露出一座据信建于1939至1941年的英军碉堡，已被沙埋了30多年。州行政议员促国家遗产局尽快评估保育。\n\n完整内文请到主页帖子看\n\n#登嘉楼 #二战 #碉堡 #历史 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "terengganu-pillbox-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/terengganu-pillbox/reel.mp4",
+      "text": "【海岸侵蚀 登嘉楼海边露出80多年前二战碉堡】\n\n登嘉楼瓜拉勿述海边因海岸侵蚀，露出一座据信建于1939至1941年的英军碉堡，已被沙埋了30多年。州行政议员促国家遗产局尽快评估保育。\n\n完整内文请到主页帖子看\n\n#登嘉楼 #二战 #碉堡 #历史 #马上知"
+    },
+    {
+      "name": "terengganu-pillbox-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/terengganu-pillbox/reel.mp4"
+    },
+    {
+      "name": "terengganu-pillbox-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/terengganu-pillbox/reel.mp4"
+    }
+  ]
+}
