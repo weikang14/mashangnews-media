@@ -1,0 +1,25 @@
+{
+ "cpi": {
+  "ok": true,
+  "width": 900,
+  "height": 515,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2d15ff66f71b9d5f4a421c351e02f639.jpeg/6751c35fa3328ea177c11b25f2fbcadc.jpeg"
+ },
+ "toner": {
+  "ok": true,
+  "width": 800,
+  "height": 467,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/18/380463.webp"
+ },
+ "veg": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/mohamad-sabu-dewan-negara-mygap-vegetable-pesticide-residue-2026.jpg"
+ },
+ "thai": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/18/380462.webp"
+ }
+}
