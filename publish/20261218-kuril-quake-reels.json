@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "kuril-quake-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/kuril-quake/reel.mp4",
+      "text": "【千岛群岛海域7级强震 大马无海啸威胁】\n\n千岛群岛西北部海域今晚8时54分发生7级强震，震中在北海道旭川以东约436公里。大马气象局说，这次地震对大马不构成海啸威胁。\n\n完整内文请到主页帖子看\n\n#地震 #千岛群岛 #北海道 #国际新闻 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "kuril-quake-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/kuril-quake/reel.mp4",
+      "text": "【千岛群岛海域7级强震 大马无海啸威胁】\n\n千岛群岛西北部海域今晚8时54分发生7级强震，震中在北海道旭川以东约436公里。大马气象局说，这次地震对大马不构成海啸威胁。\n\n完整内文请到主页帖子看\n\n#地震 #千岛群岛 #北海道 #国际新闻 #马上知"
+    },
+    {
+      "name": "kuril-quake-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/kuril-quake/reel.mp4"
+    },
+    {
+      "name": "kuril-quake-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/kuril-quake/reel.mp4"
+    }
+  ]
+}
