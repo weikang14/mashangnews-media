@@ -1,0 +1,43 @@
+{
+ "quake": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/937980764_1649120176294222_2626073435725444194_n-aspect-ratio-1600-900.jpg"
+ },
+ "tng": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/pLukdBG6Nt0zhXacOJBOVUKwRSk=/1200x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2022/04/a9a79383972b0f158c3b4b983b809901.jpg"
+ },
+ "flood": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/18/3747219.webp"
+ },
+ "plus": {
+  "ok": true,
+  "width": 800,
+  "height": 496,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/11/BH9LANCOR_BHfield_image_listing_featured_v2.var_1794195954.jpg"
+ },
+ "jalanraja": {
+  "ok": true,
+  "width": 2040,
+  "height": 1530,
+  "source": "https://www.kosmo.com.my/wp-content/uploads/2026/12/photo-output-20.jpeg"
+ },
+ "cyber": {
+  "ok": true,
+  "width": 900,
+  "height": 496,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261218/wanga02.jpg/035854398a319725e194ee4db738a526.jpg"
+ },
+ "mbg": {
+  "ok": true,
+  "width": 1240,
+  "height": 825,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/33-2-indo-bajet.jpeg"
+ }
+}
