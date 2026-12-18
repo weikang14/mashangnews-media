@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "veg-pesticide-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/veg-pesticide/reel.mp4",
+      "text": "【本地蔬菜农药超标率升至14.1% 农业局拟强制myGAP认证】\n本地蔬菜农药残留不合规率，从2023年的9.0%升至今年上半年的14.1%。农业局拟把自愿的myGAP认证改为强制，时间表还没公布。\n完整内文请到主页帖子看\n\n#蔬菜 #农药 #myGAP #食品安全 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "veg-pesticide-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/veg-pesticide/reel.mp4",
+      "text": "【本地蔬菜农药超标率升至14.1% 农业局拟强制myGAP认证】\n本地蔬菜农药残留不合规率，从2023年的9.0%升至今年上半年的14.1%。农业局拟把自愿的myGAP认证改为强制，时间表还没公布。\n完整内文请到主页帖子看\n\n#蔬菜 #农药 #myGAP #食品安全 #马上知"
+    },
+    {
+      "name": "veg-pesticide-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/veg-pesticide/reel.mp4"
+    },
+    {
+      "name": "veg-pesticide-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/veg-pesticide/reel.mp4"
+    }
+  ]
+}
