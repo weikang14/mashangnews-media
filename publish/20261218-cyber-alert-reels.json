@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "cyber-alert-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/cyber-alert/reel.mp4",
+      "text": "【国安会：大马网络安全威胁等级 24日起上调至「警戒」】\n\n国安会宣布，大马网络安全威胁等级从「中等」上调至「警戒」，本月24日起生效。国安会说局势仍在掌控中，这是因应多国网攻事件的预防措施。\n\n完整内文请到主页帖子看\n\n#网络安全 #国安会 #NACSA #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "cyber-alert-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/cyber-alert/reel.mp4",
+      "text": "【国安会：大马网络安全威胁等级 24日起上调至「警戒」】\n\n国安会宣布，大马网络安全威胁等级从「中等」上调至「警戒」，本月24日起生效。国安会说局势仍在掌控中，这是因应多国网攻事件的预防措施。\n\n完整内文请到主页帖子看\n\n#网络安全 #国安会 #NACSA #马上知"
+    },
+    {
+      "name": "cyber-alert-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/cyber-alert/reel.mp4"
+    },
+    {
+      "name": "cyber-alert-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/cyber-alert/reel.mp4"
+    }
+  ]
+}
