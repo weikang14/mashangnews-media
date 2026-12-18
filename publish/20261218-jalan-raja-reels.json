@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "jalan-raja-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/jalan-raja/reel.mp4",
+      "text": "【独立广场新年节庆 Jalan Raja圣诞起全面封路】\n\nJalan Raja从12月25日到明年1月3日全面封路，配合独立广场新年节庆。跨年夜有8分钟烟花表演，主办方建议搭LRT到占美清真寺站。\n\n完整内文请到主页帖子看\n\n#吉隆坡 #独立广场 #跨年 #封路 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "jalan-raja-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/jalan-raja/reel.mp4",
+      "text": "【独立广场新年节庆 Jalan Raja圣诞起全面封路】\n\nJalan Raja从12月25日到明年1月3日全面封路，配合独立广场新年节庆。跨年夜有8分钟烟花表演，主办方建议搭LRT到占美清真寺站。\n\n完整内文请到主页帖子看\n\n#吉隆坡 #独立广场 #跨年 #封路 #马上知"
+    },
+    {
+      "name": "jalan-raja-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/jalan-raja/reel.mp4"
+    },
+    {
+      "name": "jalan-raja-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/jalan-raja/reel.mp4"
+    }
+  ]
+}
