@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "toner-ban-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261218/toner-ban/reel.mp4",
+      "text": "【含禁用成分氢醌 卫生部下令停售这款爽肤水】\n卫生部下令即时停售 Perfect Skin Extra Strength Rejuvenating Toner（60ml），产品含列管毒药氢醌。消费者可上 NPRA 网站查化妆品通报状态。\n完整内文请到主页帖子看\n\n#卫生部 #化妆品 #氢醌 #护肤 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "toner-ban-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261218/toner-ban/reel.mp4",
+      "text": "【含禁用成分氢醌 卫生部下令停售这款爽肤水】\n卫生部下令即时停售 Perfect Skin Extra Strength Rejuvenating Toner（60ml），产品含列管毒药氢醌。消费者可上 NPRA 网站查化妆品通报状态。\n完整内文请到主页帖子看\n\n#卫生部 #化妆品 #氢醌 #护肤 #马上知"
+    },
+    {
+      "name": "toner-ban-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261218/toner-ban/reel.mp4"
+    },
+    {
+      "name": "toner-ban-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261218/toner-ban/reel.mp4"
+    }
+  ]
+}
