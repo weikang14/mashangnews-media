@@ -1,0 +1,22 @@
+{
+  "cyber-alert-ig-reel": {
+    "ok": true,
+    "id": "17939361516142717",
+    "url": "https://www.instagram.com/reel/DhGBb4kT17M/"
+  },
+  "cyber-alert-fb-reel": {
+    "ok": true,
+    "id": "2367259307374365",
+    "url": "https://www.facebook.com/reel/2367259307374365/"
+  },
+  "cyber-alert-ig-story": {
+    "ok": true,
+    "id": "18093152186277409",
+    "url": "https://www.instagram.com/stories/mashangnews/4054935426304413335"
+  },
+  "cyber-alert-fb-story": {
+    "ok": true,
+    "id": "1631462078731109",
+    "video_id": "1009014301846963"
+  }
+}
