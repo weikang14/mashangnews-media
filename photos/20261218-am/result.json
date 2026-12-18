@@ -1,0 +1,38 @@
+{
+ "sprm": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/17/3746229.webp"
+ },
+ "bridge": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/17/380292.webp"
+ },
+ "wisma": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.kosmo.com.my/wp-content/uploads/2026/09/wisma-putra.jpeg"
+ },
+ "water": {
+  "ok": true,
+  "width": 1080,
+  "height": 722,
+  "source": "https://www.kosmo.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-8.03.01-PM.jpeg"
+ },
+ "uscar": {
+  "ok": true,
+  "width": 899,
+  "height": 600,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261218/AFP__20261012__D2XV29Y__v4__MidRes__ChinaEconomyAutoTrade.jpg/ba4680605c59411ff2cfeea087855e23.jpg"
+ },
+ "oil": {
+  "ok": true,
+  "width": 1195,
+  "height": 755,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/18/4267864.jpeg"
+ }
+}
