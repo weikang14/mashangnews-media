@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "paynet-limit-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261219/paynet-limit/reel.mp4",
+      "text": "【DuitNow转账每笔限1万令吉 即日起生效】\n\nPayNet和各银行公会宣布，即日起DuitNow转账、扫码付款和即时转账每笔上限1万令吉，个人和企业都适用，直到另行通知。措施在国家网络安全威胁等级调高到「警戒」后推出，大额付款可改用IBG或RENTAS。\n\n完整内文请到主页帖子看\n\n#DuitNow #PayNet #网络安全 #转账限额 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "paynet-limit-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261219/paynet-limit/reel.mp4",
+      "text": "【DuitNow转账每笔限1万令吉 即日起生效】\n\nPayNet和各银行公会宣布，即日起DuitNow转账、扫码付款和即时转账每笔上限1万令吉，个人和企业都适用，直到另行通知。措施在国家网络安全威胁等级调高到「警戒」后推出，大额付款可改用IBG或RENTAS。\n\n完整内文请到主页帖子看\n\n#DuitNow #PayNet #网络安全 #转账限额 #马上知"
+    },
+    {
+      "name": "paynet-limit-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261219/paynet-limit/reel.mp4"
+    },
+    {
+      "name": "paynet-limit-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261219/paynet-limit/reel.mp4"
+    }
+  ]
+}
