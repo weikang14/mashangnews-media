@@ -1,9 +1,0 @@
-fuel https://www.chinapress.com.my/wp-content/uploads/2026/12/SB01_19122026_-KPDN_KRISMAS.jpg
-fuel2 https://www.chinapress.com.my/wp-content/uploads/2026/12/20261219-sploo21-armizan-.jpg
-meta https://apicms.thestar.com.my/uploads/images/2026/12/19/4270560.jpg
-flood https://www.orientaldaily.com.my/images/uploads/news/2026/DEC_2026/20261219/WhatsApp_Image_2026-12-19_at_7.20.19_PM.jpeg
-flood2 https://www.orientaldaily.com.my/images/uploads/news/2026/DEC_2026/20261219/collage590.png
-c919 https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e7a9bae59cb0e4ba92e88194e78988e4b8ade59bbde59bbde4baa7e5a4a7e9a39ee69cbac919e4b88ae6b5b7e79bb4e9a39ee6beb3e997a8-e59ca8e4b887e585ac-1.jpg
-c919b https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e7a9bae59cb0e4ba92e88194e78988e4b8ade59bbde59bbde4baa7e5a4a7e9a39ee69cbac919e4b88ae6b5b7e79bb4e9a39ee6beb3e997a8-e59ca8e4b887e585ac.jpg
-lorry https://www.kosmo.com.my/wp-content/uploads/2026/12/15136026-3f00-427c-874e-aa7d416d678d.jpeg
-gopeng https://www.kosmo.com.my/wp-content/uploads/2026/12/da4b0438-126c-4b5c-a053-7b3f8873b29e.jpeg
