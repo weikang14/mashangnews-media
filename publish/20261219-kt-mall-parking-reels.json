@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "kt-mall-parking-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261219/kt-mall-parking/reel.mp4",
+      "text": "【瓜登商场停车场大塞车 妈妈带孩子受困超过2小时】\n瓜拉登嘉楼一家商场的停车场昨晚大塞车，一名妈妈晚上9时准备离开，困在4楼动弹不得，到11时06分才驶出。塞车相信是高峰时段人潮太多。\n完整内文请到主页帖子看\n#瓜拉登嘉楼 #停车场 #年底假期 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "kt-mall-parking-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261219/kt-mall-parking/reel.mp4",
+      "text": "【瓜登商场停车场大塞车 妈妈带孩子受困超过2小时】\n瓜拉登嘉楼一家商场的停车场昨晚大塞车，一名妈妈晚上9时准备离开，困在4楼动弹不得，到11时06分才驶出。塞车相信是高峰时段人潮太多。\n完整内文请到主页帖子看\n#瓜拉登嘉楼 #停车场 #年底假期 #马上知"
+    },
+    {
+      "name": "kt-mall-parking-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261219/kt-mall-parking/reel.mp4"
+    },
+    {
+      "name": "kt-mall-parking-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261219/kt-mall-parking/reel.mp4"
+    }
+  ]
+}
