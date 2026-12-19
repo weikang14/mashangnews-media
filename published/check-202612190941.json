@@ -1,0 +1,73 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "17961177495312100",
+        "time": "2026-12-18T15:05:06+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/DhGCG6lBNvo/",
+        "first_line": "【印尼再削减免费餐预算 今年预算比原定少37.5%】"
+      },
+      {
+        "id": "18112822031634609",
+        "time": "2026-12-18T15:03:09+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhGB7xAjkaA/",
+        "first_line": "【印尼再削减免费餐预算 今年预算比原定少37.5%】"
+      },
+      {
+        "id": "17939361516142717",
+        "time": "2026-12-18T14:59:14+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/DhGBb4kT17M/",
+        "first_line": "【国安会：大马网络安全威胁等级 24日起上调至「警戒」】"
+      },
+      {
+        "id": "18187484713437146",
+        "time": "2026-12-18T14:57:24+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhGBRr2DNIY/",
+        "first_line": "【国安会：大马网络安全威胁等级 24日起上调至「警戒」】"
+      },
+      {
+        "id": "18147935635716258",
+        "time": "2026-12-18T14:54:55+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/DhGA8WjMhM-/",
+        "first_line": "【独立广场新年节庆 Jalan Raja圣诞起全面封路】"
+      },
+      {
+        "id": "18018369293762006",
+        "time": "2026-12-18T14:53:11+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhGAyoYjulP/",
+        "first_line": "【独立广场新年节庆 Jalan Raja圣诞起全面封路】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 32,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
