@@ -47,6 +47,8 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 ]}
 ```
 
+图卡一周对比（2026-12-19 起 7 天）：FB 和 IG 图文项目加一个 `"card": "new"` 或 `"card": "old"`，记下这篇用新版还是旧版图卡，发布程序不读这个字段，只供一周后对比。
+
 快拍的 `file` 可以是 `story.jpg`（照片快拍），也可以直接用 `reel.mp4`（视频快拍，会播放、有声音）：IG 用 `video_url` 发，FB 走主页的 `video_stories` 接口。以前快拍一律当照片发，IG 的 mp4 快拍只剩一张静止图，FB 则回错误 1366046（2026-12-17 起改好）。
 
 `"ai": true` 会给 IG 图文、IG 快拍、IG Reels 和 FB Reels 打开 AI 标签。FB 图文的 API 没有这个选项，要在 FB 网页上编辑帖子补开。
@@ -68,6 +70,7 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 | `tools/publish.py` | 请 GitHub 代为发布到 FB 主页和 IG（工作区用） |
 | `tools/publish_worker.py` | GitHub Actions 里实际调用 Meta API 的程序 |
 | `tools/story_image.py` | 把图卡做成 1080×1920 的快拍图（模糊照片当背景） |
+| `tools/card_v5.py` | 数字主导的新版图卡（1080×1350），2026-12-19 起一周对比用；没有现场照片时 `story_image.py` 的照片参数可以直接用这张图卡 |
 
 测试：`python3 -m pytest -q tools/`
 
