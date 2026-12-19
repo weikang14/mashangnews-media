@@ -1,0 +1,14 @@
+{
+ "fuel": {
+  "ok": true,
+  "width": 1600,
+  "height": 1635,
+  "source": "https://images.unsplash.com/photo-1654334036171-e01e52b2ce8e?w=1600"
+ },
+ "plane": {
+  "ok": true,
+  "width": 1600,
+  "height": 1139,
+  "source": "https://images.unsplash.com/photo-1547475809-3bbfd45a3e63?w=1600"
+ }
+}
