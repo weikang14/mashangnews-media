@@ -60,13 +60,34 @@ def write(d, xy, text, size, fill, stroke=0, sc=None, anchor="mm"):
     d.text(xy, text, font=font(size), fill=fill, stroke_width=stroke, stroke_fill=sc or fill, anchor=anchor)
 
 
+RIBBON_FONTS = [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/noto-cjk/NotoSansCJK-Bold.ttc",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc",
+]
+
+
 def ribbon(tag: str) -> Image.Image:
-    w, h = 600, 72
+    """旧版那种斜红标签：粗体（不用 Black、不加描边）、字距拉开，3 倍大画好再缩小，字边才清楚。"""
+    k = 3
+    w, h = 600 * k, 72 * k
+    rf = next((p for p in RIBBON_FONTS if Path(p).exists()), FONT)
     r = Image.new("RGBA", (w, h), RED + (255,))
     d = ImageDraw.Draw(r)
-    size = fit(d, tag, 44, w - 80, 2)
-    write(d, (w // 2, h // 2), tag, size, WHT, stroke=2)
-    return r.rotate(8, expand=True, resample=Image.BICUBIC)
+    size, gap = 40 * k, 6 * k
+    f = ImageFont.truetype(rf, size)
+    while size > 20 * k and sum(d.textlength(c, font=f) for c in tag) + gap * (len(tag) - 1) > w - 80 * k:
+        size -= 2 * k
+        f = ImageFont.truetype(rf, size)
+    total = sum(d.textlength(c, font=f) for c in tag) + gap * (len(tag) - 1)
+    x = (w - total) / 2
+    for c in tag:
+        # 没有 Noto 粗体时（只有文泉驿常规体），加一点描边补回粗细
+        sw = 0 if "Noto" in rf else k
+        d.text((x, h / 2), c, font=f, fill=WHT, anchor="lm", stroke_width=sw, stroke_fill=WHT)
+        x += d.textlength(c, font=f) + gap
+    r = r.rotate(8, expand=True, resample=Image.BICUBIC)
+    return r.resize((r.width // k, r.height // k), Image.LANCZOS)
 
 
 def make_card(spec: dict, out: Path) -> None:
@@ -98,7 +119,7 @@ def make_card(spec: dict, out: Path) -> None:
         write(d, (W // 2, 1040), spec["line2"], fit(d, spec["line2"], 58, W - 120, 1), WHT, stroke=1)
     d.rectangle([0, H - 120, W, H], fill=YEL)
     write(d, (W // 2, H - 60), spec["bar"], fit(d, spec["bar"], 46, W - 80, 1), BLK, stroke=1)
-    im.save(out, "JPEG", quality=92)
+    im.save(out, "JPEG", quality=95, subsampling=0)
 
 
 if __name__ == "__main__":
