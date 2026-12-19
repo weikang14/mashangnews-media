@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "gopeng-car-fire-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261219/gopeng-car-fire/reel.mp4",
+      "text": "【务边清晨轿车突变火球 57岁司机被民众及时救出】\n霹雳务边工业区今早一辆宝腾Saga突然起火，车身约九成烧毁。57岁司机在消防员抵达前被民众救出，只受轻伤。\n完整内文请到主页帖子看\n#务边 #汽车起火 #霹雳 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "gopeng-car-fire-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261219/gopeng-car-fire/reel.mp4",
+      "text": "【务边清晨轿车突变火球 57岁司机被民众及时救出】\n霹雳务边工业区今早一辆宝腾Saga突然起火，车身约九成烧毁。57岁司机在消防员抵达前被民众救出，只受轻伤。\n完整内文请到主页帖子看\n#务边 #汽车起火 #霹雳 #马上知"
+    },
+    {
+      "name": "gopeng-car-fire-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261219/gopeng-car-fire/reel.mp4"
+    },
+    {
+      "name": "gopeng-car-fire-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261219/gopeng-car-fire/reel.mp4"
+    }
+  ]
+}
