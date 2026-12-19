@@ -1,0 +1,22 @@
+{
+ "fuel": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/SB01_19122026_-KPDN_KRISMAS.jpg"
+ },
+ "fuel2": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261219-sploo21-armizan-.jpg"
+ },
+ "c919": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e7a9bae59cb0e4ba92e88194e78988e4b8ade59bbde59bbde4baa7e5a4a7e9a39ee69cbac919e4b88ae6b5b7e79bb4e9a39ee6beb3e997a8-e59ca8e4b887e585ac-1.jpg"
+ },
+ "c919og": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e7a9bae59cb0e4ba92e88194e78988e4b8ade59bbde59bbde4baa7e5a4a7e9a39ee69cbac919e4b88ae6b5b7e79bb4e9a39ee6beb3e997a8-e59ca8e4b887e585ac-1-aspect-ratio-1600-900.jpg"
+ }
+}
