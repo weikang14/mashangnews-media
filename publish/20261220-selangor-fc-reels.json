@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "selangor-fc-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261220/selangor-fc/reel.mp4",
+      "text": "【雪兰莪FC客场2比0胜古晋城 重返超级联赛榜首】\n雪兰莪今天客场2比0击败古晋城，10场9胜1和累积28分重返榜首（JDT少赛一场）。两队周三在苏丹依布拉欣体育场正面交锋。\n完整内文请到主页帖子看\n\n#雪兰莪FC #超级联赛 #JDT #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "selangor-fc-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261220/selangor-fc/reel.mp4",
+      "text": "【雪兰莪FC客场2比0胜古晋城 重返超级联赛榜首】\n雪兰莪今天客场2比0击败古晋城，10场9胜1和累积28分重返榜首（JDT少赛一场）。两队周三在苏丹依布拉欣体育场正面交锋。\n完整内文请到主页帖子看\n\n#雪兰莪FC #超级联赛 #JDT #马上知"
+    },
+    {
+      "name": "selangor-fc-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261220/selangor-fc/reel.mp4"
+    },
+    {
+      "name": "selangor-fc-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261220/selangor-fc/reel.mp4"
+    }
+  ]
+}
