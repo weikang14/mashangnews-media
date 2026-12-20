@@ -1,0 +1,15 @@
+{
+  "nibong-flood-ig-post": {
+    "ok": true,
+    "id": "18146685679723253",
+    "url": "https://www.instagram.com/p/DhJzoT4kdv1/",
+    "note": "published although media_publish answered: 我们对特定活动进行限制以保护我们的社群。如果认为我们判断有误，请告诉我们。 (HTTP 403, code 4/2207051)"
+  },
+  "nibong-flood-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122117965479558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122117965479558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  }
+}
