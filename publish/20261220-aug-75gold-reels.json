@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "aug-75gold-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261220/aug-75gold/reel.mp4",
+      "text": "【东盟大学运动会 大马75金拿下总冠军】\n第22届东盟大学运动会在吉隆坡闭幕，东道主大马以75金73银49铜拿下总成绩第一。第23届将在2028年由柬埔寨主办。\n完整内文请到主页帖子看\n\n#东盟大学运动会 #AUGKL2026 #大马体育 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "aug-75gold-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261220/aug-75gold/reel.mp4",
+      "text": "【东盟大学运动会 大马75金拿下总冠军】\n第22届东盟大学运动会在吉隆坡闭幕，东道主大马以75金73银49铜拿下总成绩第一。第23届将在2028年由柬埔寨主办。\n完整内文请到主页帖子看\n\n#东盟大学运动会 #AUGKL2026 #大马体育 #马上知"
+    },
+    {
+      "name": "aug-75gold-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261220/aug-75gold/reel.mp4"
+    },
+    {
+      "name": "aug-75gold-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261220/aug-75gold/reel.mp4"
+    }
+  ]
+}
