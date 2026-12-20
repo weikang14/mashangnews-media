@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "gemini-sms-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261220/gemini-sms/reel.mp4",
+      "text": "【安卓新功能 授权后Gemini能读你的简讯】\n谷歌Gemini新功能经用户授权后可读取SMS和RCS简讯，帮忙整理对话、找资讯。先开放给美国付费用户，只支持英文，功能默认关闭。\n完整内文请到主页帖子看\n\n#Gemini #安卓 #谷歌 #AI #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "gemini-sms-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261220/gemini-sms/reel.mp4",
+      "text": "【安卓新功能 授权后Gemini能读你的简讯】\n谷歌Gemini新功能经用户授权后可读取SMS和RCS简讯，帮忙整理对话、找资讯。先开放给美国付费用户，只支持英文，功能默认关闭。\n完整内文请到主页帖子看\n\n#Gemini #安卓 #谷歌 #AI #马上知"
+    },
+    {
+      "name": "gemini-sms-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261220/gemini-sms/reel.mp4"
+    },
+    {
+      "name": "gemini-sms-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261220/gemini-sms/reel.mp4"
+    }
+  ]
+}
