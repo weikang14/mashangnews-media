@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "turkey-quake-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261220/turkey-quake/reel.mp4",
+      "text": "【土耳其东部5.7级地震 27起建筑倒塌报告】\n土耳其东部凡省今天凌晨发生5.7级地震，震源深约10公里，当局接获27起建筑倒塌报告，展开大范围搜救，凡省录得17次余震。\n完整内文请到主页帖子看\n\n#土耳其 #地震 #国际新闻 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "turkey-quake-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261220/turkey-quake/reel.mp4",
+      "text": "【土耳其东部5.7级地震 27起建筑倒塌报告】\n土耳其东部凡省今天凌晨发生5.7级地震，震源深约10公里，当局接获27起建筑倒塌报告，展开大范围搜救，凡省录得17次余震。\n完整内文请到主页帖子看\n\n#土耳其 #地震 #国际新闻 #马上知"
+    },
+    {
+      "name": "turkey-quake-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261220/turkey-quake/reel.mp4"
+    },
+    {
+      "name": "turkey-quake-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261220/turkey-quake/reel.mp4"
+    }
+  ]
+}
