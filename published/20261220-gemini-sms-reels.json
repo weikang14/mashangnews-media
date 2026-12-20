@@ -1,0 +1,22 @@
+{
+  "gemini-sms-ig-reel": {
+    "ok": true,
+    "id": "18123525748777835",
+    "url": "https://www.instagram.com/reel/DhJ05jYBKKZ/"
+  },
+  "gemini-sms-fb-reel": {
+    "ok": true,
+    "id": "1513918647340651",
+    "url": "https://www.facebook.com/reel/1513918647340651/"
+  },
+  "gemini-sms-ig-story": {
+    "ok": true,
+    "id": "18125309128952025",
+    "url": "https://www.instagram.com/stories/mashangnews/4056006290117429787"
+  },
+  "gemini-sms-fb-story": {
+    "ok": true,
+    "id": "1752407609552586",
+    "video_id": "1867848487575363"
+  }
+}
