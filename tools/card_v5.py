@@ -25,8 +25,8 @@ W, H = 1080, 1350
 COLORS = {"red": (215, 38, 30), "yellow": (255, 212, 0), "blue": (30, 136, 229)}
 YEL, BLK, WHT, RED = (255, 212, 0), (14, 14, 14), (255, 255, 255), (215, 38, 30)
 LOGO = Path(__file__).parent / "assets" / "logo.png"
+# 主文字跟斜红标签同一个粗细：用 Bold，不用 Black（2026-12-20 用户要求「字不要太粗，跟标签差不多」）
 FONT_CANDIDATES = [
-    "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
     "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
     "/usr/share/fonts/noto-cjk/NotoSansCJK-Bold.ttc",
 ]
@@ -111,14 +111,15 @@ def make_card(spec: dict, out: Path) -> None:
         ImageDraw.Draw(m).ellipse([0, 0, 107, 107], fill=255)
         im.paste(lg, (W - 152, 36), m)
     d = ImageDraw.Draw(im)
-    write(d, (W // 2, 520), spec["big"], fit(d, spec["big"], 330, 960, 8), accent, stroke=8, sc=BLK)
-    write(d, (W // 2, 730), spec["big_unit"], fit(d, spec["big_unit"], 96, 960, 3), WHT, stroke=3, sc=BLK)
+    # 只给压在照片上的大数字和下一行留细黑边（为了看得清），不再加同色描边加粗
+    write(d, (W // 2, 520), spec["big"], fit(d, spec["big"], 330, 960, 4), accent, stroke=4, sc=BLK)
+    write(d, (W // 2, 730), spec["big_unit"], fit(d, spec["big_unit"], 96, 960, 2), WHT, stroke=2, sc=BLK)
     d.rectangle([60, 830, W - 60, 960], fill=YEL)
-    write(d, (W // 2, 895), spec["line1"], fit(d, spec["line1"], 72, W - 160, 2), BLK, stroke=2)
+    write(d, (W // 2, 895), spec["line1"], fit(d, spec["line1"], 72, W - 160), BLK)
     if spec.get("line2"):
-        write(d, (W // 2, 1040), spec["line2"], fit(d, spec["line2"], 58, W - 120, 1), WHT, stroke=1)
+        write(d, (W // 2, 1040), spec["line2"], fit(d, spec["line2"], 58, W - 120, 1), WHT, stroke=1, sc=BLK)
     d.rectangle([0, H - 120, W, H], fill=YEL)
-    write(d, (W // 2, H - 60), spec["bar"], fit(d, spec["bar"], 46, W - 80, 1), BLK, stroke=1)
+    write(d, (W // 2, H - 60), spec["bar"], fit(d, spec["bar"], 46, W - 80), BLK)
     im.save(out, "JPEG", quality=95, subsampling=0)
 
 
