@@ -1,0 +1,14 @@
+{
+  "tokyo-snow-ig-post": {
+    "ok": true,
+    "id": "17910038724352913",
+    "url": "https://www.instagram.com/p/DhKviMhFfPq/"
+  },
+  "tokyo-snow-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122118092901558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122118092901558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  }
+}
