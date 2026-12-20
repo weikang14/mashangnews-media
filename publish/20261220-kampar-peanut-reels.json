@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "kampar-peanut-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261220/kampar-peanut/reel.mp4",
+      "text": "【金宝逾80年老字号花生厂失火 加工大楼七成烧毁】\n金宝Mambang Diawan一家运作逾80年的花生厂今天傍晚失火，约50呎乘140呎的加工大楼约七成被烧毁，没有人受伤，火势已受控制。\n完整内文请到主页帖子看\n\n#金宝 #火患 #霹雳 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "kampar-peanut-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261220/kampar-peanut/reel.mp4",
+      "text": "【金宝逾80年老字号花生厂失火 加工大楼七成烧毁】\n金宝Mambang Diawan一家运作逾80年的花生厂今天傍晚失火，约50呎乘140呎的加工大楼约七成被烧毁，没有人受伤，火势已受控制。\n完整内文请到主页帖子看\n\n#金宝 #火患 #霹雳 #马上知"
+    },
+    {
+      "name": "kampar-peanut-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261220/kampar-peanut/reel.mp4"
+    },
+    {
+      "name": "kampar-peanut-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261220/kampar-peanut/reel.mp4"
+    }
+  ]
+}
