@@ -1,0 +1,13 @@
+{
+  "airborneo-fare-ig-post": {
+    "ok": false,
+    "error": "no Instagram business account is linked to this Page token"
+  },
+  "airborneo-fare-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122118135537558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122118135537558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  }
+}
