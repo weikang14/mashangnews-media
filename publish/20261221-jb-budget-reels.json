@@ -1,0 +1,18 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "jb-budget-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/jb-budget/reel.mp4",
+      "text": "【新山市政厅2027年预算逾1亿令吉 防洪修路是重点】\n新山市政厅2027年预算拨出超过1亿令吉：防洪3830万令吉做19项工程，道路5150万令吉，交通610万令吉新增5个智能交通灯。\n完整内文请到主页帖子看\n\n#新山 #新山市政厅 #防洪 #马上知"
+    },
+    {
+      "name": "jb-budget-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/jb-budget/reel.mp4"
+    }
+  ]
+}
