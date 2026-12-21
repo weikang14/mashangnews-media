@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "tax-refund-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261221/tax-refund/reel.mp4",
+      "text": "【政府已退还213亿令吉多缴税款 共371万宗个案】\n财政部副部长刘镇东说，截至11月底已退还213亿令吉多缴税款，个人69亿、企业140亿。商家可更新电子发票资料免罚，到2027年底。\n完整内文请到主页帖子看\n\n#退税 #电子发票 #内陆税收局 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "tax-refund-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/tax-refund/reel.mp4",
+      "text": "【政府已退还213亿令吉多缴税款 共371万宗个案】\n财政部副部长刘镇东说，截至11月底已退还213亿令吉多缴税款，个人69亿、企业140亿。商家可更新电子发票资料免罚，到2027年底。\n完整内文请到主页帖子看\n\n#退税 #电子发票 #内陆税收局 #马上知"
+    },
+    {
+      "name": "tax-refund-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261221/tax-refund/reel.mp4"
+    },
+    {
+      "name": "tax-refund-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/tax-refund/reel.mp4"
+    }
+  ]
+}
