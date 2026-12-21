@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "elnino-rain-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261221/elnino-rain/reel.mp4",
+      "text": "【厄尔尼诺来袭 明年2月雨量恐减少40%至60%】\n副部长在上议院说，明年1月北马和东马多地雨量会少20%至40%，2月更少40%至60%，可能出现热浪、烟霾和缺水；目前3座水坝达警告水平。\n完整内文请到主页帖子看\n\n#厄尔尼诺 #天气 #缺水 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "elnino-rain-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/elnino-rain/reel.mp4",
+      "text": "【厄尔尼诺来袭 明年2月雨量恐减少40%至60%】\n副部长在上议院说，明年1月北马和东马多地雨量会少20%至40%，2月更少40%至60%，可能出现热浪、烟霾和缺水；目前3座水坝达警告水平。\n完整内文请到主页帖子看\n\n#厄尔尼诺 #天气 #缺水 #马上知"
+    },
+    {
+      "name": "elnino-rain-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261221/elnino-rain/reel.mp4"
+    },
+    {
+      "name": "elnino-rain-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/elnino-rain/reel.mp4"
+    }
+  ]
+}
