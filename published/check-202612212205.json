@@ -1,0 +1,73 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "18048586028832441",
+        "time": "2026-12-21T07:46:44+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/DhM-U-lKiH4/",
+        "first_line": "【菲参议员在大马使馆外剃光头 为沙巴被判刑7菲人请命】"
+      },
+      {
+        "id": "18172387663437238",
+        "time": "2026-12-21T07:45:26+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhM-OcQjevb/",
+        "first_line": "【菲参议员在大马使馆外剃光头 为沙巴被判刑7菲人请命】"
+      },
+      {
+        "id": "18121272620163826",
+        "time": "2026-12-21T07:42:48+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/DhM95_Mtcbj/",
+        "first_line": "【Aeon Bank 加强App安全 用户须重新登录一次】"
+      },
+      {
+        "id": "18120018188152852",
+        "time": "2026-12-21T07:41:12+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhM9vfMlA0u/",
+        "first_line": "【Aeon Bank 加强App安全 用户须重新登录一次】"
+      },
+      {
+        "id": "18118187510274017",
+        "time": "2026-12-21T07:37:56+0000",
+        "type": "REELS",
+        "url": "https://www.instagram.com/reel/DhM9UYMA7AJ/",
+        "first_line": "【砂盟沙盟表态续挺团结政府 吁安华尽快填补内阁空缺】"
+      },
+      {
+        "id": "17922374715559525",
+        "time": "2026-12-21T07:36:34+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhM9NnAG8kz/",
+        "first_line": "【砂盟沙盟表态续挺团结政府 吁安华尽快填补内阁空缺】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 21,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
