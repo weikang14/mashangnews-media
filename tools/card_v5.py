@@ -157,8 +157,8 @@ def make_card(spec: dict, out: Path) -> None:
         ImageDraw.Draw(m).ellipse([0, 0, 107, 107], fill=255)
         im.paste(lg, (W - 152, 36), m)
     d = ImageDraw.Draw(im)
-    # 只给压在照片上的大数字和下一行留细黑边（为了看得清），不再加同色描边加粗
-    write(d, (W // 2, 520), spec["big"], fit(d, spec["big"], 330, 960, 4), accent, stroke=4, sc=BLK)
+    # 中间的大字不加黑边（2026-12-21 用户：黑边有点老派），只给下一行留细黑边
+    write(d, (W // 2, 520), spec["big"], fit(d, spec["big"], 330, 960), accent)
     write(d, (W // 2, 730), spec["big_unit"], fit(d, spec["big_unit"], 96, 960, 2), WHT, stroke=2, sc=BLK)
     d.rectangle([60, 830, W - 60, 960], fill=YEL)
     write(d, (W // 2, 895), spec["line1"], fit(d, spec["line1"], 72, W - 160), BLK)
