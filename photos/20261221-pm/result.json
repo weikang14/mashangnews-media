@@ -1,0 +1,32 @@
+{
+ "bn-exit": {
+  "ok": true,
+  "width": 1000,
+  "height": 666,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272262.jpeg"
+ },
+ "bn-mk": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/h-TcyVNYZPONgrCCnhuE1BucfNQ=/1200x0/filters:strip_exif()/file/attachments/orphans/435453435345_267883.png"
+ },
+ "elnino": {
+  "ok": true,
+  "width": 1000,
+  "height": 687,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272296.jpeg"
+ },
+ "sotto": {
+  "ok": true,
+  "width": 605,
+  "height": 409,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272282.png"
+ },
+ "valli": {
+  "ok": true,
+  "width": 1240,
+  "height": 874,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272280.JPG"
+ }
+}
