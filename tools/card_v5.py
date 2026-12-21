@@ -8,7 +8,8 @@ spec keys:
   big_unit  数字下面一行，例如 "令吉被骗走"
   line1     黄底标题，例如 "78岁老妇 一个月提款12次"
   line2     白字补充，例如 "有人冒充中国公安打电话恐吓"
-  bar       底部提醒条（黑底黄字），例如 "接到「公安」来电 先挂断再报警"
+  bar       底部黄条，跟旧版一样：两项列表用红点隔开，例如 ["接到来电先挂断", "再打给警方查证"]；
+            也可以只给一句字串
   color     数字颜色：red（突发、防骗）、yellow（民生、天气）、blue（体育、娱乐），默认 red
   photo     可选：现场照片路径，会调暗后铺满当背景
 """
@@ -90,6 +91,50 @@ def ribbon(tag: str) -> Image.Image:
     return r.resize((r.width // k, r.height // k), Image.LANCZOS)
 
 
+def fade_to_black(im: Image.Image) -> Image.Image:
+    """最下面跟旧版一样：从 640px 开始渐暗，下段是一整块实心黑（2026-12-21 用户要求）。
+    旧版 CSS：top 640、高 710，0% 透明 → 45% 0.9 → 65% 起全黑。
+    FB 电脑版用图里的颜色补大图左右空白，下段实心黑让两边补成黑色，不会变黄。"""
+    top, span = 640, 710
+    ov = Image.new("L", (1, span))
+    for y in range(span):
+        t = y / span
+        a = 0.9 * t / 0.45 if t < 0.45 else (0.9 + 0.1 * (t - 0.45) / 0.2 if t < 0.65 else 1.0)
+        ov.putpixel((0, y), int(255 * min(a, 1.0)))
+    mask = Image.new("L", (W, H), 0)
+    mask.paste(ov.resize((W, span)), (0, top))
+    return Image.composite(Image.new("RGB", (W, H), BLK), im, mask)
+
+
+BAR_FONTS = [
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc",
+    "/usr/share/fonts/noto-cjk/NotoSansCJK-Black.ttc",
+]
+
+
+def bottom_bar(d: ImageDraw.ImageDraw, bar) -> None:
+    """跟旧版 v4 一样的底部黄条：高 110、40px 特粗黑字，两项之间一个红点、间距 22。"""
+    items = [bar] if isinstance(bar, str) else [x for x in bar if x]
+    d.rectangle([0, H - 110, W, H], fill=YEL)
+    fp = next((p for p in BAR_FONTS if Path(p).exists()), FONT)
+    size, gap, dot = 40, 22, "●"
+    while True:
+        f = ImageFont.truetype(fp, size)
+        parts = []
+        for i, t in enumerate(items):
+            if i:
+                parts.append((dot, RED))
+            parts.append((t, BLK))
+        total = sum(d.textlength(t, font=f) for t, _ in parts) + gap * (len(parts) - 1)
+        if total <= W - 80 or size <= 24:
+            break
+        size -= 2
+    x, y = (W - total) / 2, H - 55
+    for t, col in parts:
+        d.text((x, y), t, font=f, fill=col, anchor="lm")
+        x += d.textlength(t, font=f) + gap
+
+
 def make_card(spec: dict, out: Path) -> None:
     accent = COLORS.get(spec.get("color", "red"), COLORS["red"])
     im = Image.new("RGB", (W, H), BLK)
@@ -103,6 +148,7 @@ def make_card(spec: dict, out: Path) -> None:
         d = ImageDraw.Draw(im)
         for i in range(-H, W, 60):
             d.line([(i, 0), (i + H, H)], fill=(24, 24, 24), width=18)
+    im = fade_to_black(im)
     rb = ribbon(spec["tag"])
     im.paste(rb, (-60, 40), rb)
     if LOGO.exists():
@@ -118,11 +164,7 @@ def make_card(spec: dict, out: Path) -> None:
     write(d, (W // 2, 895), spec["line1"], fit(d, spec["line1"], 72, W - 160), BLK)
     if spec.get("line2"):
         write(d, (W // 2, 1040), spec["line2"], fit(d, spec["line2"], 58, W - 120, 1), WHT, stroke=1, sc=BLK)
-    # 底部提醒条改成黑底黄字，上缘一条细黄线（2026-12-21 用户要求：FB 大图左右两边不要变成黄色。
-    # FB 用图里面积大的鲜色填两边空白，整条黄底会让两边变黄）
-    d.rectangle([0, H - 120, W, H], fill=BLK)
-    d.rectangle([0, H - 120, W, H - 114], fill=YEL)
-    write(d, (W // 2, H - 57), spec["bar"], fit(d, spec["bar"], 46, W - 80), YEL)
+    bottom_bar(d, spec["bar"])
     im.save(out, "JPEG", quality=95, subsampling=0)
 
 
