@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "frankie-valli-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261221/frankie-valli/reel.mp4",
+      "text": "【《Can't Take My Eyes Off You》原唱 四季合唱团主唱法兰基瓦利逝世 享年92岁】\n四季合唱团主唱法兰基瓦利周日在家中逝世，享年92岁。他以招牌假声闻名，代表作包括《Sherry》和《Can't Take My Eyes Off You》。\n完整内文请到主页帖子看\n\n#FrankieValli #四季合唱团 #娱乐 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "frankie-valli-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/frankie-valli/reel.mp4",
+      "text": "【《Can't Take My Eyes Off You》原唱 四季合唱团主唱法兰基瓦利逝世 享年92岁】\n四季合唱团主唱法兰基瓦利周日在家中逝世，享年92岁。他以招牌假声闻名，代表作包括《Sherry》和《Can't Take My Eyes Off You》。\n完整内文请到主页帖子看\n\n#FrankieValli #四季合唱团 #娱乐 #马上知"
+    },
+    {
+      "name": "frankie-valli-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261221/frankie-valli/reel.mp4"
+    },
+    {
+      "name": "frankie-valli-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/frankie-valli/reel.mp4"
+    }
+  ]
+}
