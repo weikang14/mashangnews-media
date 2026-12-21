@@ -1,0 +1,14 @@
+{
+  "elnino-rain-ig-post": {
+    "ok": true,
+    "id": "18000663450110859",
+    "url": "https://www.instagram.com/p/DhMvjpMD_l0/"
+  },
+  "elnino-rain-fb-post": {
+    "ok": true,
+    "id": "1555173657671218_122118338505558249",
+    "url": "https://www.facebook.com/122114754249558249/posts/122118338505558249",
+    "app": "MASHANGNEWS",
+    "note": "FB 图文的 AI 标签 API 不支持，需要时在网页上补开"
+  }
+}
