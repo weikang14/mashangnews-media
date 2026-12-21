@@ -1,0 +1,26 @@
+{
+ "gps-karim": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/g4x6TRdi_TCCy7EYDXrNDNMnJWs=/1200x0/filters:strip_exif()/file/publisher-c1a3f893382d2b2f8a9aa22a654d9c97/2023/05/b7a77e48ff973dbd0f3527dc8bace67c.jpg"
+ },
+ "padilla": {
+  "ok": true,
+  "width": 1154,
+  "height": 796,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272574.jpg"
+ },
+ "padilla2": {
+  "ok": true,
+  "width": 501,
+  "height": 473,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272560.jpg"
+ },
+ "aeon": {
+  "ok": true,
+  "width": 1240,
+  "height": 827,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/21/4272486.jpg"
+ }
+}
