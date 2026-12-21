@@ -1,0 +1,18 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "hormuz-ship-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/hormuz-ship/reel.mp4",
+      "text": "【霍尔木兹海峡散货船遭不明飞弹击中 船上起火】\n英国海事贸易行动办公室说，一艘散货船在霍尔木兹海峡被不明飞弹击中右舷后方起火，暂无伤亡消息，当局提醒过往船只小心航行。\n完整内文请到主页帖子看\n\n#霍尔木兹海峡 #中东 #航运 #马上知"
+    },
+    {
+      "name": "hormuz-ship-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/hormuz-ship/reel.mp4"
+    }
+  ]
+}
