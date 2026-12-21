@@ -8,7 +8,7 @@ spec keys:
   big_unit  数字下面一行，例如 "令吉被骗走"
   line1     黄底标题，例如 "78岁老妇 一个月提款12次"
   line2     白字补充，例如 "有人冒充中国公安打电话恐吓"
-  bar       底部黄条提醒，例如 "接到「公安」来电 先挂断再报警"
+  bar       底部提醒条（黑底黄字），例如 "接到「公安」来电 先挂断再报警"
   color     数字颜色：red（突发、防骗）、yellow（民生、天气）、blue（体育、娱乐），默认 red
   photo     可选：现场照片路径，会调暗后铺满当背景
 """
@@ -118,8 +118,11 @@ def make_card(spec: dict, out: Path) -> None:
     write(d, (W // 2, 895), spec["line1"], fit(d, spec["line1"], 72, W - 160), BLK)
     if spec.get("line2"):
         write(d, (W // 2, 1040), spec["line2"], fit(d, spec["line2"], 58, W - 120, 1), WHT, stroke=1, sc=BLK)
-    d.rectangle([0, H - 120, W, H], fill=YEL)
-    write(d, (W // 2, H - 60), spec["bar"], fit(d, spec["bar"], 46, W - 80), BLK)
+    # 底部提醒条改成黑底黄字，上缘一条细黄线（2026-12-21 用户要求：FB 大图左右两边不要变成黄色。
+    # FB 用图里面积大的鲜色填两边空白，整条黄底会让两边变黄）
+    d.rectangle([0, H - 120, W, H], fill=BLK)
+    d.rectangle([0, H - 120, W, H - 114], fill=YEL)
+    write(d, (W // 2, H - 57), spec["bar"], fit(d, spec["bar"], 46, W - 80), YEL)
     im.save(out, "JPEG", quality=95, subsampling=0)
 
 
