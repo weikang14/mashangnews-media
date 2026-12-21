@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "ic-lost-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261221/ic-lost/reel.mp4",
+      "text": "【报失身份证即日起自动失效 国民登记局与警方系统整合】\n国民登记局与警方系统整合，民众报失的身份证会自动失效，补发后旧卡不能再用。遗失后先报警，再到登记局补办。\n完整内文请到主页帖子看\n\n#身份证 #国民登记局 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "ic-lost-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/ic-lost/reel.mp4",
+      "text": "【报失身份证即日起自动失效 国民登记局与警方系统整合】\n国民登记局与警方系统整合，民众报失的身份证会自动失效，补发后旧卡不能再用。遗失后先报警，再到登记局补办。\n完整内文请到主页帖子看\n\n#身份证 #国民登记局 #马上知"
+    },
+    {
+      "name": "ic-lost-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261221/ic-lost/reel.mp4"
+    },
+    {
+      "name": "ic-lost-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/ic-lost/reel.mp4"
+    }
+  ]
+}
