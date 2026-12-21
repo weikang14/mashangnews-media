@@ -1,0 +1,20 @@
+{
+ "mu-arsenal": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/21/3748857.webp"
+ },
+ "starship": {
+  "ok": true,
+  "width": 900,
+  "height": 600,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261221/AFP__20261219__E32H32P__v1__MidRes__UsSpaceSpacexLaunch.jpg/62e7d56c068347fb6f33bb542260504f.jpg"
+ },
+ "hormuz-ship": {
+  "ok": true,
+  "width": 1600,
+  "height": 1066,
+  "source": "https://images.unsplash.com/photo-1714638769201-fb0b88589eb6?w=1600"
+ }
+}
