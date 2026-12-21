@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "indo-plane-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261221/indo-plane/reel.mp4",
+      "text": "【印尼巴布亚客机冲出跑道 4名乘客受轻伤】\n印尼一架 Trigana Air 客机起飞后出现技术问题折返，在南巴布亚 Kepi 机场降落时冲出跑道，4名乘客轻伤送院。\n完整内文请到主页帖子看\n\n#印尼 #飞机意外 #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "indo-plane-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/indo-plane/reel.mp4",
+      "text": "【印尼巴布亚客机冲出跑道 4名乘客受轻伤】\n印尼一架 Trigana Air 客机起飞后出现技术问题折返，在南巴布亚 Kepi 机场降落时冲出跑道，4名乘客轻伤送院。\n完整内文请到主页帖子看\n\n#印尼 #飞机意外 #马上知"
+    },
+    {
+      "name": "indo-plane-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261221/indo-plane/reel.mp4"
+    },
+    {
+      "name": "indo-plane-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/indo-plane/reel.mp4"
+    }
+  ]
+}
