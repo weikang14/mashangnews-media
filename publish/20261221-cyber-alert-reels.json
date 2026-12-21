@@ -1,0 +1,32 @@
+{
+  "ai": true,
+  "items": [
+    {
+      "name": "cyber-alert-ig-reel",
+      "target": "ig",
+      "type": "reel",
+      "file": "posts/20261221/cyber-alert/reel.mp4",
+      "text": "【国家网安威胁级别12月24日起调高至「警戒」 关键机构须做12项措施】\nNacsa 宣布12月24日起把网络威胁级别由「中等」调高至「警戒」，原因是AI网攻更快更大，关键机构须做12项预防措施。\n完整内文请到主页帖子看\n\n#网络安全 #Nacsa #马上知",
+      "thumb_offset_ms": 4800
+    },
+    {
+      "name": "cyber-alert-fb-reel",
+      "target": "fb",
+      "type": "reel",
+      "file": "posts/20261221/cyber-alert/reel.mp4",
+      "text": "【国家网安威胁级别12月24日起调高至「警戒」 关键机构须做12项措施】\nNacsa 宣布12月24日起把网络威胁级别由「中等」调高至「警戒」，原因是AI网攻更快更大，关键机构须做12项预防措施。\n完整内文请到主页帖子看\n\n#网络安全 #Nacsa #马上知"
+    },
+    {
+      "name": "cyber-alert-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261221/cyber-alert/reel.mp4"
+    },
+    {
+      "name": "cyber-alert-fb-story",
+      "target": "fb",
+      "type": "story",
+      "file": "posts/20261221/cyber-alert/reel.mp4"
+    }
+  ]
+}
