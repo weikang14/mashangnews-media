@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "korea-wedding-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261222/korea-wedding/card.jpg",
+      "text": "【韩国明年起登记结婚 每对新人可领100万韩圜】\n\n韩国总统府社会老化暨人口政策委员会宣布，明年1月1日起登记结婚的新人，每对可领取100万韩圜（约3118令吉）的结婚补贴，明年下半年开放申请。\n\n▪️ 统计显示，韩国去年的新婚夫妇有97.2万对，按年增加2.1%，是首次回升\n▪️ 不过，初婚夫妇当中有49.3%还没有孩子\n▪️ 这项措施是韩国鼓励结婚、应对低生育率的一部分\n\n小编：100万韩圜（约3118令吉）够不够让年轻人更想结婚？如果大马也推出结婚红包，你觉得要多少钱才有吸引力，还是房价和生活费才是关键？\n\n图：Unsplash／Allef Vinicius（示意图）\n\n#韩国 #结婚补贴 #低生育率 #马上知"
+    },
+    {
+      "name": "korea-wedding-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261222/korea-wedding/story.jpg"
+    }
+  ]
+}
