@@ -1,5 +1,0 @@
-epf https://images.unsplash.com/photo-1559526324-593bc073d938?w=2400
-klcc https://images.unsplash.com/photo-1738681172857-4fb5dfe22f14?w=2400
-klcc2 https://images.unsplash.com/photo-1768466246117-d64a918528af?w=2400
-kim https://upload.wikimedia.org/wikipedia/commons/9/93/Kim_Jong-un_2024.jpg https://commons.wikimedia.org/
-istana https://upload.wikimedia.org/wikipedia/commons/5/52/Malaysian_National_Palace_Main_Gate_%286758948437%29.jpg https://commons.wikimedia.org/

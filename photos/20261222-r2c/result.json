@@ -1,0 +1,31 @@
+{
+ "epf": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1559526324-593bc073d938?w=2400"
+ },
+ "klcc": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1738681172857-4fb5dfe22f14?w=2400"
+ },
+ "klcc2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://images.unsplash.com/photo-1768466246117-d64a918528af?w=2400"
+ },
+ "kim": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kim_Jong-un_2024.jpg"
+ },
+ "istana": {
+  "ok": true,
+  "width": 2400,
+  "height": 653,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Malaysian_National_Palace_Main_Gate_%286758948437%29.jpg"
+ }
+}
