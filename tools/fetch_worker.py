@@ -15,6 +15,7 @@ import json
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
@@ -25,6 +26,9 @@ MAX_BYTES = 15 * 1024 * 1024
 MAX_SIDE = 2400
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+# Wikimedia answers a browser-like UA from GitHub runners with HTTP 429; its policy asks
+# automated clients for a descriptive UA with a contact URL.
+WIKI_UA = "MashangNewsPhotoFetcher/1.0 (https://github.com/weikang14/mashangnews-media)"
 
 
 def parse_request(text: str) -> list[tuple[str | None, str | None, str | None]]:
@@ -42,7 +46,8 @@ def parse_request(text: str) -> list[tuple[str | None, str | None, str | None]]:
 
 
 def download(url: str, referer: str | None) -> bytes:
-    headers = {"User-Agent": UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}
+    ua = WIKI_UA if re.search(r"(^|\.)(wikimedia|wikipedia)\.org$", urllib.parse.urlsplit(url).hostname or "") else UA
+    headers = {"User-Agent": ua, "Accept": "image/avif,image/webp,image/*,*/*;q=0.8"}
     if referer:
         headers["Referer"] = referer
     req = urllib.request.Request(url, headers=headers)
