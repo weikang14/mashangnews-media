@@ -1,14 +1,26 @@
 # 马上知 MaShang News · 素材仓库
 
-马上知用的公开素材仓库：Claude 把做好的图卡和 Reels 推到这里，再由这个仓库的 GitHub 发布任务用自己的 Meta App（MASHANGNEWS）发到 Facebook 和 Instagram（2026-12-11 起取代 Buffer）。仓库必须保持**公开**，Instagram 才抓得到文件。
+马上知用的公开素材仓库：Claude 把做好的图卡和快拍图推到这里，再由这个仓库的 GitHub 发布任务用自己的 Meta App（MASHANGNEWS）发到 Facebook 和 Instagram（2026-12-11 起取代 Buffer）。仓库必须保持**公开**，Instagram 才抓得到文件。
+
+## 现行发布做法（2026-12-22 起）
+
+1. **不开 AI 标签**：发布清单写 `"ai": false`，浏览器发帖也不开，不再去 FB 网页补开。
+2. **不用 VoiceStudio**：不做克隆声音旁白。
+3. **IG 不点赞、不 Repost**：发出后不用浏览器去点赞或转发（之前会触发 IG 真人验证）。
+4. **FB 主页图文试行用浏览器发**：在主页创建帖子，发出后点「分享」→「分享到小组」，每篇最多 9 个小组（规则文档里「可以发」的小组，加上分享列表里其他能发的小组；暂停或不发的小组照旧跳过）。浏览器发不了才用这里的 API 发 FB 图文。每轮照样读出共花多少 token 和美元。
+5. **不发 Reels**：FB 和 IG 都不发 Reels；IG 和 FB 快拍都用图卡做的 `story.jpg`。
+6. **选新闻**：优先政治、民生、科技、娱乐这类高流量新闻；不再因为 3R 或涉及未成年人而不选，但文案保持中立、不带风向，涉及未成年人的不写名字、不用能认出孩子的照片。
+7. **图卡一律用高清图**：照片短边至少 1080 px，用原图做图卡；图卡存 JPEG 品质 95。
+
+IG 图文和两边快拍仍由这里的发布任务发。完整规则在 Claude Docs《马上知 发布规则》和 mashang-news-api 技能里。
 
 ## 文件夹
 
 | 文件夹 | 放什么 |
 |---|---|
-| `posts/日期/` | 每一轮做好的图卡、快拍图、Reels。发出后 3 天就可以清掉 |
-| `music/warm/` | 温和的纯音乐，例如钢琴、木吉他，一般新闻用 |
-| `music/calm/` | 低沉安静的纯音乐，用于水灾、意外等沉重题材 |
+| `posts/日期/` | 每一轮做好的图卡和快拍图（2026-12-22 起不做 Reels）。发出后 3 天就可以清掉 |
+| `music/warm/` | 温和的纯音乐，例如钢琴、木吉他，一般新闻用（Reels 暂停期间不用） |
+| `music/calm/` | 低沉安静的纯音乐，用于水灾、意外等沉重题材（Reels 暂停期间不用） |
 | `fetch/`、`photos/日期-批次/` | 新闻照片自动下载（见下方） |
 | `publish/`、`published/` | 直接发到 FB 和 IG（见下方） |
 | `tools/` | Claude 用的小工具（见下方） |
@@ -19,7 +31,8 @@
 Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库。所以改由 GitHub Actions 代为下载：
 
 1. Claude 执行 `python3 tools/fetch_photos.py 批次名 名称=图片网址 …`，把下载请求写进 `fetch/批次名.txt` 并推送。
-2. 推送会自动触发 `.github/workflows/fetch-photos.yml`：GitHub 的机器下载照片，转成 JPEG（长边最多 2400 px），存到 `photos/批次名/`，每一张成功或失败写在 `result.json`。
+2. 推送会自动触发 `.github/workflows/fetch-photos.yml`：GitHub 的机器下载照片，转成 JPEG（长边最多 2400 px，品质 95），存到 `photos/批次名/`，每一张成功或失败写在 `result.json`。
+   - 图卡一律用高清图（2026-12-22 起）：图片网址尽量用原图（去掉网址里的缩图尺寸），下载后短边不到 1080 px 就换来源，不把小图硬放大。
 3. 工作区每 10 秒拉一次，看到 `result.json` 就拿到照片了，通常 20–40 秒。
 
 这个仓库是公开的，GitHub Actions 不收费。
@@ -34,24 +47,23 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 4. Instagram 发图文时常回错误 2207051「限制特定活动」（Meta 判为可能是垃圾内容），但帖子多半其实已经发出，有时要一两分钟后才出现。发布程序报错后会每 30 秒查一次、最多查 3 分钟（看容器状态和最近帖子的第一行文案），已经发出就记为成功并附注，不会重发；3 分钟后还没出现才记为失败。
 5. 同一批里 IG 图文和 IG Reels 一律先发，FB 的同款帖子后发（2026-12-13 起）。以前 IG 图文都排在同款 FB 图文后面几秒，每篇都回 2207051；IG Reels 一直先发，从没出错。
 
-清单格式（每一项一个帖子，`target` 是 `fb` 或 `ig`，`type` 是 `post`、`story` 或 `reel`）：
+清单格式（每一项一个帖子，`target` 是 `fb` 或 `ig`，`type` 是 `post`、`story` 或 `reel`）。2026-12-22 起的每篇清单（不发 Reels、不开 AI 标签、FB 图文由浏览器发）：
 
 ```json
-{"ai": true, "items": [
-  {"name": "短名-fb-post",  "target": "fb", "type": "post",  "file": "posts/日期/短名/card.jpg",  "text": "全文"},
+{"ai": false, "items": [
   {"name": "短名-ig-post",  "target": "ig", "type": "post",  "file": "posts/日期/短名/card.jpg",  "text": "全文"},
   {"name": "短名-ig-story", "target": "ig", "type": "story", "file": "posts/日期/短名/story.jpg"},
-  {"name": "短名-ig-reel",  "target": "ig", "type": "reel",  "file": "posts/日期/短名/reel.mp4", "text": "文案", "thumb_offset_ms": 4800},
-  {"name": "短名-fb-reel",  "target": "fb", "type": "reel",  "file": "posts/日期/短名/reel.mp4", "text": "文案"},
   {"name": "短名-fb-story", "target": "fb", "type": "story", "file": "posts/日期/短名/story.jpg"}
 ]}
 ```
 
-图卡一周对比（2026-12-19 起 7 天）：FB 和 IG 图文项目加一个 `"card": "new"` 或 `"card": "old"`，记下这篇用新版还是旧版图卡，发布程序不读这个字段，只供一周后对比。
+浏览器发不了 FB 图文时，加一项 `{"name": "短名-fb-post", "target": "fb", "type": "post", "file": "posts/日期/短名/card.jpg", "text": "全文"}`，用同一个批次名重跑。发布程序仍支持 `reel`（`{"type": "reel", "file": ".../reel.mp4", "text": "文案", "thumb_offset_ms": 4800}`），用户说恢复 Reels 时再用。
 
-快拍的 `file` 可以是 `story.jpg`（照片快拍），也可以直接用 `reel.mp4`（视频快拍，会播放、有声音）：IG 用 `video_url` 发，FB 走主页的 `video_stories` 接口。以前快拍一律当照片发，IG 的 mp4 快拍只剩一张静止图，FB 则回错误 1366046（2026-12-17 起改好）。
+图卡一周对比（2026-12-19 起）：2026-12-21 已停用，每篇都用旧版 v4 图卡，不用再加 `"card"` 字段（发布程序本来就不读它）。
 
-`"ai": true` 会给 IG 图文、IG 快拍、IG Reels 和 FB Reels 打开 AI 标签。FB 图文的 API 没有这个选项，要在 FB 网页上编辑帖子补开。
+快拍的 `file` 2026-12-22 起一律用 `story.jpg`（图卡做的 1080×1920 快拍图）。发布程序也支持 `reel.mp4` 视频快拍（IG 用 `video_url`，FB 走 `video_stories`），Reels 暂停期间不用。
+
+`"ai"` 控制 IG 图文、IG 快拍、IG Reels 和 FB Reels 的 AI 标签：2026-12-22 起写 `false`（不开）。FB 图文的 API 本来就没有这个选项，也不再去网页补开。
 
 **Meta App 设置（已完成，留作记录）**：App「MASHANGNEWS」，两个用例「管理公共主页的所有事务」「管理 Instagram 上的消息和内容」，已切到正式模式（开发模式发的帖只有自己看得到）。Token 要重拿时：Graph API Explorer 选这个 App → 勾 `pages_show_list`、`pages_read_engagement`、`pages_manage_posts`、`instagram_basic`、`instagram_content_publish`、`business_management` → Generate → Access Token 调试工具「Extend Access Token」→ 用延长后的 Token 查 `<主页ID>?fields=name,access_token`，得到永不过期的主页 Token → 存进 `META_PAGE_TOKEN`。
 
@@ -66,15 +78,18 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 |---|---|
 | `tools/fetch_photos.py` | 请 GitHub 代为下载新闻照片（工作区用） |
 | `tools/fetch_worker.py` | GitHub Actions 里实际下载照片的程序 |
-| `tools/mix_music.py` | 把 `music/` 里的背景音乐混进无声的 Reels |
+| `tools/mix_music.py` | 把 `music/` 里的背景音乐混进无声的 Reels（Reels 暂停期间不用） |
+| `tools/voiceover.py` | Reels 旁白后期（2026-12-22 起不用 VoiceStudio，不再使用） |
 | `tools/publish.py` | 请 GitHub 代为发布到 FB 主页和 IG（工作区用） |
 | `tools/publish_worker.py` | GitHub Actions 里实际调用 Meta API 的程序 |
-| `tools/story_image.py` | 把图卡做成 1080×1920 的快拍图（模糊照片当背景） |
-| `tools/card_v5.py` | 数字主导的新版图卡（1080×1350），2026-12-19 起一周对比用；没有现场照片时 `story_image.py` 的照片参数可以直接用这张图卡 |
+| `tools/story_image.py` | 把图卡做成 1080×1920 的快拍图（模糊照片当背景，JPEG 品质 95）；2026-12-22 起 IG 和 FB 快拍都用它 |
+| `tools/card_v5.py` | 数字主导的新版图卡（1080×1350），2026-12-21 起停用，只留作记录 |
 
 测试：`python3 -m pytest -q tools/`
 
 ## 背景音乐
+
+2026-12-22 起不发 Reels，下面的音乐暂时用不到；用户说恢复 Reels 时照这里做。
 
 - **来源**：用 **Meta Sound Collection**（Meta 官方的免费音乐库）。里面的曲子可以免费用在 Facebook 和 Instagram 的视频里，商业用途也可以，不容易被判版权。
 - **不要用**：

@@ -22,7 +22,7 @@ def make_story(card_path: Path, photo_path: Path, out: Path) -> None:
     bg = ImageEnhance.Brightness(bg).enhance(0.35)
     small = card.resize((960, round(card.height * 960 / card.width)), Image.LANCZOS)
     bg.paste(small, (60, (H - small.height) // 2))
-    bg.save(out, "JPEG", quality=90)
+    bg.save(out, "JPEG", quality=95, subsampling=0)
 
 
 if __name__ == "__main__":

@@ -71,7 +71,7 @@ def to_jpeg(data: bytes) -> tuple[bytes, int, int]:
     if max(img.size) > MAX_SIDE:
         img.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
     buf = io.BytesIO()
-    img.save(buf, "JPEG", quality=92)
+    img.save(buf, "JPEG", quality=95)
     return buf.getvalue(), img.width, img.height
 
 
