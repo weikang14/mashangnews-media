@@ -1,0 +1,50 @@
+{
+ "zahid-mk": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/Rf2msmdXCeN5GiJ4WMx1k0pZEV4=/1200x0/filters:strip_exif()/file/attachments/orphans/WhatsApp-Image-2026-12-21-at-1111_254802.jpg"
+ },
+ "khaled-mk": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/Ra8tyfFFH3IZ2QeeWU1lZhVNOuo=/1200x0/filters:strip_exif()/file/attachments/orphans/aide12_999693.jpg"
+ },
+ "swear-mk": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/elpXhVD5Ts706O1nM5oL1JXJ7c8=/1200x0/filters:strip_exif()/file/attachments/orphans/34534534_973252.png"
+ },
+ "penang": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/W7sLEF8cUmk/download?force=true"
+ },
+ "gold": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/iYsrkq5qq0Q/download?force=true"
+ },
+ "durian": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/WWtfOjbA-14/download?force=true"
+ },
+ "wedding": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/Iv3yJpmOmZc/download?force=true"
+ },
+ "jbsign": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/kVaYMY4NHqE/download?force=true"
+ },
+ "banking": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/Q59HmzK38eQ/download?force=true"
+ }
+}
