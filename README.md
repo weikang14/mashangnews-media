@@ -7,12 +7,12 @@
 1. **不开 AI 标签（FB 和 IG 都不开）**：发布清单写 `"ai": false`，浏览器发帖也不开，不再去 FB 网页补开。
 2. **不用 VoiceStudio**：不做克隆声音旁白。
 3. **IG 不点赞、不 Repost**：发出后不用浏览器去点赞或转发（之前会触发 IG 真人验证）。
-4. **FB 主页图文试行用浏览器发**：在主页创建帖子，发出后点「分享」→「分享到小组」，每篇最多 9 个小组（规则文档里「可以发」的小组，加上分享列表里其他能发的小组；暂停或不发的小组照旧跳过；暂时不限每个小组的篇数）。浏览器发不了才用这里的 API 发 FB 图文。每轮照样读出共花多少 token 和美元。
-5. **不发 Reels**：FB 和 IG 都不发 Reels；IG 和 FB 快拍都用图卡做的 `story.jpg`。
+4. **FB 主页图文试行用浏览器发**：在主页「创建帖子」窗口上传图卡、贴全文，发布前在同一个窗口里点「分享到小组」选小组（每篇最多 9 个：规则文档里「可以发」的，加上列表里其他能发的；暂停或不发的小组照旧跳过；暂时不限每个小组的篇数），再打开「分享到快拍」，AI 标签和速推保持关，然后按「发布」。不是发布后再去分享那篇帖子。浏览器发不了才用这里的 API 发 FB 图文和 FB 快拍。每轮照样读出共花多少 token 和美元。
+5. **不发 Reels**：FB 和 IG 都不发 Reels。IG 快拍用图卡做的 `story.jpg`（API 发）；FB 快拍在创建帖子窗口里用「分享到快拍」一起发。
 6. **选新闻**：本地和国际/邻国新闻都发，优先政治、民生、科技、娱乐这类高流量新闻；不再因为 3R 或涉及未成年人而不选，但文案保持中立、不带风向，涉及未成年人的不写名字、不用能认出孩子的照片。
 7. **图卡一律用高清图**：照片短边至少 1080 px，用原图做图卡；图卡存 JPEG 品质 95。
 
-IG 图文和两边快拍仍由这里的发布任务发。完整规则在 Claude Docs《马上知 发布规则》和 mashang-news-api 技能里。
+IG 图文和 IG 快拍仍由这里的发布任务发。完整规则在 Claude Docs《马上知 发布规则》和 mashang-news-api 技能里。
 
 ## 文件夹
 
@@ -52,16 +52,15 @@ Claude 的云端工作区连不上新闻网站，但可以推送到这个仓库�
 ```json
 {"ai": false, "items": [
   {"name": "短名-ig-post",  "target": "ig", "type": "post",  "file": "posts/日期/短名/card.jpg",  "text": "全文"},
-  {"name": "短名-ig-story", "target": "ig", "type": "story", "file": "posts/日期/短名/story.jpg"},
-  {"name": "短名-fb-story", "target": "fb", "type": "story", "file": "posts/日期/短名/story.jpg"}
+  {"name": "短名-ig-story", "target": "ig", "type": "story", "file": "posts/日期/短名/story.jpg"}
 ]}
 ```
 
-浏览器发不了 FB 图文时，加一项 `{"name": "短名-fb-post", "target": "fb", "type": "post", "file": "posts/日期/短名/card.jpg", "text": "全文"}`，用同一个批次名重跑。发布程序仍支持 `reel`（`{"type": "reel", "file": ".../reel.mp4", "text": "文案", "thumb_offset_ms": 4800}`），用户说恢复 Reels 时再用。
+浏览器发不了 FB 图文时，加 `{"name": "短名-fb-post", "target": "fb", "type": "post", "file": "posts/日期/短名/card.jpg", "text": "全文"}` 和 `{"name": "短名-fb-story", "target": "fb", "type": "story", "file": "posts/日期/短名/story.jpg"}` 两项，用同一个批次名重跑；只是「分享到快拍」开关打不开时，只补 fb-story。发布程序仍支持 `reel`（`{"type": "reel", "file": ".../reel.mp4", "text": "文案", "thumb_offset_ms": 4800}`），用户说恢复 Reels 时再用。
 
 图卡一周对比（2026-12-19 起）：2026-12-21 已停用，每篇都用旧版 v4 图卡，不用再加 `"card"` 字段（发布程序本来就不读它）。
 
-快拍的 `file` 2026-12-22 起一律用 `story.jpg`（图卡做的 1080×1920 快拍图）。发布程序也支持 `reel.mp4` 视频快拍（IG 用 `video_url`，FB 走 `video_stories`），Reels 暂停期间不用。
+API 快拍的 `file` 2026-12-22 起一律用 `story.jpg`（图卡做的 1080×1920 快拍图）。发布程序也支持 `reel.mp4` 视频快拍（IG 用 `video_url`，FB 走 `video_stories`），Reels 暂停期间不用。
 
 `"ai"` 控制 IG 图文、IG 快拍、IG Reels 和 FB Reels 的 AI 标签：2026-12-22 起写 `false`（不开）。FB 图文的 API 本来就没有这个选项，也不再去网页补开。
 
