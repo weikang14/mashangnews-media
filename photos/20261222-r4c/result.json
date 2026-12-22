@@ -1,0 +1,20 @@
+{
+ "istana": {
+  "ok": true,
+  "width": 2400,
+  "height": 1595,
+  "source": "https://images.unsplash.com/photo-1731363106365-30bd5e6a4f7b?w=2400"
+ },
+ "gold": {
+  "ok": true,
+  "width": 2400,
+  "height": 1351,
+  "source": "https://images.unsplash.com/photo-1697380582263-ba9f5ef8cefa?w=2400"
+ },
+ "klbldg": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://images.unsplash.com/photo-1518654706330-98894733b843?w=2400"
+ }
+}
