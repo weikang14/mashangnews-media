@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "bursa-bnm-web-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261222/bursa-bnm-web/card.jpg",
+      "text": "【网安级别将调高 大马交易所和国行网站限制访问】\n\n国家网络威胁级别将在12月24日调高，大马交易所（Bursa Malaysia）和国家银行已加强防护，限制部分网站的访问。\n\n▪️ 大马交易所的网站已转到 my.bursamalaysia.com\n▪️ 国行部分网页和网上服务暂时受到限制\n▪️ 证券监督委员会（SC）的网站运作正常\n▪️ 国行说，网络银行和电子付款可能会出现短暂中断，但这和存款安全无关\n▪️ 国家网络安全局（Nacsa）早前宣布，12月24日起把威胁级别由「中等」调高至「警戒」\n\n小编：如果这几天网上银行或电子钱包突然用不了，你会怎么应对？会不会先准备一些现金，或者多准备一个付款方式备用？\n\n图：Unsplash／rupixen（示意图）\n\n#网络安全 #国家银行 #大马交易所 #马上知"
+    },
+    {
+      "name": "bursa-bnm-web-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261222/bursa-bnm-web/story.jpg"
+    }
+  ]
+}
