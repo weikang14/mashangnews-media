@@ -1,0 +1,75 @@
+{
+ "johan-cp": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/amirudin-shari-johan-mahmood-merican-sworn-in-istana-negara-2026.jpg"
+ },
+ "johan-mm": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/22/380972.webp"
+ },
+ "wanrosdy": {
+  "ok": true,
+  "width": 1240,
+  "height": 826,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4274000.jpg"
+ },
+ "ashraf": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e998bfe696afe68b89e5a4abefbc9ae58db8e4b88be4babae6b091e4bfa1e68998e5b180e4b8bbe5b8ade8818c-e59d9ae5ae88e4bfa1e5bfb5e7bba7e7bbade4b8ba-aspect-ratio-1600-900.jpg"
+ },
+ "sixmp": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/22/380940.webp"
+ },
+ "bingkas": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/FB_1222__BINGKAS.jpg"
+ },
+ "entity": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/22/380938.webp"
+ },
+ "semantan-star": {
+  "ok": true,
+  "width": 1000,
+  "height": 645,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4273960.jpeg"
+ },
+ "semantan-sinar": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/22/3750292.webp"
+ },
+ "roblox": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e7be8ee59bbde8b5b7e8af89roblox-e68c87e8afafe5afbce5aeb6e995bfe58f8ae8bf9de584bfe7aba5e99a90e7a781e6b395-aspect-ratio-1600-900.jpg"
+ },
+ "korea": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e99fa9e59bbde8b7a8e59bbde8bfbde68d95146e5908de5ab8ce78aaf-e4bb8ee5a4a7e9a9ace7ad897e59bbde68abce8bf94-aspect-ratio-1600-900.jpg"
+ },
+ "bangkok": {
+  "ok": true,
+  "width": 1117,
+  "height": 638,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4273967.png"
+ },
+ "ecb": {
+  "ok": true,
+  "width": 1240,
+  "height": 825,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4273809.jpg"
+ }
+}
