@@ -325,6 +325,16 @@ def top_posts(days: int = 28, limit: int = 10) -> dict:
                      "first_line": (p.get("message") or "").split("\n")[0][:80]})
     rows.sort(key=lambda r: r["views"] or 0, reverse=True)
     out = {"ok": not metric_error, "page_name": name, "days": days, "posts_read": len(rows), "top": rows[:limit]}
+    if posts and not any(r["views"] for r in rows):  # every post reads 0: show what Meta actually sent back
+        out["sample_insights"] = posts[0].get("insights", "missing")
+        probe = {}
+        for metric in ("post_media_view", "post_total_media_view_unique", "post_clicks", "post_reactions_by_type_total"):
+            try:
+                probe[metric] = call("GET", f"{posts[min(30, len(posts) - 1)]['id']}/insights",
+                                     params={"metric": metric}).get("data", [])
+            except MetaError as e:
+                probe[metric] = str(e)
+        out["probe"] = probe
     if metric_error:
         out["error"] = metric_error
     return out
