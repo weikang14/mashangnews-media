@@ -1,0 +1,11 @@
+{
+  "canada-cyber-ig-post": {
+    "ok": true,
+    "id": "17918770677657970",
+    "url": "https://www.instagram.com/p/DhSpqUfj9Y9/"
+  },
+  "canada-cyber-ig-story": {
+    "ok": false,
+    "error": "影音内容还未就绪，无法发布，请稍等 (HTTP 400, code 9007/2207027); not live after 180s of checking"
+  }
+}
