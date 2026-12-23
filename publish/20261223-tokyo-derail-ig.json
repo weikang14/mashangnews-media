@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "tokyo-derail-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261223/tokyo-derail/card.jpg",
+      "text": "【东京京成押上线上班尖峰脱轨 至少3人受伤】\n\n日本东京墨田区今天（23日）早上约8时45分（大马时间7时45分），京成电铁押上线一列电车在押上站和京成曳舟站之间脱轨，至少3人受伤。\n\n▪️ 列车开往京成曳舟站，在距离月台约200至300公尺处脱轨\n▪️ 当局派出约37辆救援车辆到场\n▪️ 押上线双向全线停驶，大批上班族受影响，恢复时间未定\n▪️ 脱轨原因仍在调查\n\n小编：你去东京旅行时有没有搭过京成电铁？如果上班尖峰遇到电车停驶，你会怎么改路线？\n\n图：Unsplash／Se. Tsuchiya（示意图）\n\n#东京 #电车脱轨 #日本 #马上知"
+    },
+    {
+      "name": "tokyo-derail-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261223/tokyo-derail/story.jpg"
+    }
+  ]
+}
