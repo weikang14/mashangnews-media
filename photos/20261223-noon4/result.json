@@ -1,0 +1,13 @@
+{
+ "kju": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kim_Jong-un_2024.jpg"
+ },
+ "choe": {
+  "ok": true,
+  "width": 926,
+  "height": 1116,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Choe_Son-hui.jpg"
+ }
+}
