@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "beirut-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261223/beirut/card.jpg",
+      "text": "【真主党支持者封锁贝鲁特道路 广场圣诞树被烧】\n\n黎巴嫩真主党支持者今天（23日）清晨5点起封锁首都贝鲁特多条道路超过6小时，包括通往机场的道路。\n\n▪️ 示威者焚烧轮胎，部分旅客被迫步行前往机场\n▪️ 烈士广场的一棵圣诞树被烧毁，总理纳瓦夫萨拉姆予以谴责\n▪️ 当地自12月1日起因一宗爆炸品案件持续出现抗议，上周日有1人死亡\n\n小编：圣诞节前夕局势紧张，你怎么看？\n\n图：Ali.chawki.akil（CC0，萨拉姆资料图）\n\n#黎巴嫩 #贝鲁特 #真主党 #马上知"
+    },
+    {
+      "name": "beirut-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261223/beirut/story.jpg"
+    }
+  ]
+}
