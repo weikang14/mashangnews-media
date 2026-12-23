@@ -1,0 +1,14 @@
+{
+ "zelensky": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Address_by_the_President_of_Ukraine_on_the_Day_of_Unity._(53478797902).jpg"
+ },
+ "delhifog": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Humayun's_Tomb_in_foggy_winter_morning.jpg"
+ }
+}
