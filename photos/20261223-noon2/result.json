@@ -1,0 +1,32 @@
+{
+ "classroom": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=2400"
+ },
+ "pyongyang": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1604359896927-0610b7a3a2be?w=2400"
+ },
+ "coach": {
+  "ok": true,
+  "width": 2400,
+  "height": 1603,
+  "source": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=2400"
+ },
+ "klang-water": {
+  "ok": true,
+  "width": 2400,
+  "height": 1601,
+  "source": "https://images.unsplash.com/photo-1638106986939-4b70e6b60d68?w=2400"
+ },
+ "hollywood": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1534253893894-10d024888e49?w=2400"
+ }
+}
