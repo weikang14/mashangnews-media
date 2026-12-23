@@ -1,0 +1,18 @@
+{
+ "kjuA": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim_Jong-un_April_2019.jpg"
+ },
+ "kjuB": {
+  "ok": true,
+  "width": 1880,
+  "height": 1160,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim_Jong-un_(2019-04-25)_03.jpg"
+ },
+ "kjuC": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim_Jong_Un_2024.jpg"
+ }
+}
