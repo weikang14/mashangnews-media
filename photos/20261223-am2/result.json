@@ -1,0 +1,12 @@
+{
+ "tokyo-cp": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261223chinapress_1a_trainA.jpg"
+ },
+ "maradona-ap": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/AP26356570314528.jpg"
+ }
+}
