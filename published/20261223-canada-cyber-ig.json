@@ -5,7 +5,8 @@
     "url": "https://www.instagram.com/p/DhSpqUfj9Y9/"
   },
   "canada-cyber-ig-story": {
-    "ok": false,
-    "error": "影音内容还未就绪，无法发布，请稍等 (HTTP 400, code 9007/2207027); not live after 180s of checking"
+    "ok": true,
+    "id": "18120575501332733",
+    "url": "https://www.instagram.com/stories/mashangnews/4058492500544731546"
   }
 }
