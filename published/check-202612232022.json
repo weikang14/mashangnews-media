@@ -1,0 +1,74 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "read_insights",
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "17960221932340906",
+        "time": "2026-12-23T11:35:30+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSiIFRD3aw/",
+        "first_line": "【新德里大雾 近20航班取消 约150班延误】"
+      },
+      {
+        "id": "18153767476577686",
+        "time": "2026-12-23T11:34:16+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSiAi-FA95/",
+        "first_line": "【圣诞停火前夕 俄罗斯连夜猛轰基辅 逾33万人停电】"
+      },
+      {
+        "id": "18126531337989123",
+        "time": "2026-12-23T11:33:32+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSh6_0jcSj/",
+        "first_line": "【泰国36人被招募为俄参战 外长：有人被骗 也有人自愿】"
+      },
+      {
+        "id": "18117812396463833",
+        "time": "2026-12-23T11:32:34+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhShzrWDt6T/",
+        "first_line": "【雇主联合会调查：明年加薪料4.85%至4.99% 花红平均约2.2个月】"
+      },
+      {
+        "id": "18137990185689681",
+        "time": "2026-12-23T11:31:41+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhShteAJHRh/",
+        "first_line": "【EKVE第2段明天开通 安邦至乌雅柏迪纳免过路费一个月】"
+      },
+      {
+        "id": "18352650055286887",
+        "time": "2026-12-23T11:30:45+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhShmsYkjSN/",
+        "first_line": "【气象局证实民都鲁刮小型龙卷风 至少13辆车毁损】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 80,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
