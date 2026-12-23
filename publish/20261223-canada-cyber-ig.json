@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "canada-cyber-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261223/canada-cyber/card.jpg",
+      "text": "【加拿大总理警告网络攻击 政府建议家里备现金和72小时物资】\n\n加拿大总理卡尼警告，网络攻击可能导致网络瘫痪；联邦政府发布的清单建议民众在家备好小面额现金和72小时的生活物资。\n\n▪️ 道明、皇家银行和丰业银行等大银行加强网络防御，把科技预算的10%至15%投入网络安全\n▪️ 艾伯塔省约35万人的个人资料可能已经外泄\n▪️ 今年加拿大发生超过500宗资料外泄事件，去年是450宗\n\n小编：如果网银和电子钱包突然全部用不了，你家里有备现金吗？\n\n图：Lea-Kim（CC BY-SA 4.0，卡尼资料图）\n\n#加拿大 #网络安全 #网络攻击 #马上知"
+    },
+    {
+      "name": "canada-cyber-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261223/canada-cyber/story.jpg"
+    }
+  ]
+}
