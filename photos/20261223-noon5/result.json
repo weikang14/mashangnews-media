@@ -1,0 +1,12 @@
+{
+ "kju": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim_Jong-un_2024.jpg"
+ },
+ "kju2": {
+  "ok": false,
+  "error": "download failed: timed out",
+  "source": "https://static.kremlin.ru/media/events/photos/big/OEMbCh2ClEeL2Ik5uJNkLEhg6jUqDCDA.jpg"
+ }
+}
