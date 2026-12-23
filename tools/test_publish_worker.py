@@ -197,3 +197,29 @@ def test_photo_stories_unchanged(tmp_path, monkeypatch):
     assert not any(c[1].endswith("video_stories") for c in posts)
     ig_story = [c for c in posts if c[1].endswith("IG/media")][0]
     assert "image_url" in ig_story[2] and "video_url" not in ig_story[2]
+
+
+def test_top_posts_reads_only_and_ranks_by_views(tmp_path, monkeypatch):
+    calls = []
+
+    def req(method, url, data=None, params=None, files=None, headers=None, timeout=None):
+        calls.append((method, url))
+        if url.endswith("/me"):
+            return Resp({"id": "PAGE", "name": "马上知"})
+        if url.endswith("PAGE/published_posts"):
+            ins = lambda v: {"data": [{"name": "post_media_view", "values": [{"value": v}]}]}
+            return Resp({"data": [{"id": "1", "message": "【A】\nx", "insights": ins(5)},
+                                  {"id": "2", "message": "【B】\ny", "insights": ins(50)}],
+                         "paging": {"next": "https://graph.facebook.com/next-page"}})
+        if url.endswith("next-page"):
+            return Resp({"data": [{"id": "3", "message": "【C】", "insights": {"data": []}}]})
+        raise AssertionError(url)
+
+    monkeypatch.setattr(pw.requests, "request", req)
+    monkeypatch.setattr(pw, "TOKEN", "tok")
+    res = tmp_path / "r.json"
+    pw.run_job(tmp_path, {"top": {"days": 28, "limit": 2}}, res)
+    out = json.loads(res.read_text(encoding="utf-8"))["top"]
+    assert out["ok"] and out["posts_read"] == 3
+    assert [r["first_line"] for r in out["top"]] == ["【B】", "【A】"]
+    assert all(m == "GET" for m, _ in calls)

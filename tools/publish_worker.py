@@ -14,7 +14,9 @@ Job file publish/<batch>.json:
       {"name": "nanbei-ig-reel", "target": "ig", "type": "reel",  "file": "posts/.../reel.mp4", "text": "文案",
        "thumb_offset_ms": 4800}
     ], "ai": true}
-or {"check": true} to only test the token.
+or {"check": true} to only test the token,
+or {"top": {"days": 28, "limit": 10}} to only READ the Page's most-viewed posts of the last N days
+(post_media_view = "views", the metric the Professional Dashboard sorts by). Nothing is posted.
 
 Result published/<batch>.json, written after every item so a crash never causes a re-post:
     {"<name>": {"ok": true, "id": "...", "url": "..."} | {"ok": false, "error": "..."}}
@@ -287,6 +289,47 @@ def check() -> dict:
     return out
 
 
+def _views(post: dict) -> dict:
+    out = {}
+    for m in (post.get("insights") or {}).get("data", []):
+        vals = m.get("values") or [{}]
+        out[m.get("name", "")] = vals[0].get("value", 0) if isinstance(vals[0], dict) else 0
+    return out
+
+
+def top_posts(days: int = 28, limit: int = 10) -> dict:
+    """Read-only: the Page's posts of the last `days` days ranked by views (post_media_view)."""
+    page, _, name = ids()
+    days, limit = max(1, min(int(days), 90)), max(1, min(int(limit), 50))
+    since = int(time.time()) - days * 86400
+    metrics = "post_media_view,post_total_media_view_unique"
+    fields = f"id,message,created_time,permalink_url,insights.metric({metrics})"
+    posts, url, params, metric_error = [], None, {"fields": fields, "since": str(since), "limit": "50"}, ""
+    try:
+        body = call("GET", f"{page}/published_posts", params=params)
+    except MetaError as e:  # insights not readable with this token: list posts without them, report why
+        metric_error = str(e)
+        params["fields"] = "id,message,created_time,permalink_url"
+        body = call("GET", f"{page}/published_posts", params=params)
+    while True:
+        posts += body.get("data", [])
+        url = (body.get("paging") or {}).get("next")
+        if not url or len(posts) >= 1500:
+            break
+        body = call("GET", "", url=url, headers={})  # next already carries every parameter, token included
+    rows = []
+    for p in posts:
+        v = _views(p)
+        rows.append({"views": v.get("post_media_view", 0), "viewers": v.get("post_total_media_view_unique", 0),
+                     "time": p.get("created_time", ""), "url": p.get("permalink_url", ""),
+                     "first_line": (p.get("message") or "").split("\n")[0][:80]})
+    rows.sort(key=lambda r: r["views"] or 0, reverse=True)
+    out = {"ok": not metric_error, "page_name": name, "days": days, "posts_read": len(rows), "top": rows[:limit]}
+    if metric_error:
+        out["error"] = metric_error
+    return out
+
+
 def run_job(repo: Path, job: dict, result_path: Path) -> None:
     result = json.loads(result_path.read_text(encoding="utf-8")) if result_path.exists() else {}
 
@@ -296,6 +339,14 @@ def run_job(repo: Path, job: dict, result_path: Path) -> None:
 
     if not TOKEN:
         result["_error"] = "META_PAGE_TOKEN secret is not set in the repo"
+        save()
+        return
+    if job.get("top"):
+        t = job["top"] if isinstance(job["top"], dict) else {}
+        try:
+            result["top"] = top_posts(t.get("days", 28), t.get("limit", 10))
+        except MetaError as e:
+            result["top"] = {"ok": False, "error": str(e)}
         save()
         return
     if job.get("check"):

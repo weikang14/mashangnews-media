@@ -3,6 +3,7 @@
 Usage (run inside the repo clone, after the media files are pushed):
     python3 tools/publish.py <batch> job.json      # job format: see tools/publish_worker.py
     python3 tools/publish.py <batch> --check       # only test the token, publish nothing
+    python3 tools/publish.py <batch> --top 28      # only read the most-viewed posts of the last 28 days
 
 Prints published/<batch>.json. Exit code 2 if the Action has not answered within --timeout seconds.
 Re-running with the same batch name never re-posts items that already succeeded.
@@ -29,16 +30,19 @@ def main() -> int:
     ap.add_argument("batch")
     ap.add_argument("job", nargs="?")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--top", type=int, metavar="DAYS")
     ap.add_argument("--timeout", type=int, default=900)
     a = ap.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,60}", a.batch):
         sys.exit("batch: letters, digits, - and _ only")
-    if a.check:
+    if a.top:
+        job = {"top": {"days": a.top, "limit": 10}}
+    elif a.check:
         job = {"check": True}
     elif a.job:
         job = json.loads(Path(a.job).read_text(encoding="utf-8"))
     else:
-        sys.exit("give a job file or --check")
+        sys.exit("give a job file, --check or --top DAYS")
 
     req = REPO / "publish" / f"{a.batch}.json"
     req.parent.mkdir(exist_ok=True)
