@@ -1,0 +1,26 @@
+{
+ "bsi2026": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangunan_Sultan_Iskandar_20260613_111535.jpg"
+ },
+ "bsi2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangunan_Sultan_Iskandar_2.jpg"
+ },
+ "bsi4": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangunan_Sultan_Iskandar_4.jpg"
+ },
+ "bsi2026b": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bangunan_Sultan_Iskandar_20260613_175542.jpg"
+ }
+}
