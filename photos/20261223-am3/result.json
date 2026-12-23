@@ -1,0 +1,14 @@
+{
+ "tokyo-train": {
+  "ok": true,
+  "width": 1668,
+  "height": 2400,
+  "source": "https://images.unsplash.com/photo-1694324036185-137abd81c2e1?w=2400"
+ },
+ "wafer": {
+  "ok": true,
+  "width": 2400,
+  "height": 1570,
+  "source": "https://images.unsplash.com/photo-1587845323226-bad89242c735?w=2400"
+ }
+}
