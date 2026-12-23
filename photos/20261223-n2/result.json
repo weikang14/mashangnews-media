@@ -1,0 +1,26 @@
+{
+ "zahidpd": {
+  "ok": true,
+  "width": 808,
+  "height": 1217,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad_Zahid_Hamidi.png"
+ },
+ "ipoh": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ipoh_railway_station_2024%2C_Perak_Malaysia_07.jpg"
+ },
+ "ipohst": {
+  "ok": true,
+  "width": 2400,
+  "height": 1790,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ipoh%2C_Malaysia_March_2023_90s_Classic.jpg"
+ },
+ "penghu": {
+  "ok": true,
+  "width": 2112,
+  "height": 1408,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Penghu_201506.jpg"
+ }
+}
