@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "bank-cyber-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261223/bank-cyber/card.jpg",
+      "text": "【网安威胁升级 多家银行限制海外网银 砂州政府电子付款明起暂停】\n\n国家安全理事会宣布，国家网络安全威胁级别明天（24日）起从「中等」调高到「警戒」，多家银行和机构陆续加强防范。\n\n▪️ 大众银行暂时限制海外用户使用网络和手机银行，暂停 PBe 网银注册、重设密码等服务\n▪️ 人民银行限制从海外网络登入 iRakyat 等平台；伊斯兰银行身在海外的客户暂时无法使用 BIMB Mobile\n▪️ 砂拉越政府明天起暂停政府服务的电子付款，包括信用卡、扣账卡、FPX 网银和 S Pay Global，柜台可用现金或支票\n▪️ 另外，安联银行企业网银 BizSmart 故障逾一周，全国26家指定分行延长营业时间，企业客户热线 1300-80-3388\n▪️ 银行建议身在海外的客户开通国际漫游，用大马手机号码登入\n\n小编：圣诞假期出国的朋友要注意！你的银行 App 这两天有没有登入不到或付款失败？\n\n图：Wikimedia Commons／CEphoto, Uwe Aranas（CC BY-SA 3.0，资料图）\n\n#网络安全 #网银 #大众银行 #马上知"
+    },
+    {
+      "name": "bank-cyber-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261223/bank-cyber/story.jpg"
+    }
+  ]
+}
