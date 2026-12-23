@@ -1,0 +1,4 @@
+zahidpd https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad_Zahid_Hamidi.png
+ipoh https://commons.wikimedia.org/wiki/Special:FilePath/Ipoh_railway_station_2024%2C_Perak_Malaysia_07.jpg
+ipohst https://commons.wikimedia.org/wiki/Special:FilePath/Ipoh%2C_Malaysia_March_2023_90s_Classic.jpg
+penghu https://commons.wikimedia.org/wiki/Special:FilePath/Penghu_201506.jpg
