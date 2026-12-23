@@ -31,12 +31,13 @@ def main() -> int:
     ap.add_argument("job", nargs="?")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--top", type=int, metavar="DAYS")
+    ap.add_argument("--all", action="store_true", help="with --top: also list every post (views, time) for timing analysis")
     ap.add_argument("--timeout", type=int, default=900)
     a = ap.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,60}", a.batch):
         sys.exit("batch: letters, digits, - and _ only")
     if a.top:
-        job = {"top": {"days": a.top, "limit": 10, "recent_days": 1}}
+        job = {"top": {"days": a.top, "limit": 10, "recent_days": 1, "all": a.all}}
     elif a.check:
         job = {"check": True}
     elif a.job:

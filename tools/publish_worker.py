@@ -297,7 +297,7 @@ def _views(post: dict) -> dict:
     return out
 
 
-def top_posts(days: int = 28, limit: int = 10, recent_days: int = 0) -> dict:
+def top_posts(days: int = 28, limit: int = 10, recent_days: int = 0, everything: bool = False) -> dict:
     """Read-only: the Page's posts of the last `days` days ranked by views (post_media_view);
     with recent_days, also the top 5 among posts made in the last `recent_days` days ("recent")."""
     page, _, name = ids()
@@ -326,6 +326,9 @@ def top_posts(days: int = 28, limit: int = 10, recent_days: int = 0) -> dict:
                      "first_line": (p.get("message") or "").split("\n")[0][:80]})
     rows.sort(key=lambda r: r["views"] or 0, reverse=True)
     out = {"ok": not metric_error, "page_name": name, "days": days, "posts_read": len(rows), "top": rows[:limit]}
+    if everything:  # every post of the window, compact, for timing analysis
+        out["all"] = [{"views": r["views"], "time": r["time"], "reel": "/reel/" in r["url"] or "/videos/" in r["url"]}
+                      for r in rows]
     if recent_days:
         cut = time.time() - int(recent_days) * 86400
         recent = [r for r in rows if r["time"] and _ts(r["time"]) >= cut]
@@ -359,7 +362,7 @@ def run_job(repo: Path, job: dict, result_path: Path) -> None:
     if job.get("top"):
         t = job["top"] if isinstance(job["top"], dict) else {}
         try:
-            result["top"] = top_posts(t.get("days", 28), t.get("limit", 10), t.get("recent_days", 0))
+            result["top"] = top_posts(t.get("days", 28), t.get("limit", 10), t.get("recent_days", 0), bool(t.get("all")))
         except MetaError as e:
             result["top"] = {"ok": False, "error": str(e)}
         save()
