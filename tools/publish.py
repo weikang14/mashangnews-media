@@ -3,7 +3,7 @@
 Usage (run inside the repo clone, after the media files are pushed):
     python3 tools/publish.py <batch> job.json      # job format: see tools/publish_worker.py
     python3 tools/publish.py <batch> --check       # only test the token, publish nothing
-    python3 tools/publish.py <batch> --top 28      # only read the most-viewed posts of the last 28 days
+    python3 tools/publish.py <batch> --top 7       # only read the most-viewed posts of the last 7 days (+ top 5 of the last 1 day)
 
 Prints published/<batch>.json. Exit code 2 if the Action has not answered within --timeout seconds.
 Re-running with the same batch name never re-posts items that already succeeded.
@@ -36,7 +36,7 @@ def main() -> int:
     if not re.fullmatch(r"[A-Za-z0-9_-]{1,60}", a.batch):
         sys.exit("batch: letters, digits, - and _ only")
     if a.top:
-        job = {"top": {"days": a.top, "limit": 10}}
+        job = {"top": {"days": a.top, "limit": 10, "recent_days": 1}}
     elif a.check:
         job = {"check": True}
     elif a.job:

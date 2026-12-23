@@ -200,6 +200,9 @@ def test_photo_stories_unchanged(tmp_path, monkeypatch):
 
 
 def test_top_posts_reads_only_and_ranks_by_views(tmp_path, monkeypatch):
+    from datetime import datetime, timedelta, timezone
+    NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    OLD = (datetime.now(timezone.utc) - timedelta(days=3)).strftime("%Y-%m-%dT%H:%M:%S+0000")
     calls = []
 
     def req(method, url, data=None, params=None, files=None, headers=None, timeout=None):
@@ -208,8 +211,8 @@ def test_top_posts_reads_only_and_ranks_by_views(tmp_path, monkeypatch):
             return Resp({"id": "PAGE", "name": "马上知"})
         if url.endswith("PAGE/published_posts"):
             ins = lambda v: {"data": [{"name": "post_media_view", "values": [{"value": v}]}]}
-            return Resp({"data": [{"id": "1", "message": "【A】\nx", "insights": ins(5)},
-                                  {"id": "2", "message": "【B】\ny", "insights": ins(50)}],
+            return Resp({"data": [{"id": "1", "message": "【A】\nx", "insights": ins(5), "created_time": NOW},
+                                  {"id": "2", "message": "【B】\ny", "insights": ins(50), "created_time": OLD}],
                          "paging": {"next": "https://graph.facebook.com/next-page"}})
         if url.endswith("next-page"):
             return Resp({"data": [{"id": "3", "message": "【C】", "insights": {"data": []}}]})
@@ -218,8 +221,9 @@ def test_top_posts_reads_only_and_ranks_by_views(tmp_path, monkeypatch):
     monkeypatch.setattr(pw.requests, "request", req)
     monkeypatch.setattr(pw, "TOKEN", "tok")
     res = tmp_path / "r.json"
-    pw.run_job(tmp_path, {"top": {"days": 28, "limit": 2}}, res)
+    pw.run_job(tmp_path, {"top": {"days": 7, "limit": 2, "recent_days": 1}}, res)
     out = json.loads(res.read_text(encoding="utf-8"))["top"]
     assert out["ok"] and out["posts_read"] == 3
     assert [r["first_line"] for r in out["top"]] == ["【B】", "【A】"]
     assert all(m == "GET" for m, _ in calls)
+    assert [r["first_line"] for r in out["recent"]] == ["【A】"]

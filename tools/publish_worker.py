@@ -15,7 +15,7 @@ Job file publish/<batch>.json:
        "thumb_offset_ms": 4800}
     ], "ai": true}
 or {"check": true} to only test the token,
-or {"top": {"days": 28, "limit": 10}} to only READ the Page's most-viewed posts of the last N days
+or {"top": {"days": 7, "limit": 10, "recent_days": 1}} to only READ the Page's most-viewed posts of the last N days
 (post_media_view = "views", the metric the Professional Dashboard sorts by). Nothing is posted.
 
 Result published/<batch>.json, written after every item so a crash never causes a re-post:
@@ -297,8 +297,9 @@ def _views(post: dict) -> dict:
     return out
 
 
-def top_posts(days: int = 28, limit: int = 10) -> dict:
-    """Read-only: the Page's posts of the last `days` days ranked by views (post_media_view)."""
+def top_posts(days: int = 28, limit: int = 10, recent_days: int = 0) -> dict:
+    """Read-only: the Page's posts of the last `days` days ranked by views (post_media_view);
+    with recent_days, also the top 5 among posts made in the last `recent_days` days ("recent")."""
     page, _, name = ids()
     days, limit = max(1, min(int(days), 90)), max(1, min(int(limit), 50))
     since = int(time.time()) - days * 86400
@@ -325,6 +326,10 @@ def top_posts(days: int = 28, limit: int = 10) -> dict:
                      "first_line": (p.get("message") or "").split("\n")[0][:80]})
     rows.sort(key=lambda r: r["views"] or 0, reverse=True)
     out = {"ok": not metric_error, "page_name": name, "days": days, "posts_read": len(rows), "top": rows[:limit]}
+    if recent_days:
+        cut = time.time() - int(recent_days) * 86400
+        recent = [r for r in rows if r["time"] and _ts(r["time"]) >= cut]
+        out["recent_days"], out["recent_posts"], out["recent"] = int(recent_days), len(recent), recent[:5]
     if posts and not any(r["views"] for r in rows):  # every post reads 0: show what Meta actually sent back
         out["sample_insights"] = posts[0].get("insights", "missing")
         probe = {}
@@ -354,7 +359,7 @@ def run_job(repo: Path, job: dict, result_path: Path) -> None:
     if job.get("top"):
         t = job["top"] if isinstance(job["top"], dict) else {}
         try:
-            result["top"] = top_posts(t.get("days", 28), t.get("limit", 10))
+            result["top"] = top_posts(t.get("days", 28), t.get("limit", 10), t.get("recent_days", 0))
         except MetaError as e:
             result["top"] = {"ok": False, "error": str(e)}
         save()
