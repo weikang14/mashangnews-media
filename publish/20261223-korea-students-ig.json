@@ -1,0 +1,18 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "korea-students-ig-post",
+      "target": "ig",
+      "type": "post",
+      "file": "posts/20261223/korea-students/card.jpg",
+      "text": "【韩国30多所大学学生集会 反对弹劾大法院院长】\n\n韩国30多所大学的学生今天（23日）在首尔新村集会，并计划游行到国会，反对国会弹劾大法院院长曹喜大。\n\n▪️ 国会在12月10日以169票赞成通过弹劾案（180人投票，4票反对、3票弃权、4票无效），是韩国首次弹劾大法院院长\n▪️ 曹喜大已被停职，宪法法院有180天时间作出裁决；他原定2027年6月5日退休\n▪️ 学生团体的调查（13,803人受访）显示94.78%反对弹劾；盖洛普民调则是54%反对、32%赞成\n\n小编：法官被国会弹劾，你觉得是制衡还是干预司法？\n\n图：Seoul Institute（CC BY 4.0，韩国大法院资料图）\n\n#韩国 #大法院 #弹劾 #马上知"
+    },
+    {
+      "name": "korea-students-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261223/korea-students/story.jpg"
+    }
+  ]
+}
