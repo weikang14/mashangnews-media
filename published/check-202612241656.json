@@ -1,0 +1,74 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "read_insights",
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "17971036562980159",
+        "time": "2026-12-24T07:31:57+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhUrEgdAJYH/",
+        "first_line": "【哈迪登门拜访扎希 阿斯拉夫：两党决定放下恩怨】"
+      },
+      {
+        "id": "18187278781437494",
+        "time": "2026-12-24T07:30:49+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhUq660oFXz/",
+        "first_line": "【原定宣布报警投诉安华 巫统临时取消记者会】"
+      },
+      {
+        "id": "18044060150887320",
+        "time": "2026-12-24T07:29:31+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhUqyw1GHVj/",
+        "first_line": "【佐哈里遵从元首谕令 留任贸工部长到任期届满】"
+      },
+      {
+        "id": "17919054393664804",
+        "time": "2026-12-24T07:28:24+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhUqpUFjbUV/",
+        "first_line": "【年底去日本要留意 周末强冷空气南下恐降暴雪】"
+      },
+      {
+        "id": "17963290713294060",
+        "time": "2026-12-24T07:27:06+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhUqg7QDouP/",
+        "first_line": "【涉英伟达晶片风波 新加坡下周一提控超速国际】"
+      },
+      {
+        "id": "18035008292691307",
+        "time": "2026-12-24T07:25:52+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhUqW0fmuHB/",
+        "first_line": "【6名职员遭终止服务 UTeM否认突然解雇】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 99,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
