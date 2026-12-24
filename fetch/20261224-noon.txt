@@ -1,9 +1,0 @@
-bus1 https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261223/co590.png https://www.orientaldaily.com.my/
-bus2 https://www.orientaldaily.com.my/images/uploads/news/2026/DEC_2026/20261223/ayt_3713.jpg https://www.orientaldaily.com.my/
-croc https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261224/939720939_1491761589805299_7270338640300643221_n.jpg https://www.orientaldaily.com.my/
-rompin1 https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e4b89cefbc9a2e5ada6e7949fe585b1e8bda6e59da0e8b0b7e4b8a7e591bd-e58fa63e4babae9878de4bca4-2.jpg https://eastcoast.sinchew.com.my/
-rompin2 https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e4b89cefbc9a2e5ada6e7949fe585b1e8bda6e59da0e8b0b7e4b8a7e591bd-e58fa63e4babae9878de4bca4-3.jpg https://eastcoast.sinchew.com.my/
-border1 https://cdn.sinchew.com.my/wp-content/uploads/2026/12/efbc88e5a4a7e58c97e9a9acefbc89e59ca3e8af9ee5898de5a495e68e80e8b5b4e6b3b0e69785e6b8b8e6bdae-e9bb91e69ca8e5b1b1e585b3e58da1e4b880e697a9.jpg https://northern.sinchew.com.my/
-border2 https://cdn.sinchew.com.my/wp-content/uploads/2026/12/efbc88e5a4a7e58c97e9a9acefbc89e59ca3e8af9ee5898de5a495e68e80e8b5b4e6b3b0e69785e6b8b8e6bdae-e9bb91e69ca8e5b1b1e585b3e58da1e4b880e697a9-1.jpg https://northern.sinchew.com.my/
-phone1 https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?w=2400
-phone2 https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=2400
