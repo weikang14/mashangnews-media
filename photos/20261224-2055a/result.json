@@ -1,0 +1,54 @@
+{
+ "zohari": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/gAlEylrc0G56NExGkZFbycERWMw=/1200x0/filters:strip_exif()/file/attachments/orphans/345345_524554.jpg"
+ },
+ "annuar": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/24/3753167.webp"
+ },
+ "pjflood": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e5b883e59f8ee58cbbe999a2e7a7afe6b0b4e6b7b9e887b3e8869de79b96.jpg"
+ },
+ "ktmb": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/24/381382.webp"
+ },
+ "thai": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/24/381378.webp"
+ },
+ "hasina": {
+  "ok": true,
+  "width": 1240,
+  "height": 826,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4278455.jpg"
+ },
+ "france": {
+  "ok": true,
+  "width": 800,
+  "height": 487,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/24/381380.webp"
+ },
+ "korea": {
+  "ok": true,
+  "width": 500,
+  "height": 347,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4278446.png"
+ },
+ "samsung": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261209-sploo18a-whatsapp-1.jpg"
+ }
+}
