@@ -1,0 +1,32 @@
+{
+ "police2": {
+  "ok": true,
+  "width": 1591,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Police-HQ-Bukit-Aman-20070218-013.jpg"
+ },
+ "police3": {
+  "ok": true,
+  "width": 1536,
+  "height": 2048,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/KL-Bukit_Aman.JPG"
+ },
+ "police4": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%28MYS-Penang%29_Royal_Malaysia_Police_VFM1413_2024-01-06.jpg?width=2560"
+ },
+ "maybank": {
+  "ok": true,
+  "width": 2400,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Maybank_Islamic_Kluang_Branch_-_Oct_2026.jpg?width=2560"
+ },
+ "border1": {
+  "ok": true,
+  "width": 1800,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Kayu_Hitam-Sadao_border_crossing_1.jpg?width=2560"
+ }
+}
