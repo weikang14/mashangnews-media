@@ -1,0 +1,25 @@
+{
+ "bus1": {
+  "ok": true,
+  "width": 898,
+  "height": 472,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261223/co590.png/ff06a347fd7083a15dd1b7593a2b4bd2.png"
+ },
+ "croc": {
+  "ok": true,
+  "width": 900,
+  "height": 675,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261224/939720939_1491761589805299_7270338640300643221_n.jpg/919450d5e883a0f4a863fe3da680ed28.jpg"
+ },
+ "rompin": {
+  "ok": true,
+  "width": 800,
+  "height": 750,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/24/381227.webp"
+ },
+ "agong": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261224/ex.jpg"
+ }
+}
