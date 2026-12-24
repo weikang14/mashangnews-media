@@ -1,0 +1,5 @@
+mara https://commons.wikimedia.org/wiki/Special:FilePath/Mara_and_Pertama_Complex_at_Jalan_Raja_Laut.JPG
+wce https://commons.wikimedia.org/wiki/Special:FilePath/Lebuhraya_Pesisiran_Pantai_Barat_%28West_Coast_Expressway%29_for_Beruas_Interchange_%28Exit_3235%29_northbound_20240914_153209.jpg
+bnm https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Negara_Malaysia.JPG
+kyivtree https://commons.wikimedia.org/wiki/Special:FilePath/New_Year_tree_in_Kyiv%2C_2022-12-17_%2801%29.jpg
+hkcol https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Coliseum_in_2018.jpg
