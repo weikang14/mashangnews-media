@@ -1,0 +1,56 @@
+{
+ "matsabu": {
+  "ok": true,
+  "width": 1053,
+  "height": 1246,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Datuk_Seri_Mohamad_Sabu_(cropped).jpg"
+ },
+ "pjhosp": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_Putrajaya.JPG?width=2400"
+ },
+ "ets": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/KTM_ETS_Class_93_Butterworth_(230926).jpg?width=2400"
+ },
+ "thai": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Protest_in_2020_Democracy_Monument_(I).jpg?width=2400"
+ },
+ "hasina2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh_Hasina,_Honourable_Prime_Minister_of_Bangladesh.jpg?width=2400"
+ },
+ "beauvau": {
+  "ok": true,
+  "width": 1600,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Place_Beauvau_(729).jpg?width=2000"
+ },
+ "whatsapp": {
+  "ok": true,
+  "width": 1601,
+  "height": 1985,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/WhatsApp_chatting.jpg"
+ },
+ "polling": {
+  "ok": true,
+  "width": 1800,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/SMK_Taman_Sejahtera_polling_centre_(221119)_02.jpg?width=2000"
+ },
+ "child": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Child_uses_smartphone_to_play_games_at_home_closeup.jpg?width=2400"
+ }
+}

@@ -1,9 +1,0 @@
-matsabu https://commons.wikimedia.org/wiki/Special:FilePath/Datuk_Seri_Mohamad_Sabu_(cropped).jpg
-pjhosp https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_Putrajaya.JPG?width=2400
-ets https://commons.wikimedia.org/wiki/Special:FilePath/KTM_ETS_Class_93_Butterworth_(230926).jpg?width=2400
-thai https://commons.wikimedia.org/wiki/Special:FilePath/Protest_in_2020_Democracy_Monument_(I).jpg?width=2400
-hasina2 https://commons.wikimedia.org/wiki/Special:FilePath/Sheikh_Hasina,_Honourable_Prime_Minister_of_Bangladesh.jpg?width=2400
-beauvau https://commons.wikimedia.org/wiki/Special:FilePath/Place_Beauvau_(729).jpg?width=2000
-whatsapp https://commons.wikimedia.org/wiki/Special:FilePath/WhatsApp_chatting.jpg
-polling https://commons.wikimedia.org/wiki/Special:FilePath/SMK_Taman_Sejahtera_polling_centre_(221119)_02.jpg?width=2000
-child https://commons.wikimedia.org/wiki/Special:FilePath/Child_uses_smartphone_to_play_games_at_home_closeup.jpg?width=2400
