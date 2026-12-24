@@ -1,0 +1,74 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "read_insights",
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "18124322771105434",
+        "time": "2026-12-23T13:29:45+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSvOfchT5K/",
+        "first_line": "【1月1日起 新加坡护照持有者入境大马须填数码入境卡】"
+      },
+      {
+        "id": "18132573337891186",
+        "time": "2026-12-23T12:45:56+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSqNZMlBSV/",
+        "first_line": "【柴智屏：大S原本要客串《我们的蓝调时光》】"
+      },
+      {
+        "id": "17922278178331682",
+        "time": "2026-12-23T12:45:05+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSqHDhDmiU/",
+        "first_line": "【甲州拨85万推社区健康计划 40岁以上免费检查】"
+      },
+      {
+        "id": "17918770677657970",
+        "time": "2026-12-23T12:41:19+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSpqUfj9Y9/",
+        "first_line": "【加拿大总理警告网络攻击 政府建议家里备现金和72小时物资】"
+      },
+      {
+        "id": "18082145537443849",
+        "time": "2026-12-23T12:39:49+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSpge-l6uj/",
+        "first_line": "【真主党支持者封锁贝鲁特道路 广场圣诞树被烧】"
+      },
+      {
+        "id": "18406453288206674",
+        "time": "2026-12-23T12:38:41+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhSpYXIj-W_/",
+        "first_line": "【韩国30多所大学学生集会 反对弹劾大法院院长】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 71,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
