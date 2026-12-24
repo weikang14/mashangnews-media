@@ -1,0 +1,32 @@
+{
+ "r1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/NS-PHG_border_1.jpg?width=2560"
+ },
+ "r2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/NS-PHG_border_2.jpg?width=2560"
+ },
+ "r3": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/NS-PHG_boundary_marker_3.jpg?width=2560"
+ },
+ "r4": {
+  "ok": true,
+  "width": 2400,
+  "height": 2174,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Federal_Route_10_at_Pasir_Besar.jpg?width=2560"
+ },
+ "r5": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Balung_Tawau_Sabah_Apas-Balung-Mill-04.jpg?width=2560"
+ }
+}
