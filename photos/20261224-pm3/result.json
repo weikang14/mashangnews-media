@@ -1,0 +1,20 @@
+{
+ "pnbn": {
+  "ok": true,
+  "width": 2400,
+  "height": 1193,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bendera_PN_dan_kain_rentang_BN_PRU15.jpg?width=3840"
+ },
+ "kluang": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahang_-_2026_Negeri_Sembilan_state_election_01.jpg?width=2560"
+ },
+ "kulai": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kulai_-_2026_Johor_state_election_01.jpg?width=2560"
+ }
+}
