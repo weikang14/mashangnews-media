@@ -1,0 +1,111 @@
+{
+  "amirudin-pantun-ig-post": {
+    "ok": true,
+    "id": "18104333306671205",
+    "url": "https://www.instagram.com/p/DhVJLy7Gu73/"
+  },
+  "bnm-cyber-ig-post": {
+    "ok": true,
+    "id": "18121361684616002",
+    "url": "https://www.instagram.com/p/DhVJN-7mkAR/"
+  },
+  "xmas-traffic-ig-post": {
+    "ok": true,
+    "id": "18348236449257798",
+    "url": "https://www.instagram.com/p/DhVJQNsml9k/"
+  },
+  "senai-fire-ig-post": {
+    "ok": true,
+    "id": "17972558709218720",
+    "url": "https://www.instagram.com/p/DhVJSdDmtJ2/"
+  },
+  "fake-doctor-ig-post": {
+    "ok": true,
+    "id": "18116076116460974",
+    "url": "https://www.instagram.com/p/DhVJUtTGiUi/"
+  },
+  "rts-chagar-ig-post": {
+    "ok": true,
+    "id": "17893970970477122",
+    "url": "https://www.instagram.com/p/DhVJW7rmm5X/"
+  },
+  "seremban-scam-ig-post": {
+    "ok": true,
+    "id": "18054628019822940",
+    "url": "https://www.instagram.com/p/DhVJZNsGqIK/"
+  },
+  "cameron-suv-ig-post": {
+    "ok": true,
+    "id": "18079735556480292",
+    "url": "https://www.instagram.com/p/DhVJbfbmqCG/"
+  },
+  "pakistan-funeral-ig-post": {
+    "ok": true,
+    "id": "18118842119165278",
+    "url": "https://www.instagram.com/p/DhVJdxgmrjA/"
+  },
+  "yoon-acquitted-ig-post": {
+    "ok": true,
+    "id": "18097075775229618",
+    "url": "https://www.instagram.com/p/DhVJgDimtRI/"
+  },
+  "meta-glasses-ig-post": {
+    "ok": true,
+    "id": "18345803536274237",
+    "url": "https://www.instagram.com/p/DhVJiSgGitS/"
+  },
+  "amirudin-pantun-ig-story": {
+    "ok": true,
+    "id": "18120595241621610",
+    "url": "https://www.instagram.com/stories/mashangnews/4059192729037085681"
+  },
+  "bnm-cyber-ig-story": {
+    "ok": true,
+    "id": "18101364401672346",
+    "url": "https://www.instagram.com/stories/mashangnews/4059192871777635483"
+  },
+  "xmas-traffic-ig-story": {
+    "ok": true,
+    "id": "18103398752671092",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193026069267976"
+  },
+  "senai-fire-ig-story": {
+    "ok": true,
+    "id": "18136194889696268",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193176015656661"
+  },
+  "fake-doctor-ig-story": {
+    "ok": true,
+    "id": "18120457904274038",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193334006692291"
+  },
+  "rts-chagar-ig-story": {
+    "ok": true,
+    "id": "17876923962644485",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193477284104807"
+  },
+  "seremban-scam-ig-story": {
+    "ok": true,
+    "id": "18033158558938322",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193624537759701"
+  },
+  "cameron-suv-ig-story": {
+    "ok": true,
+    "id": "18085899128379556",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193772277892943"
+  },
+  "pakistan-funeral-ig-story": {
+    "ok": true,
+    "id": "18135935299833228",
+    "url": "https://www.instagram.com/stories/mashangnews/4059193923457439067"
+  },
+  "yoon-acquitted-ig-story": {
+    "ok": true,
+    "id": "18078367019494703",
+    "url": "https://www.instagram.com/stories/mashangnews/4059194079477148935"
+  },
+  "meta-glasses-ig-story": {
+    "ok": false,
+    "error": "你发布的帖子数量超过内容发布 API 所允许的上限。 (HTTP 400, code 9/2207042); not live after 180s of checking"
+  }
+}
