@@ -1,0 +1,76 @@
+{
+ "fireA": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/CR261224PKSC04.jpg"
+ },
+ "fireB": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/CR261224PKSC05.jpg"
+ },
+ "fireC": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/CR261224PKSC06.jpg"
+ },
+ "fireD": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261224CPYC13A-FIRE.jpg"
+ },
+ "umno": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Dewan_Rakyat_interior_1.jpg?width=2560"
+ },
+ "afa": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Hezery99-TNB_electricity_meter.jpg?width=2592"
+ },
+ "rhbA": {
+  "ok": true,
+  "width": 2400,
+  "height": 1333,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Seremban_2_RHB.jpg?width=2560"
+ },
+ "rhbB": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RHB_Bank_Taman_Nusa_Bestari.jpg?width=2560"
+ },
+ "medini": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Medini_9_Iskandar_Investment_Berhad_IIB.jpg?width=2560"
+ },
+ "korea": {
+  "ok": true,
+  "width": 1600,
+  "height": 1099,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_Korea_(2020).jpg"
+ },
+ "qantas": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/QantasLink_A220.jpg?width=2560"
+ },
+ "hkA": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Court_of_Final_Appeal_2019.jpg?width=2560"
+ },
+ "hkB": {
+  "ok": true,
+  "width": 2278,
+  "height": 1585,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Court_of_Final_Appeal_Building.jpg"
+ }
+}
