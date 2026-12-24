@@ -1,0 +1,10 @@
+{
+  "meta-glasses-ig-story": {
+    "ok": false,
+    "error": "你发布的帖子数量超过内容发布 API 所允许的上限。 (HTTP 400, code 9/2207042); not live after 180s of checking"
+  },
+  "au-cyber-ig-story": {
+    "ok": false,
+    "error": "你发布的帖子数量超过内容发布 API 所允许的上限。 (HTTP 400, code 9/2207042); not live after 180s of checking"
+  }
+}
