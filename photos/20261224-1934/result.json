@@ -1,0 +1,79 @@
+{
+ "amirudin": {
+  "ok": true,
+  "width": 1324,
+  "height": 1814,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Menteri-besar-selangor.jpg"
+ },
+ "bnm": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Negara_Malaysia_(230715-0916).jpg"
+ },
+ "jam": {
+  "ok": true,
+  "width": 2027,
+  "height": 1140,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaysia_Federal_Highway_Traffic_Jam.jpg"
+ },
+ "doctor": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Doctor_in_a_clinic_smiling_while_wearing_glasses_and_a_white_coat.jpg"
+ },
+ "rts": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Chagar_RTS_Station_Dec_2026.jpg"
+ },
+ "seremban": {
+  "ok": true,
+  "width": 2400,
+  "height": 1803,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Seremban_City_Council_Hall_main_entrance.jpg"
+ },
+ "naqvi": {
+  "ok": true,
+  "width": 1380,
+  "height": 1169,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohsin_Raza_Naqvi.jpg"
+ },
+ "yoon": {
+  "ok": true,
+  "width": 1920,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/South_Korea_President_Yoon_Suk_Yeol_portrait.jpg"
+ },
+ "meta": {
+  "ok": true,
+  "width": 1920,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Youna_Kang_in_Ray-Ban_Meta_Glasses.jpg"
+ },
+ "tonyjaa": {
+  "ok": true,
+  "width": 2048,
+  "height": 1536,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tony_Jaa.jpg"
+ },
+ "senai1": {
+  "ok": true,
+  "width": 1599,
+  "height": 1200,
+  "source": "https://www.orientaldaily.com.my/images/uploads/news-cover/2026/DEC_2026/20261224/WhatsApp_Image_2026-12-24_at_6.55.17_PM.jpeg"
+ },
+ "senai2": {
+  "ok": true,
+  "width": 1599,
+  "height": 1200,
+  "source": "https://www.orientaldaily.com.my/images/uploads/news-cover/2026/DEC_2026/20261224/WhatsApp_Image_2026-12-24_at_6.55.49_PM.jpeg"
+ },
+ "cameron": {
+  "ok": true,
+  "width": 1080,
+  "height": 1080,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/251226-prk-maut-eksiden.jpeg"
+ }
+}
