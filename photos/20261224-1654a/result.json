@@ -1,0 +1,42 @@
+{
+ "fire": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261224/WhatsApp_Image_2026-12-24_at_16.10.10.jpeg"
+ },
+ "fire2": {
+  "ok": true,
+  "width": 900,
+  "height": 675,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261224/WhatsApp_Image_2026-12-24_at_16.10.10.jpeg/f10548ad9983e38d08b3633041c41b32.jpeg"
+ },
+ "afa": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261224/WhatsApp_Image_2026-12-24_at_16.18.54.jpeg"
+ },
+ "rhb": {
+  "ok": true,
+  "width": 1240,
+  "height": 826,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4277964.jpg"
+ },
+ "pak": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4278000.jpg"
+ },
+ "qantas": {
+  "ok": true,
+  "width": 720,
+  "height": 288,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/24/4277860.jpg"
+ },
+ "medini": {
+  "ok": true,
+  "width": 1000,
+  "height": 670,
+  "source": "https://www.sinarharian.com.my/uploads/images/2026/12/24/3752909.webp"
+ }
+}
