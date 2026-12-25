@@ -1,0 +1,12 @@
+trump1 https://commons.wikimedia.org/wiki/Special:FilePath/Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg?width=2400
+trump2 https://commons.wikimedia.org/wiki/Special:FilePath/Donald_Trump_official_portrait.jpg?width=2400
+rubio1 https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Secretary_of_State_Marco_Rubio.jpg?width=2400
+rubio2 https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Rubio,_Official_Portrait,_112th_Congress.jpg?width=2400
+zahid1 https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad_Zahid_Hamidi_2023.jpg?width=2400
+umnohq https://commons.wikimedia.org/wiki/Special:FilePath/Menara_Dato'_Onn.jpg?width=2400
+pwtc https://commons.wikimedia.org/wiki/Special:FilePath/Putra_World_Trade_Centre.jpg?width=2400
+radzi https://commons.wikimedia.org/wiki/Special:FilePath/Mohd_Radzi_Md_Jidin.jpg?width=2400
+kuantan1 https://commons.wikimedia.org/wiki/Special:FilePath/Kuantan_River.jpg?width=2400
+kuantan2 https://commons.wikimedia.org/wiki/Special:FilePath/Sungai_Kuantan.jpg?width=2400
+civic1 https://commons.wikimedia.org/wiki/Special:FilePath/2017_Honda_Civic_Type_R_GT_2.0_Front.jpg?width=2400
+civic2 https://commons.wikimedia.org/wiki/Special:FilePath/Honda_Civic_Type_R_(FK8).jpg?width=2400
