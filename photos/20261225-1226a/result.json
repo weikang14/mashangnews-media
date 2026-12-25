@@ -1,0 +1,84 @@
+{
+ "hadi": {
+  "ok": true,
+  "width": 1280,
+  "height": 853,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-11.42.04.jpeg"
+ },
+ "hadi2": {
+  "ok": true,
+  "width": 1280,
+  "height": 853,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-11.49.13.jpeg"
+ },
+ "johari": {
+  "ok": true,
+  "width": 1500,
+  "height": 1000,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/03/PELANCARANBULANKEMERDEKAAN_7822.jpg"
+ },
+ "puad": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e59bbde998b5e98080e587bae59ba2e7bb93e694bfe5ba9ce4b88de79c8be5a5bde5b7abe7bb9fe4bc8ae5859ae59088e4bd9ce5898de699af-e58d9ce889bee68fb6-aspect-ratio-1600-900.jpg"
+ },
+ "bpchief": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381421.webp"
+ },
+ "ktscam": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381428.webp"
+ },
+ "nsejam": {
+  "ok": true,
+  "width": 1280,
+  "height": 842,
+  "source": "https://www.kosmo.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-10.58.24.jpeg"
+ },
+ "klang": {
+  "ok": true,
+  "width": 1080,
+  "height": 742,
+  "source": "https://www.kosmo.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-10.50.02.jpeg"
+ },
+ "sydney": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381409.webp"
+ },
+ "usstorm": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381407.webp"
+ },
+ "japanq": {
+  "ok": true,
+  "width": 898,
+  "height": 506,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261225/H-drLT4ZVXHaQU0BZh3DycPpR1fNbriB7fThkO304ZA.jpg/b154712f06d6867876ca9dbf1c29c077.jpg"
+ },
+ "rtsod": {
+  "ok": true,
+  "width": 900,
+  "height": 383,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261225/20261225jb01_1.jpg/00a9ece77d6938f835095b9cedf02cfb.jpg"
+ },
+ "chen": {
+  "ok": true,
+  "width": 900,
+  "height": 1125,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261225/WhatsApp_Image_2026-12-25_at_11.33.50_AM.jpeg/c43f1f99e3ab7533707c0177b31e5396.jpeg"
+ },
+ "gobindcp": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/gobind-singh-nctl-cyber-threat-level-alert-malaysia.jpg"
+ }
+}
