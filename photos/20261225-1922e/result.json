@@ -1,0 +1,14 @@
+{
+ "armyboat": {
+  "ok": true,
+  "width": 2146,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Boat_of_Malaysian_Army.jpg"
+ },
+ "armyboat2": {
+  "ok": true,
+  "width": 2400,
+  "height": 2100,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Boat_and_mini_bridge_of_Malaysian_Army.jpg"
+ }
+}
