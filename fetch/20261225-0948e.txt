@@ -1,4 +1,0 @@
-u1 https://commons.wikimedia.org/wiki/Special:FilePath/UMNO_(8412856831).jpg?width=2400
-u2 https://commons.wikimedia.org/wiki/Special:FilePath/UMNO_(8412860615).jpg?width=2400
-u3 https://commons.wikimedia.org/wiki/Special:FilePath/UMNO_(8412861537).jpg?width=2400
-u4 https://commons.wikimedia.org/wiki/Special:FilePath/UMNO_(8413956308).jpg?width=2400
