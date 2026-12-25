@@ -1,0 +1,36 @@
+{
+ "sabahstar": {
+  "ok": true,
+  "width": 1200,
+  "height": 800,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/25/4278997.jpg"
+ },
+ "sabahmm": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381417.webp"
+ },
+ "idrismm": {
+  "ok": true,
+  "width": 800,
+  "height": 597,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/25/381412.webp"
+ },
+ "puad": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/e59bbde998b5e98080e587bae59ba2e7bb93e694bfe5ba9ce4b88de79c8be5a5bde5b7abe7bb9fe4bc8ae5859ae59088e4bd9ce5898de699af-e58d9ce889bee68fb6-aspect-ratio-1600-900.jpg"
+ },
+ "gobindcp": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/gobind-singh-nctl-cyber-threat-level-alert-malaysia.jpg"
+ },
+ "batamstar": {
+  "ok": true,
+  "width": 1240,
+  "height": 694,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/25/4278998.jpg"
+ }
+}
