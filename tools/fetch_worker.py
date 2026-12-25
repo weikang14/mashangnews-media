@@ -3,7 +3,8 @@
 Request file, one photo per line (blank lines and # comments ignored):
     <name> <image-url> [referer-url]
 name: letters, digits, - and _ (max 40). The photo is saved as photos/<batch>/<name>.jpg
-(RGB JPEG, long side at most 2400 px) and photos/<batch>/result.json reports each item:
+(RGB JPEG, long side at most 2400 px; a name ending in "_full" keeps up to 6000 px, for photos
+that must be cropped to one person) and photos/<batch>/result.json reports each item:
     {"<name>": {"ok": true, "width": .., "height": .., "source": url}
      "<name>": {"ok": false, "error": "..."}}
 The request file is deleted once processed.
@@ -24,6 +25,7 @@ from PIL import Image, UnidentifiedImageError
 NAME = re.compile(r"^[A-Za-z0-9_-]{1,40}$")
 MAX_BYTES = 15 * 1024 * 1024
 MAX_SIDE = 2400
+FULL_MAX_SIDE = 6000  # names ending in _full: keep detail for cropping one person out
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
 # Wikimedia answers a browser-like UA from GitHub runners with HTTP 429; its policy asks
@@ -66,15 +68,15 @@ def download(url: str, referer: str | None) -> bytes:
     return data
 
 
-def to_jpeg(data: bytes) -> tuple[bytes, int, int]:
+def to_jpeg(data: bytes, max_side: int = MAX_SIDE) -> tuple[bytes, int, int]:
     try:
         img = Image.open(io.BytesIO(data))
         img.load()
     except (UnidentifiedImageError, OSError) as e:
         raise ValueError("not a readable image") from e
     img = img.convert("RGB")
-    if max(img.size) > MAX_SIDE:
-        img.thumbnail((MAX_SIDE, MAX_SIDE), Image.LANCZOS)
+    if max(img.size) > max_side:
+        img.thumbnail((max_side, max_side), Image.LANCZOS)
     buf = io.BytesIO()
     img.save(buf, "JPEG", quality=95)
     return buf.getvalue(), img.width, img.height
@@ -92,7 +94,7 @@ def process_batch(repo: Path, req: Path) -> None:
             result[name] = {"ok": False, "error": "url must start with http:// or https://"}
             continue
         try:
-            jpg, w, h = to_jpeg(download(url, referer))
+            jpg, w, h = to_jpeg(download(url, referer), FULL_MAX_SIDE if name.endswith("_full") else MAX_SIDE)
             (out / f"{name}.jpg").write_bytes(jpg)
             result[name] = {"ok": True, "width": w, "height": h, "source": url}
         except ValueError as e:
