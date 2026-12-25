@@ -1,0 +1,109 @@
+{
+ "anwar1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Anwar_Ibrahim_arrived_in_Jakarta%2C_19_October_2024.jpg"
+ },
+ "anwar2": {
+  "ok": true,
+  "width": 2206,
+  "height": 1462,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Anwar_Ibrahim_di_PBAKL_2023.jpg"
+ },
+ "mahfuz": {
+  "ok": true,
+  "width": 1280,
+  "height": 720,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaminan_Keamanan_%26_Keharmonian_-_Datuk_Mahfuz_Omar%2C_Naib_Presiden_PAS.png"
+ },
+ "army": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Keris_Strike_26-_Malaysian_Army_soldiers_pose_with_artillery_piece_%289819748%29.jpg"
+ },
+ "cimb": {
+  "ok": true,
+  "width": 1984,
+  "height": 1488,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/CIMB_Bank_Bendahara_Street_Branch.JPG"
+ },
+ "ecrl": {
+  "ok": true,
+  "width": 2367,
+  "height": 1331,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/ECRL_Station_Maran.jpg"
+ },
+ "city": {
+  "ok": true,
+  "width": 2400,
+  "height": 1401,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2022_Honda_City_1.5_GN2_%2820220317%29_02.jpg"
+ },
+ "batangai": {
+  "ok": true,
+  "width": 2400,
+  "height": 1807,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Batang_Ai_National_Park_Lake.jpg"
+ },
+ "batangai2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1807,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Dock_in_Batang_Ai_National_Park.jpg"
+ },
+ "dolphin": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Wajah_Sousa_chinensis.jpg"
+ },
+ "stubb": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Stubb_2024_%283%29.jpg"
+ },
+ "incheon": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-10-22_06.09.10_Incheon_Airport_Regional_Customs.jpg"
+ },
+ "furukawa": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Toshiharu_Furukawa_20260918_shunin.jpg"
+ },
+ "sia": {
+  "ok": true,
+  "width": 2400,
+  "height": 1349,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%28SGP-Singapore%29_Singapore_Airlines_Airbus_A380-841_9V-SKN_%40_WSSS_2026-09-03.jpg"
+ },
+ "camilla": {
+  "ok": false,
+  "error": "HTTP 429 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen_Camilla_%28enthroned%29_2024.jpg"
+ },
+ "melaka": {
+  "ok": true,
+  "width": 900,
+  "height": 600,
+  "source": "https://www.orientaldaily.com.my/images/uploads/news-cover/2026/DEC_2026/20261225/22e5346d863ffcc6b22f4ecf8eb5b54c.jpg"
+ },
+ "jbcars": {
+  "ok": true,
+  "width": 1280,
+  "height": 853,
+  "source": "https://www.orientaldaily.com.my/images/uploads/news-cover/2026/DEC_2026/20261225/20261225jb07.jpg"
+ },
+ "korea": {
+  "ok": true,
+  "width": 560,
+  "height": 357,
+  "source": "https://www.orientaldaily.com.my/images/uploads/news-cover/2026/DEC_2026/20261225/korea_custom_service.jpg"
+ }
+}
