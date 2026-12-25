@@ -1,0 +1,38 @@
+{
+ "ausnow": {
+  "ok": true,
+  "width": 1200,
+  "height": 675,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-25-at-9.04.03-AM.jpeg"
+ },
+ "puad": {
+  "ok": true,
+  "width": 2400,
+  "height": 1599,
+  "source": "https://www.utusan.com.my/wp-content/uploads/2025/04/Mohd.-Puad-Zarkashi-1.jpg"
+ },
+ "rtshero": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://soyacincau.com/wp-content/uploads/2026/12/261222-RTS-Link-fares-news-hero-scaled.jpg"
+ },
+ "ktphone": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1503324010925-71cfe52dad2a?w=2400"
+ },
+ "bpphone": {
+  "ok": true,
+  "width": 1800,
+  "height": 2400,
+  "source": "https://images.unsplash.com/photo-1592806088932-05058af0ad8d?w=2400"
+ },
+ "delta": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1682989355889-d7b70a1ae7be?w=2400"
+ }
+}
