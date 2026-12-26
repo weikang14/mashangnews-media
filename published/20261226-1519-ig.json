@@ -8,5 +8,74 @@
     "ok": true,
     "id": "18138895588667187",
     "url": "https://www.instagram.com/p/DhZ15rXDwJ4/"
+  },
+  "mbb-limit-ig-post": {
+    "ok": true,
+    "id": "18138088729873265",
+    "url": "https://www.instagram.com/p/DhZ4q3jmj11/"
+  },
+  "kedah-toto-ig-post": {
+    "ok": true,
+    "id": "17994286248086508",
+    "url": "https://www.instagram.com/p/DhZ4tJtGkkm/"
+  },
+  "kel-flood-ig-post": {
+    "ok": true,
+    "id": "18648037024024451",
+    "url": "https://www.instagram.com/p/DhZ4vh5molT/"
+  },
+  "hasina-return-ig-post": {
+    "ok": true,
+    "id": "18128047250472576",
+    "url": "https://www.instagram.com/p/DhZ4x65mvNy/"
+  },
+  "myawaddy-scam-ig-post": {
+    "ok": true,
+    "id": "18114330545249327",
+    "url": "https://www.instagram.com/p/DhZ40L6mu5L/"
+  },
+  "merapi-flow-ig-post": {
+    "ok": true,
+    "id": "18104336447435070",
+    "url": "https://www.instagram.com/p/DhZ42apGkCp/"
+  },
+  "pas-wait-ig-story": {
+    "ok": true,
+    "id": "18103093637673274",
+    "url": "https://www.instagram.com/stories/mashangnews/4060526737742273032"
+  },
+  "gps-anwar-ig-story": {
+    "ok": true,
+    "id": "18113839097344257",
+    "url": "https://www.instagram.com/stories/mashangnews/4060526895859106139"
+  },
+  "mbb-limit-ig-story": {
+    "ok": true,
+    "id": "18661455289061665",
+    "url": "https://www.instagram.com/stories/mashangnews/4060527047340611377"
+  },
+  "kedah-toto-ig-story": {
+    "ok": true,
+    "id": "18061863851809596",
+    "url": "https://www.instagram.com/stories/mashangnews/4060527196062228925"
+  },
+  "kel-flood-ig-story": {
+    "ok": true,
+    "id": "18137539720762317",
+    "url": "https://www.instagram.com/stories/mashangnews/4060527340052690556"
+  },
+  "hasina-return-ig-story": {
+    "ok": false,
+    "error": "找不到编号为 17,964,794,559,084,685 的素材。 (HTTP 400, code 24/2207006); not live after 180s of checking"
+  },
+  "myawaddy-scam-ig-story": {
+    "ok": true,
+    "id": "18673061254001643",
+    "url": "https://www.instagram.com/stories/mashangnews/4060529081527762607"
+  },
+  "merapi-flow-ig-story": {
+    "ok": true,
+    "id": "18160386883529016",
+    "url": "https://www.instagram.com/stories/mashangnews/4060529239812374744"
   }
 }
