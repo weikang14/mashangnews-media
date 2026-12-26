@@ -1,0 +1,74 @@
+{
+ "kurup": {
+  "ok": true,
+  "width": 2400,
+  "height": 1596,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Front_building_Perdana_Putra_Putrajaya_2024.jpg"
+ },
+ "selsultan": {
+  "ok": true,
+  "width": 1920,
+  "height": 1440,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/The_palace_of_the_Sultan_of_Selangor.JPG"
+ },
+ "eastflood": {
+  "ok": true,
+  "width": 1920,
+  "height": 1080,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/December_2021_Malaysian_floods_in_Klang.jpg"
+ },
+ "kkfire": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Environmental_Disaster_(6983486731).jpg"
+ },
+ "penang": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Penang_Road,_George_Town,_Penang.jpg"
+ },
+ "ahlong": {
+  "ok": true,
+  "width": 2400,
+  "height": 1418,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Proton_Prev%C3%A9_Premium_(Royal_Malaysia_Police_CID_police_car)_in_Dengkil,_Malaysia_(01).jpg"
+ },
+ "missing": {
+  "ok": true,
+  "width": 2400,
+  "height": 1464,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Proton_Waja_PDRM_police_cars_at_Dataran_Merdeka,_Kuala_Lumpur.jpg"
+ },
+ "ebola": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Preparing_to_enter_Ebola_treatment_unit_(5).jpg"
+ },
+ "seoul": {
+  "ok": true,
+  "width": 2400,
+  "height": 1583,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Korea_Seoul_Snow_10.jpg"
+ },
+ "hokkaido": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/JR_Hokkaid%C5%8D_snow_blower.JPG"
+ },
+ "s400": {
+  "ok": true,
+  "width": 2250,
+  "height": 1452,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/S-400_Triumf.jpg"
+ },
+ "bangla": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Long_march_to_Dhaka,_Shonir_Akhra_(1).jpg"
+ }
+}
