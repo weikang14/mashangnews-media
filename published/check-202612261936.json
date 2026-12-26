@@ -1,0 +1,74 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "read_insights",
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "17919351513572146",
+        "time": "2026-12-26T08:15:55+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZ5rEbGrBu/",
+        "first_line": "【印尼默拉皮火山喷出火山碎屑流 最远滑下1.7公里 维持第三级警戒】"
+      },
+      {
+        "id": "18158349313527385",
+        "time": "2026-12-26T08:15:35+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZ5ooYmj4E/",
+        "first_line": "【中缅泰联手再打妙瓦底诈骗园 逮捕478名嫌犯】"
+      },
+      {
+        "id": "18119946257617637",
+        "time": "2026-12-26T08:15:16+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZ5mOZmh5w/",
+        "first_line": "【哈西娜不顾死刑判决 拟周一经陆路回国 孟加拉边境严阵以待】"
+      },
+      {
+        "id": "18432826066158865",
+        "time": "2026-12-26T08:14:56+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZ5j_Gmq1c/",
+        "first_line": "【军方随时准备协助吉兰丹应对水灾 民防部队：今天大潮 道北7个地点有风险】"
+      },
+      {
+        "id": "18612343150071151",
+        "time": "2026-12-26T08:14:38+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZ5hvUmnfg/",
+        "first_line": "【吉打禁赌出现变化 双溪大年部分投注站今天重开】"
+      },
+      {
+        "id": "18028015973957693",
+        "time": "2026-12-26T08:14:20+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZ5fg3GiG3/",
+        "first_line": "【Maybank2u网页版继续停用 海外转账每日上限最多降7成】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 88,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
