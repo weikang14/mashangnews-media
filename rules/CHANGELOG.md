@@ -14,6 +14,7 @@
 
 ## 2026-12-26
 
+- 17:55｜README 小组表 KL/Selangor 和第 1 节浏览器发帖说明（rev 278）、skill 第 6 节群规一条｜KL/Selangor：同一类题材（银行网银、火灾、诈骗等）一天只分享一篇；旅游推介、榜单这类软新闻不分享。skill 新版在项目文件 mashang-tools/mashang-news-api-SKILL-20261226.md，等用户保存技能卡后再更新本文件夹的 SKILL 快照｜查小组记录：被拒 4 篇、通过 60 篇以上，其中 2 篇是同日同题材第二篇以后；用户：「只改第 1、2 条」
 - 13:25｜照片授权记录｜The Star 经 WhatsApp 书面同意马上知下载并使用其文章照片，条件是注明 The Star（截图存在项目文件 mashang-review/20261226-thestar/thestar-permission-whatsapp.png）。12:36 轮第 1 篇（移民局系统瘫痪）用 The Star 的新山 BSI 现场照，图卡右下角写「资料图」下一行「The Star」，FB 文案署名「图片：The Star（资料图）」｜用户：「第 1 篇照发 把资料图下面再放The Star」；「不用写经 The Star 授权使用」
 - 13:25｜README 待追踪表（rev 274）｜新增一行：槟岛市政厅 PearlPay 暂停服务是否如期 12月28日上午8时恢复｜12:36 轮发了 PearlPay 暂停服务
 - 11:40｜README 待追踪表（rev 273）｜新增一行：俄乌第二次节日停火（新年除夕）能否如期实现，预计 2026-12-31｜10:46 轮发了基辅停火结束后传爆炸声
