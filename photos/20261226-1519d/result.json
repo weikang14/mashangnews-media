@@ -1,0 +1,49 @@
+{
+ "aj1": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_in_2022.jpg"
+ },
+ "aj2": {
+  "ok": true,
+  "width": 1060,
+  "height": 1397,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_2022.jpg"
+ },
+ "aj3": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_Openg_2022.jpg"
+ },
+ "aj4": {
+  "ok": true,
+  "width": 261,
+  "height": 340,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_Openg.jpg"
+ },
+ "aj5": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Abdul_Rahman_Johari_Abang_Openg.jpg"
+ },
+ "sn1": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Sanusi_Md_Nor.jpg"
+ },
+ "sn2": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanusi_Md_Nor.jpg"
+ },
+ "sn3": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Sanusi_Md_Nor_2023.jpg"
+ },
+ "ay1": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad_Yakob.jpg"
+ }
+}

@@ -1,9 +1,0 @@
-aj1 https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_in_2022.jpg
-aj2 https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_2022.jpg
-aj3 https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_Openg_2022.jpg
-aj4 https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Johari_Openg.jpg
-aj5 https://commons.wikimedia.org/wiki/Special:FilePath/Abang_Abdul_Rahman_Johari_Abang_Openg.jpg
-sn1 https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Sanusi_Md_Nor.jpg
-sn2 https://commons.wikimedia.org/wiki/Special:FilePath/Sanusi_Md_Nor.jpg
-sn3 https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Sanusi_Md_Nor_2023.jpg
-ay1 https://commons.wikimedia.org/wiki/Special:FilePath/Ahmad_Yakob.jpg
