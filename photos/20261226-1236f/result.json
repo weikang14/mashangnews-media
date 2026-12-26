@@ -1,0 +1,20 @@
+{
+ "kt-river": {
+  "ok": true,
+  "width": 2400,
+  "height": 1348,
+  "source": "https://images.unsplash.com/photo-1567228356349-2c5417d65087?w=2400"
+ },
+ "desaru": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://images.unsplash.com/photo-1537311597144-e497bdef2ca8?w=2400"
+ },
+ "balau": {
+  "ok": true,
+  "width": 1600,
+  "height": 2400,
+  "source": "https://images.unsplash.com/photo-1731072311697-1d46bc4c30bd?w=2400"
+ }
+}
