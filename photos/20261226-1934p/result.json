@@ -1,0 +1,38 @@
+{
+ "s1": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Sharafuddin_Idris_Shah.jpg"
+ },
+ "s2": {
+  "ok": true,
+  "width": 150,
+  "height": 290,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharafuddin_of_Selangor.jpg"
+ },
+ "s3": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Sharafuddin.jpg"
+ },
+ "s4": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_of_Selangor.jpg"
+ },
+ "k1": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Joseph_Kurup.jpg"
+ },
+ "k2": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Kurup.jpg"
+ },
+ "k3": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Joseph_Kurup_2024.jpg"
+ }
+}

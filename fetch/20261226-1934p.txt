@@ -1,7 +1,0 @@
-s1 https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Sharafuddin_Idris_Shah.jpg
-s2 https://commons.wikimedia.org/wiki/Special:FilePath/Sharafuddin_of_Selangor.jpg
-s3 https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_Sharafuddin.jpg
-s4 https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_of_Selangor.jpg
-k1 https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Joseph_Kurup.jpg
-k2 https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Kurup.jpg
-k3 https://commons.wikimedia.org/wiki/Special:FilePath/Arthur_Joseph_Kurup_2024.jpg
