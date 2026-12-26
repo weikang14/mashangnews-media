@@ -14,6 +14,8 @@
 
 ## 2026-12-26
 
+- 13:25｜照片授权记录｜The Star 经 WhatsApp 书面同意马上知下载并使用其文章照片，条件是注明 The Star（截图存在项目文件 mashang-review/20261226-thestar/thestar-permission-whatsapp.png）。12:36 轮第 1 篇（移民局系统瘫痪）用 The Star 的新山 BSI 现场照，图卡右下角写「资料图」下一行「The Star」，FB 文案署名「图片：The Star（资料图）」｜用户：「第 1 篇照发 把资料图下面再放The Star」；「不用写经 The Star 授权使用」
+- 13:25｜README 待追踪表（rev 274）｜新增一行：槟岛市政厅 PearlPay 暂停服务是否如期 12月28日上午8时恢复｜12:36 轮发了 PearlPay 暂停服务
 - 11:40｜README 待追踪表（rev 273）｜新增一行：俄乌第二次节日停火（新年除夕）能否如期实现，预计 2026-12-31｜10:46 轮发了基辅停火结束后传爆炸声
 
 ## 2026-12-25
