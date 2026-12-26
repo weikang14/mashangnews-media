@@ -1,0 +1,23 @@
+{
+ "kbst": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/h3HfqsQk0JQ/download?force=true&w=2400"
+ },
+ "umb": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/SVEXR30g_2E/download?force=true&w=2400"
+ },
+ "aor": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/hUMqDC1r650/download?force=true&w=2400"
+ },
+ "phone": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1695654687465-6b7940a9f03a?w=2400"
+ }
+}
