@@ -1,6 +1,0 @@
-cop1 https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_01.jpg
-cop3 https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_03.jpg
-cop5 https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_05.jpg
-cop7 https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_07.jpg
-sultan1 https://commons.wikimedia.org/wiki/Special:FilePath/240830_Amb_Kagan_Sultan_of_Selangor_Meeting.jpg
-sultan2 https://commons.wikimedia.org/wiki/Special:FilePath/Pemasyhuran_YDPA_XVII_38.jpg

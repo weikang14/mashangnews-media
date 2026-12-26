@@ -1,0 +1,38 @@
+{
+ "cop1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_01.jpg"
+ },
+ "cop3": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_03.jpg"
+ },
+ "cop5": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_05.jpg"
+ },
+ "cop7": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Arthur_Joseph_Kurup_and_Grace_Fu_07.jpg"
+ },
+ "sultan1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/240830_Amb_Kagan_Sultan_of_Selangor_Meeting.jpg"
+ },
+ "sultan2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pemasyhuran_YDPA_XVII_38.jpg"
+ }
+}
