@@ -1,0 +1,9 @@
+t1 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto_outlet_in_Johor_Bahru.jpg
+t2 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto_Johor_Bahru.jpg
+t3 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto_outlet,_Johor_Bahru.jpg
+t4 https://commons.wikimedia.org/wiki/Special:FilePath/SportsToto_JB.jpg
+t5 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto.jpg
+t6 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto_Malaysia.jpg
+t7 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto_outlet_Johor_Bahru.jpg
+t8 https://commons.wikimedia.org/wiki/Special:FilePath/Sports_Toto_shop.jpg
+kel https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381606.webp https://www.malaymail.com/
