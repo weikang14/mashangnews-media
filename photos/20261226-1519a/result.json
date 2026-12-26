@@ -1,0 +1,59 @@
+{
+ "pas": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381614.webp"
+ },
+ "gps": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261226/WhatsApp_Image_2026-12-26_at_14.33.30.jpeg"
+ },
+ "gps2": {
+  "ok": true,
+  "width": 899,
+  "height": 599,
+  "source": "https://www.orientaldaily.com.my/storage/resize_cache/images/uploads/news-cover/2026/DEC_2026/20261226/WhatsApp_Image_2026-12-26_at_14.33.30.jpeg/f853df0b3b2f961e3166204bb1857aaa.jpeg"
+ },
+ "mbb": {
+  "ok": true,
+  "width": 1200,
+  "height": 720,
+  "source": "https://s.malaysiakini.com/i/resoVHILlSTFWz8plucI71bXiCw=/1200x0/filters:strip_exif()/file/attachments/orphans/45322324234_498867.jpg"
+ },
+ "mbb2": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261226_141636a.jpg"
+ },
+ "kel": {
+  "ok": true,
+  "width": 800,
+  "height": 532,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381606.webp"
+ },
+ "kedah": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261226CPYC11A-TOTO.jpg"
+ },
+ "hasina": {
+  "ok": true,
+  "width": 1799,
+  "height": 1292,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Hasina_and_Ilham_in_Munich_2024.jpg"
+ },
+ "scam": {
+  "ok": true,
+  "width": 1600,
+  "height": 1200,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Thai-Myanmar_friendship_bridge.jpg"
+ },
+ "merapi": {
+  "ok": true,
+  "width": 2048,
+  "height": 1463,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Gunung_Merapi_Mengeluarkan_guguran_lava.jpg"
+ }
+}
