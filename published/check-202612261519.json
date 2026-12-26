@@ -1,0 +1,74 @@
+{
+  "check": {
+    "ok": true,
+    "page_id": "1555173657671218",
+    "page_name": "马上知 MaShang News",
+    "ig_id": "17841462540545233",
+    "api": "v26.0",
+    "expires_at": 0,
+    "scopes": [
+      "read_insights",
+      "pages_show_list",
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "pages_read_engagement",
+      "pages_manage_posts",
+      "public_profile"
+    ],
+    "app": "MASHANGNEWS",
+    "ig_recent": [
+      {
+        "id": "18125691269052467",
+        "time": "2026-12-26T05:17:03+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZlOGKj3NG/",
+        "first_line": "【金正恩启用白头山下滑雪场 女儿金主爱不戴头盔独自滑雪】"
+      },
+      {
+        "id": "17919978150575567",
+        "time": "2026-12-26T05:16:52+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZlM3Ul6ON/",
+        "first_line": "【吉兰丹油站卖RON95给外国车 2025年以来抓到23宗】"
+      },
+      {
+        "id": "18230237848353866",
+        "time": "2026-12-26T04:56:06+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZi0xPDdo6/",
+        "first_line": "【日本迎入冬最强寒流 东京都心今晚或飘雪 日本海沿岸48小时降雪恐达1米】"
+      },
+      {
+        "id": "18121724705151229",
+        "time": "2026-12-26T04:55:56+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZiza-lIIJ/",
+        "first_line": "【韩国总统李在明：开始建造核动力潜艇 正向美国争取核燃料】"
+      },
+      {
+        "id": "18116905343282485",
+        "time": "2026-12-26T04:55:46+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZiyOsHVJb/",
+        "first_line": "【有人晒照「看戏前先改SPM试卷」 考试局追查 或触犯官方机密法令】"
+      },
+      {
+        "id": "18117303422295268",
+        "time": "2026-12-26T04:55:36+0000",
+        "type": "FEED",
+        "url": "https://www.instagram.com/p/DhZiw_RjD67/",
+        "first_line": "【圣诞撞上年终假期 大马人涌入合艾 酒店客满餐厅爆棚】"
+      }
+    ],
+    "ig_quota": [
+      {
+        "quota_usage": 58,
+        "config": {
+          "quota_total": 100,
+          "quota_duration": 86400
+        }
+      }
+    ]
+  }
+}
