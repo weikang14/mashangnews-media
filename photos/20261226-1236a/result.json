@@ -1,0 +1,63 @@
+{
+ "imm": {
+  "ok": true,
+  "width": 1240,
+  "height": 930,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/26/4279376.jpeg"
+ },
+ "immo": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261226/coll690.png"
+ },
+ "soldier": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381595.webp"
+ },
+ "kpt": {
+  "ok": true,
+  "width": 1240,
+  "height": 826,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/26/4279381.JPG"
+ },
+ "tda": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.chinapress.com.my/wp-content/uploads/2026/12/20261226-my-13-Wawasan.jpg"
+ },
+ "pearl": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261226/pg1226a01.jpg"
+ },
+ "kulim": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.orientaldaily.com.my/storage/images/uploads/news-cover/2026/DEC_2026/20261226/kl1226a01.jpg"
+ },
+ "ron95": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381557.webp"
+ },
+ "korea": {
+  "ok": true,
+  "width": 800,
+  "height": 533,
+  "source": "https://apicms.thestar.com.my/uploads/images/2026/12/26/4279407.jpg"
+ },
+ "kim": {
+  "ok": true,
+  "width": 800,
+  "height": 522,
+  "source": "https://www.malaymail.com/malaymail/uploads/images/2026/12/26/381593.webp"
+ },
+ "hatyai": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2026/12/temp_1798258869_efbc88e5a4a7e58c97e9a9acefbc89e5a4a7e9a9ace4babae59ca3e8af9ee88a82e6b68ce585a5e6b3b0e58d97e69785e6b8b8-e59088e889bee98592e5ba97e5aea2-2_marked1798258869-aspect-ratio-1600-900.jpg"
+ }
+}
