@@ -1,0 +1,38 @@
+{
+ "hatyai": {
+  "ok": true,
+  "width": 2400,
+  "height": 1920,
+  "source": "https://images.unsplash.com/photo-1683119100792-36a966e5faf9?w=2400"
+ },
+ "tokyo": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1707480085924-3bdaf9558d07?w=2400"
+ },
+ "lee": {
+  "ok": true,
+  "width": 1210,
+  "height": 1556,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/3/32/President_Lee_Jae-Myung_June_2025.jpg"
+ },
+ "penang": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1782618759010-4808feb85efe?w=2400"
+ },
+ "phone": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1488509082528-cefbba5ad692?w=2400"
+ },
+ "exam": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1606326608690-4e0281b1e588?w=2400"
+ }
+}
