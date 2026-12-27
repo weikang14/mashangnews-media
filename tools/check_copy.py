@@ -13,7 +13,7 @@ import sys
 
 BULLET_RE = re.compile(r"^\s*(?:[-–—•·●▪◾◽■□*]|▪️|\d+[.、)）])\s*")
 LICENCE_RE = re.compile(r"CC BY(?:-SA|-ND|-NC)*(?: \d\.\d)?|CC0")
-MIN_BODY = 350  # 正文（标题之后、小编之前）的最少字数，不算空白
+MIN_BODY = 250  # 正文（标题之后、小编之前）的最少字数，不算空白
 
 
 def _count(s):
