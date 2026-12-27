@@ -1,0 +1,11 @@
+{
+  "bank-latefee-ig-post": {
+    "ok": true,
+    "id": "18465666892123016",
+    "url": "https://www.instagram.com/p/DhcxB82keT2/"
+  },
+  "bank-latefee-ig-story": {
+    "ok": false,
+    "error": "找不到编号为 17,965,008,399,084,685 的素材。 (HTTP 400, code 24/2207006); not live after 180s of checking"
+  }
+}
