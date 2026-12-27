@@ -1,0 +1,14 @@
+{
+ "tc1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodian_Prime_Minister_Hun_Manet_and_Thailand%E2%80%99s_Prime_Minister_Anutin_Charnvirakul_laugh_while_switching_name_plates_after_signing_the_Kuala_Lumpur_Accord_(54883829554).jpg"
+ },
+ "tc2": {
+  "ok": true,
+  "width": 2048,
+  "height": 1411,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-05-07_%E2%80%93_President_Marcos_says_Cambodia,_Thailand_reached_agreements,_discussed_ways_forward_in_talks_arranged_by_the_Philippines.jpg"
+ }
+}
