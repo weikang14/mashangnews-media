@@ -1,0 +1,12 @@
+{
+ "tc1": {
+  "ok": false,
+  "error": "'ascii' codec can't encode character '\\u2019' in position 74: ordinal not in range(128)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Cambodian_Prime_Minister_Hun_Manet_and_Thailand’s_Prime_Minister_Anutin_Charnvirakul_laugh_while_switching_name_plates_after_signing_the_Kuala_Lumpur_Accord_(54883829554).jpg"
+ },
+ "tc2": {
+  "ok": false,
+  "error": "'ascii' codec can't encode character '\\u2013' in position 38: ordinal not in range(128)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2026-05-07_–_President_Marcos_says_Cambodia,_Thailand_reached_agreements,_discussed_ways_forward_in_talks_arranged_by_the_Philippines.jpg"
+ }
+}
