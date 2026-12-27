@@ -1,0 +1,32 @@
+{
+ "parl": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuala_Lumpur_Malaysia_Bangunan_Parlimen_Malaysia-02.jpg"
+ },
+ "bsn": {
+  "ok": true,
+  "width": 1499,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Kuala_Lumpur,_G%C5%82%C3%B3wna_siedziba_Bank_Simpanan_Nasional.jpg"
+ },
+ "jam": {
+  "ok": true,
+  "width": 2027,
+  "height": 1140,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Malaysia_Federal_Highway_Traffic_Jam.jpg"
+ },
+ "bts": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/BTS_at_the_White_House_on_May_31,_2022.jpg"
+ },
+ "camp": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Camping_Tent_at_Doi_Angkhang_Mountain,_Chiangmai,_Thailand.jpg"
+ }
+}
