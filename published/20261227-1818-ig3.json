@@ -1,0 +1,11 @@
+{
+  "mrr2-typer-ig-post": {
+    "ok": true,
+    "id": "18127931897075691",
+    "url": "https://www.instagram.com/p/Dhcxr4TjU-e/"
+  },
+  "mrr2-typer-ig-story": {
+    "ok": false,
+    "error": "{\"raw\": \"<!DOCTYPE html>\\n<html lang=\\\"en\\\" id=\\\"facebook\\\">\\n\\n<head>\\n  <title>Facebook | Error</title>\\n  <meta charset=\\\"utf-8\\\">\\n  <meta http-equiv=\\\"cache-control\\\" content=\\\"no-cache\\\">\\n  <meta http-equiv=\\\"cache-control\\\" content=\\\"no-store\\\">\\n  <meta http-equiv=\\\"cache-control\\\" content=\\\"max-age=0\\\">\\n  <meta http-equiv=\\\"\"} (HTTP 502, code None/None)"
+  }
+}
