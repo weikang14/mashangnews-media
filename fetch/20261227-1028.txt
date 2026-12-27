@@ -1,0 +1,7 @@
+cyber https://images.unsplash.com/photo-1760199789455-49098afd02f0?w=2400
+flood https://commons.wikimedia.org/wiki/Special:FilePath/Flood_13_Dec_2007_Mentakab.jpg
+landslide https://commons.wikimedia.org/wiki/Special:FilePath/Landslide_section_of_A6_Perak_state_road.jpg
+beirut https://commons.wikimedia.org/wiki/Special:FilePath/Beirut_Airport_DSC_0439.JPG
+serbia https://commons.wikimedia.org/wiki/Special:FilePath/Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg
+cuba https://commons.wikimedia.org/wiki/Special:FilePath/Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg
+sarawak https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kagan_meets_Premier_Abang_Johari_of_Sarawak_in_2024.jpg
