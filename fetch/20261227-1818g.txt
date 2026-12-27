@@ -1,4 +1,0 @@
-p1 https://images.pexels.com/photos/7926666/pexels-photo-7926666.jpeg?w=2400
-p2 https://images.pexels.com/photos/7926653/pexels-photo-7926653.jpeg?w=2400
-p3 https://images.pexels.com/photos/7926674/pexels-photo-7926674.jpeg?w=2400
-p4 https://images.pexels.com/photos/7927400/pexels-photo-7927400.jpeg?w=2400
