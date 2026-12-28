@@ -12,6 +12,10 @@
 
 ---
 
+## 2026-12-28
+
+- 10:55｜tools/fetch_worker.py、tools/test_fetch_worker.py（commit 62e84a3）｜从 Wikimedia Commons 下载照片时，result.json 会一起记下授权、作者、日期和原图尺寸，方便核对能不能商用；新增 3 个测试，7/7 通过｜09:37 轮做照片时，工作区打不开 Commons 的文件页
+
 ## 2026-12-26
 
 - 17:55｜README 小组表 KL/Selangor 和第 1 节浏览器发帖说明（rev 278）、skill 第 6 节群规一条｜KL/Selangor：同一类题材（银行网银、火灾、诈骗等）一天只分享一篇；旅游推介、榜单这类软新闻不分享。skill 新版在项目文件 mashang-tools/mashang-news-api-SKILL-20261226.md，等用户保存技能卡后再更新本文件夹的 SKILL 快照｜查小组记录：被拒 4 篇、通过 60 篇以上，其中 2 篇是同日同题材第二篇以后；用户：「只改第 1、2 条」
