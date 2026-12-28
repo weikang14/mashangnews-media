@@ -1,0 +1,58 @@
+{
+ "snowdan": {
+  "ok": true,
+  "width": 721,
+  "height": 961,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Snowdan_Lawan.jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "Universiti Malaysia Sarawak (UNIMAS)",
+   "date": "2019-08-29 18:06:01",
+   "description": "Assistant Minister for Tourism, Creative Industry and Performing Arts, Snowdan Lawan during the Launching Ceremony of Artist Playground by Pullman Art Gallery",
+   "width": 721,
+   "height": 961
+  }
+ },
+ "annuar25": {
+  "ok": true,
+  "width": 956,
+  "height": 1274,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Annuar_Rapaee_in_UNIMAS_2025.jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "Universiti Malaysia Sarawak",
+   "date": "2025-05-23",
+   "description": "Sarawak's Deputy Minister of Education, Annuar Rapaee, posed for a photograph.",
+   "width": 956,
+   "height": 1274
+  }
+ },
+ "uggah": {
+  "ok": true,
+  "width": 357,
+  "height": 444,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Douglas_Uggah_Embas.jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "Universiti Malaysia Sarawak (UNIMAS)",
+   "date": "2017-08-16 03:56:11",
+   "description": "Universiti Malaysia Sarawak's ICT4Agrobiz with Deputy Chief Minister Datuk Amar Douglas Uggah Embas on 16 August 2017",
+   "width": 357,
+   "height": 444
+  }
+ },
+ "tengah": {
+  "ok": true,
+  "width": 759,
+  "height": 1013,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Datuk_Amar_Awang_Tengah_Ali_Hasan_2024_(cropped).jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "Universiti Malaysia Sarawak Malaysia",
+   "date": "2024-02-23 23:04:20",
+   "description": "Malam Anugerah Ikon Alumni UNIMAS 2024",
+   "width": 759,
+   "height": 1013
+  }
+ }
+}
