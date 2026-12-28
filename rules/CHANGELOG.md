@@ -14,7 +14,8 @@
 
 ## 2026-12-28
 
-- 10:55｜tools/fetch_worker.py、tools/test_fetch_worker.py（commit 62e84a3）｜从 Wikimedia Commons 下载照片时，result.json 会一起记下授权、作者、日期和原图尺寸，方便核对能不能商用；新增 3 个测试，7/7 通过｜09:37 轮做照片时，工作区打不开 Commons 的文件页
+- 09:50｜tools/fetch_worker.py、tools/test_fetch_worker.py（commit 62e84a3）｜从 Wikimedia Commons 下载照片时，result.json 会一起记下授权、作者、日期和原图尺寸，方便核对能不能商用；新增 3 个测试，7/7 通过｜09:37 轮做照片时，工作区打不开 Commons 的文件页
+- 10:45｜README 待追踪表｜塞尔维亚总统选举改成「已发（2026-12-28）」；哈西娜、昆士兰热带低气压两行补上今天进展；新增 2 行：高阶惠美子接任文部科学大臣（约 12-29）、美国联储局会议记录（12-30）｜09:37 轮收尾
 
 ## 2026-12-26
 
