@@ -1,4 +1,0 @@
-bank-a https://images.pexels.com/photos/6406691/pexels-photo-6406691.jpeg?w=2400
-bank-b https://images.pexels.com/photos/29502352/pexels-photo-29502352.jpeg?w=2400
-bank-c https://images.pexels.com/photos/38289280/pexels-photo-38289280.jpeg?w=2400
-bank-d https://images.pexels.com/photos/7821761/pexels-photo-7821761.jpeg?w=2400
