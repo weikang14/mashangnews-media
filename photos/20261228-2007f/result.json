@@ -1,0 +1,12 @@
+{
+ "chicken": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/eoM-4FgTQPE/download?force=true&w=2400"
+ },
+ "chicken2": {
+  "ok": false,
+  "error": "HTTP 401 (site may block hotlinking — try a referer or another source)",
+  "source": "https://unsplash.com/photos/YgirePmHPZU/download?force=true&w=2400"
+ }
+}
