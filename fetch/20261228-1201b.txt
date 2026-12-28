@@ -1,0 +1,4 @@
+tytcrop https://commons.wikimedia.org/wiki/Special:FilePath/TYT_Wan_Junaidi_Tuanku_Jaafar_September_2024.jpg
+tytb https://commons.wikimedia.org/wiki/Special:FilePath/TYT_Wan_Junaidi_Tuanku_Jaafar.jpg
+tytc https://commons.wikimedia.org/wiki/Special:FilePath/Wan_Junaidi_Tuanku_Jaafar.jpg
+unimas https://commons.wikimedia.org/wiki/Special:FilePath/TYT_Visits_UNIMAS_2024.jpg
