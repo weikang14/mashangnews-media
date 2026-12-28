@@ -1,0 +1,7 @@
+{
+ "rundi_full": {
+  "ok": false,
+  "error": "HTTP 429 (site may block hotlinking — try a referer or another source)",
+  "source": "https://www.flickr.com/photo_download.gne?id=51098997540&secret=bf997ca37e&size=k&source=photoPageEngagement"
+ }
+}
