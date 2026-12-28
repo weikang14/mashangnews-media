@@ -1,4 +1,0 @@
-ringgit-a https://images.pexels.com/photos/6927363/pexels-photo-6927363.jpeg
-ringgit-b https://images.pexels.com/photos/3827506/pexels-photo-3827506.jpeg
-bankapp-a https://images.unsplash.com/photo-1760531941882-433a8a7c5fd4?w=2400
-bankapp-b https://images.unsplash.com/photo-1760532081949-d4b9b707b33f?w=2400
