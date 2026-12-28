@@ -1,0 +1,100 @@
+{
+ "oil": {
+  "ok": true,
+  "width": 2400,
+  "height": 1592,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rentz_escorting.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "PH1 Terry Cosgrove",
+   "date": "1987-10-01",
+   "description": "The guided missile frigate USS RENTZ (FFG-46) escorts the transport oiler USS SEALIFT CHINA SEA (T-AOT-170) in the Strait of Hormuz.",
+   "width": 2880,
+   "height": 1910
+  }
+ },
+ "houthi": {
+  "ok": true,
+  "width": 2400,
+  "height": 1128,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_strike_in_Sana%27a_11-5-2015.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "Ibrahem Qasim",
+   "date": "2015-05-11 18:26:15",
+   "description": "غارة جوية في مخازن الصواريخ والأسلحة في جبل نقم بصنعاء",
+   "width": 6096,
+   "height": 2864
+  }
+ },
+ "taiwan": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/TSMC_fabs_in_Hsinchu_01.jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "曾 成訓",
+   "date": "2000-01-02 10:56:33",
+   "description": "​台積電位於新竹科學園區的廠房",
+   "width": 4500,
+   "height": 3000
+  }
+ },
+ "megaspeed": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ocean_Financial_Centre_11Jul2026.jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "RFNirmala",
+   "date": "2026-07-11 12:07:36",
+   "description": "Exterior of Ocean Financial Centre from Collyer Quay, just before Marina Boulevard",
+   "width": 8064,
+   "height": 6048
+  }
+ },
+ "barge": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pasir_Panjang_Terminal_2.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "Rifleman 82.",
+   "date": "26 December 2007, 16:05.",
+   "description": "View of the Pasir Panjang Container Terminal, Singapore, from a ship alongside it.",
+   "width": 3072,
+   "height": 2304
+  }
+ },
+ "afc": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam_goreng.JPG",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "Midori",
+   "date": "2008-07-22",
+   "description": "Fried chicken",
+   "width": 2848,
+   "height": 2136
+  }
+ },
+ "hatyai": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Hat_Yai_City_(I).jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "This Photo was taken by Supanut Arunoprayote.\n\nFeel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) \n\n\n\nPlease do not upload an updated image here without consultation with the A",
+   "date": "2020-12-10 11:16:11",
+   "description": "The skyline of Hat Yai City, Hat Yai District, Songkhla province, southern Thailand.",
+   "width": 6693,
+   "height": 3765
+  }
+ }
+}
