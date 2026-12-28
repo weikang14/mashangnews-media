@@ -7,6 +7,8 @@ name: letters, digits, - and _ (max 40). The photo is saved as photos/<batch>/<n
 that must be cropped to one person) and photos/<batch>/result.json reports each item:
     {"<name>": {"ok": true, "width": .., "height": .., "source": url}
      "<name>": {"ok": false, "error": "..."}}
+Photos given as a Wikimedia Commons Special:FilePath url also report "commons": licence, author, date and
+original size from the file page, so the licence can be checked before the photo is used.
 The request file is deleted once processed.
 """
 from __future__ import annotations
@@ -82,6 +84,29 @@ def to_jpeg(data: bytes, max_side: int = MAX_SIDE) -> tuple[bytes, int, int]:
     return buf.getvalue(), img.width, img.height
 
 
+def commons_info(url: str) -> dict | None:
+    """Licence, author, date and original size of a Commons Special:FilePath url; None for other urls."""
+    parts = urllib.parse.urlsplit(url)
+    prefix = "/wiki/Special:FilePath/"
+    if parts.hostname != "commons.wikimedia.org" or not parts.path.startswith(prefix):
+        return None
+    query = urllib.parse.urlencode({
+        "action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata|size", "redirects": 1,
+        "titles": "File:" + urllib.parse.unquote(parts.path[len(prefix):])})
+    req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + query, headers={"User-Agent": WIKI_UA})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            page = next(iter(json.load(r)["query"]["pages"].values()))
+        info = page["imageinfo"][0]
+        meta = {k: re.sub(r"<[^>]+>", "", str(v.get("value", ""))).strip()[:300]
+                for k, v in info.get("extmetadata", {}).items()}
+    except (OSError, ValueError, KeyError, IndexError, StopIteration) as e:
+        return {"error": f"licence lookup failed: {e}"}
+    return {"license": meta.get("LicenseShortName", ""), "author": meta.get("Artist", ""),
+            "date": meta.get("DateTimeOriginal", ""), "description": meta.get("ImageDescription", ""),
+            "width": info.get("width"), "height": info.get("height")}
+
+
 def process_batch(repo: Path, req: Path) -> None:
     batch = req.stem
     out = repo / "photos" / batch
@@ -97,6 +122,9 @@ def process_batch(repo: Path, req: Path) -> None:
             jpg, w, h = to_jpeg(download(url, referer), FULL_MAX_SIDE if name.endswith("_full") else MAX_SIDE)
             (out / f"{name}.jpg").write_bytes(jpg)
             result[name] = {"ok": True, "width": w, "height": h, "source": url}
+            commons = commons_info(url)
+            if commons:
+                result[name]["commons"] = commons
         except ValueError as e:
             result[name] = {"ok": False, "error": str(e), "source": url}
     (out / "result.json").write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")

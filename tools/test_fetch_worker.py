@@ -11,7 +11,7 @@ import pytest
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parent))
-from fetch_worker import parse_request, process_all  # noqa: E402
+from fetch_worker import commons_info, parse_request, process_all  # noqa: E402
 
 
 @pytest.fixture
@@ -62,3 +62,29 @@ def test_bad_batch_name_ignored(tmp_path):
     (repo / "fetch" / "bad name!.txt").write_text("x https://a.com/x.jpg\n")
     process_all(repo)
     assert not (repo / "photos").exists()
+
+
+def test_commons_info_ignores_other_sites():
+    assert commons_info("https://a.com/wiki/Special:FilePath/X.jpg") is None
+    assert commons_info("https://commons.wikimedia.org/wiki/File:X.jpg") is None
+
+
+def test_commons_info_reads_licence(monkeypatch):
+    seen = []
+
+    def fake(req, timeout):
+        seen.append(req.full_url)
+        return io.BytesIO(json.dumps({"query": {"pages": {"1": {"imageinfo": [{
+            "width": 4000, "height": 3000,
+            "extmetadata": {"LicenseShortName": {"value": "CC BY 4.0"}, "Artist": {"value": "<a href='x'>Ann</a>"}}}]}}}}
+        ).encode())
+    monkeypatch.setattr("fetch_worker.urllib.request.urlopen", fake)
+    info = commons_info("https://commons.wikimedia.org/wiki/Special:FilePath/A_%28b%29.jpg?width=2400")
+    assert info["license"] == "CC BY 4.0" and info["author"] == "Ann" and info["width"] == 4000
+    assert "A_%28b%29.jpg" in seen[0] and "2400" not in seen[0]
+
+
+def test_commons_info_missing_file_reports_error(monkeypatch):
+    monkeypatch.setattr("fetch_worker.urllib.request.urlopen",
+                        lambda req, timeout: io.BytesIO(b'{"query": {"pages": {"-1": {"missing": ""}}}}'))
+    assert "error" in commons_info("https://commons.wikimedia.org/wiki/Special:FilePath/None.jpg")
