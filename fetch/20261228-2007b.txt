@@ -1,7 +1,0 @@
-kashmir https://commons.wikimedia.org/wiki/Special:FilePath/Snowfall_in_srinagar.jpg
-egg https://commons.wikimedia.org/wiki/Special:FilePath/Telur.JPG
-bnm https://commons.wikimedia.org/wiki/Special:FilePath/Bank_Negara_Malaysia_%28230715-1242%29.jpg
-cuba https://commons.wikimedia.org/wiki/Special:FilePath/US_Navy_100622-N-0775Y-041_A_tomahawk_missile_launches_off_the_aft_vertical_launching_system_aboard_USS_Sterett_%28DDG_104%29.jpg
-hasina https://commons.wikimedia.org/wiki/Special:FilePath/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2_%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4.jpg
-thai https://commons.wikimedia.org/wiki/Special:FilePath/Sappaya-Sapasathan_%28I%29.jpg
-japan https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo_Detention_House_03.jpg
