@@ -1,0 +1,3 @@
+rm100 https://commons.wikimedia.org/wiki/Special:FilePath/Rm100-original.jpg?width=2400
+ferry https://commons.wikimedia.org/wiki/Special:FilePath/Tanah_Merah_Ferry_Terminal_money_exchange_shop_03-12-2024.jpg?width=2400
+pubk https://commons.wikimedia.org/wiki/Special:FilePath/Kuala_Lumpur_Malaysia_Menara-Public-Bank-01.jpg?width=2400
