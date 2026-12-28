@@ -1,4 +1,0 @@
-chicken https://images.unsplash.com/photo-1795793110897-d8de9283c96e?w=2400
-chicken2 https://images.unsplash.com/photo-1566918214014-a3b3e0132267?w=2400
-snow https://commons.wikimedia.org/wiki/Special:FilePath/First_snow_fall_at_sonamarg_srinagar.jpg
-snow2 https://commons.wikimedia.org/wiki/Special:FilePath/Snow_in_Pahalgam,_Kashmir.jpg
