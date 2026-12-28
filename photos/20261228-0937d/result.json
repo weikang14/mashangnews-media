@@ -1,0 +1,44 @@
+{
+ "rm100": {
+  "ok": true,
+  "width": 1764,
+  "height": 796,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rm100-original.jpg?width=2400",
+  "commons": {
+   "license": "CC0",
+   "author": "Apitheart",
+   "date": "2009-01-01",
+   "description": "RM 100",
+   "width": 1764,
+   "height": 796
+  }
+ },
+ "ferry": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanah_Merah_Ferry_Terminal_money_exchange_shop_03-12-2024.jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "LN9267",
+   "date": "2024-12-03 12:07:10",
+   "description": "​這張照片在丹那美拉碼頭拍攝。",
+   "width": 8064,
+   "height": 6048
+  }
+ },
+ "pubk": {
+  "ok": true,
+  "width": 1600,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuala_Lumpur_Malaysia_Menara-Public-Bank-01.jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "CEphoto, Uwe Aranas",
+   "date": "2014-11-01",
+   "description": "Kuala Lumpur, Malaysia: Menara Public Bank (170 m high)",
+   "width": 3461,
+   "height": 5191
+  }
+ }
+}
