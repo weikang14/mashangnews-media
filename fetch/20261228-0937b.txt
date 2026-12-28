@@ -1,0 +1,16 @@
+havertz https://commons.wikimedia.org/wiki/Special:FilePath/1_kai_havertz_2026.jpg?width=2400
+slavija1 https://commons.wikimedia.org/wiki/Special:FilePath/Protest_na_Slaviji,_Vidimo_se_na_Vidovdan_Ma%C5%A1ina_1.jpg?width=2400
+slavija2 https://commons.wikimedia.org/wiki/Special:FilePath/Protest_Trg_Slavija_22._dec_VOA.jpg?width=2400
+slavija3 https://commons.wikimedia.org/wiki/Special:FilePath/Studentski_protest_Slavija_22_12_2024_01.jpg?width=2400
+menanti1 https://commons.wikimedia.org/wiki/Special:FilePath/Istana_Besar_Seri_Menanti.jpg?width=2400
+menanti2 https://commons.wikimedia.org/wiki/Special:FilePath/Istana_Seri_Menanti_Negeri_Sembilan.jpg?width=2400
+menanti3 https://commons.wikimedia.org/wiki/Special:FilePath/Seri_Menanti_palace.jpg?width=2400
+takaichi1 https://commons.wikimedia.org/wiki/Special:FilePath/Japanese_Prime_Minister_Sanae_Takaichi_and_Australian_Prime_Minister_Anthony_Albanese_at_the_signing_ceremony_(02).jpg?width=2400
+takaichi2 https://commons.wikimedia.org/wiki/Special:FilePath/Sanae_Takaichi_received_a_courtesy_call_from_Peter_Thiel_on_March_5,_2026.jpg?width=2400
+takaichi3 https://commons.wikimedia.org/wiki/Special:FilePath/Sanae_Takaichi_meets_Giorgia_Meloni_01_(cropped_1).jpg?width=2400
+takaichi4 https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_J._Trump_participates_in_a_Bilateral_meeting_with_Japanese_Prime_Minister_Sanae_Takaichi_in_the_Oval_Office_(55157639397)_(cropped).jpg?width=2400
+trump3 https://commons.wikimedia.org/wiki/Special:FilePath/2026_Donald_Trump_at_the_White_House_on_9_January_(cropped).jpg?width=2400
+trump4 https://commons.wikimedia.org/wiki/Special:FilePath/P20260106DT-0453.jpg?width=2400
+trump5 https://commons.wikimedia.org/wiki/Special:FilePath/President_Trump_Addresses_the_Nation_on_April_1,_2026_(HE55YNqasAAAyK).jpg?width=2400
+king1 https://commons.wikimedia.org/wiki/Special:FilePath/King_Ibrahim_of_Malaysia_August_2025.jpg?width=2400
+istana https://commons.wikimedia.org/wiki/Special:FilePath/Istana_Negara_08.jpg?width=2400
