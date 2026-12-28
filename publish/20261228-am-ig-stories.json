@@ -1,0 +1,53 @@
+{
+  "ai": false,
+  "items": [
+    {
+      "name": "trg-flood-7000-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/trg-flood-7000/story.jpg"
+    },
+    {
+      "name": "ns-title-revoked-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/ns-title-revoked/story.jpg"
+    },
+    {
+      "name": "japan-seki-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/japan-seki/story.jpg"
+    },
+    {
+      "name": "serbia-result-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/serbia-result/story.jpg"
+    },
+    {
+      "name": "trump-fed-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/trump-fed/story.jpg"
+    },
+    {
+      "name": "hasina-kolkata-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/hasina-kolkata/story.jpg"
+    },
+    {
+      "name": "arsenal-draw-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/arsenal-draw/story.jpg"
+    },
+    {
+      "name": "qld-owen-ig-story",
+      "target": "ig",
+      "type": "story",
+      "file": "posts/20261228/qld-owen/story.jpg"
+    }
+  ]
+}
