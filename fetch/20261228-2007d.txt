@@ -1,0 +1,7 @@
+ev https://commons.wikimedia.org/wiki/Special:FilePath/Eco_Palladium_-_Electric_Vehicle_Charging_Station.jpg
+mersing https://commons.wikimedia.org/wiki/Special:FilePath/Mersing_(250415-1347).jpg
+kashmir2 https://commons.wikimedia.org/wiki/Special:FilePath/Srinagar_2.jpg
+cuba2 https://commons.wikimedia.org/wiki/Special:FilePath/USS_Barry_%28DDG-52%29_launching_a_Tomahawk_missile_in_support_of_Operation_Odyssey_Dawn.jpg
+japan2 https://commons.wikimedia.org/wiki/Special:FilePath/2018_Tokyo_Detention_House.jpg
+oil2 https://commons.wikimedia.org/wiki/Special:FilePath/Earnest_Will_convoy.jpg
+houthi2 https://commons.wikimedia.org/wiki/Special:FilePath/Sana%27a_after_airstrike_20-4-2015_-_Widespread_destruction-1.jpeg
