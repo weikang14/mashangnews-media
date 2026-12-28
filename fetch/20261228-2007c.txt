@@ -1,0 +1,7 @@
+oil https://commons.wikimedia.org/wiki/Special:FilePath/Rentz_escorting.jpg
+houthi https://commons.wikimedia.org/wiki/Special:FilePath/Air_strike_in_Sana%27a_11-5-2015.jpg
+taiwan https://commons.wikimedia.org/wiki/Special:FilePath/TSMC_fabs_in_Hsinchu_01.jpg
+megaspeed https://commons.wikimedia.org/wiki/Special:FilePath/Ocean_Financial_Centre_11Jul2026.jpg
+barge https://commons.wikimedia.org/wiki/Special:FilePath/Pasir_Panjang_Terminal_2.jpg
+afc https://commons.wikimedia.org/wiki/Special:FilePath/Ayam_goreng.JPG
+hatyai https://commons.wikimedia.org/wiki/Special:FilePath/View_of_Hat_Yai_City_(I).jpg
