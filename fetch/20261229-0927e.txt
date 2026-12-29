@@ -1,7 +1,0 @@
-nga https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_David_Nga_Kor_Ming_02.jpg
-hasan https://commons.wikimedia.org/wiki/Special:FilePath/Rados%C5%82aw_Sikorski%2C_Mohamad_Hasan.jpg
-flood https://commons.wikimedia.org/wiki/Special:FilePath/Banjir_Sandakan_Januari_2025_03.jpg
-rack https://commons.wikimedia.org/wiki/Special:FilePath/UPS_Power_Management_Module%2C_iDataPlex_racks_with_network_cabling_in_NERSC_data_center_%282%29.jpg
-rack2 https://commons.wikimedia.org/wiki/Special:FilePath/Racks_Amravati_Data_Center.jpg
-anwar1 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kagan_meets_with_Prime_Minister_Dato%27_Seri_Anwar_Ibrahim_%2854406509568%29.jpg
-anwar2 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kagan_meets_with_Prime_Minister_Dato%27_Seri_Anwar_Ibrahim_%2854405394192%29.jpg
