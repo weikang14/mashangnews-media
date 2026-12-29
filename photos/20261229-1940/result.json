@@ -1,0 +1,17 @@
+{
+ "hati": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2025/09/hati2.png"
+ },
+ "hatiog": {
+  "ok": false,
+  "error": "HTTP 403 (site may block hotlinking — try a referer or another source)",
+  "source": "https://cdn.sinchew.com.my/wp-content/uploads/2025/09/hati-aspect-ratio-1600-900.png"
+ },
+ "gerakan": {
+  "ok": false,
+  "error": "HTTP 400 (site may block hotlinking — try a referer or another source)",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/x.png"
+ }
+}
