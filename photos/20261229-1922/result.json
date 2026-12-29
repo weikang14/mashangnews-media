@@ -1,0 +1,61 @@
+{
+ "chow": {
+  "ok": true,
+  "width": 1399,
+  "height": 1866,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Chow_Kon_Yeow_2019.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "US Embassy KL",
+   "date": "2019-10-03 11:45:49",
+   "description": "Chow Kon Yeow, Penang CM in October 2019",
+   "width": 1399,
+   "height": 1866
+  }
+ },
+ "chow26": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Chow_Kon_Yeow_and_Steven_Sim_on_stage_at_Penang_One_Better_Festival_%282026%29.jpg"
+ },
+ "dun": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Front_facade_of_the_Penang_State_Assembly_Building_in_2024.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "HundenvonPenang",
+   "date": "2024-10-25 08:51:57",
+   "description": "Front façade of the Penang State Assembly Building in George Town",
+   "width": 4096,
+   "height": 3072
+  }
+ },
+ "nersc": {
+  "ok": true,
+  "width": 2400,
+  "height": 1594,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Technician_with_laptop_working_on_server_rack_at_NERSC.jpg",
+  "commons": {
+   "license": "CC0",
+   "author": "Derrick Coetzee from Berkeley, CA, USA",
+   "date": "Taken on 14 October 2011, 13:22",
+   "description": "CC0 waiver: To the extent possible under law, I waive all copyright and related or neighboring rights to this work.",
+   "width": 4288,
+   "height": 2848
+  }
+ },
+ "tech": {
+  "ok": true,
+  "width": 1600,
+  "height": 2400,
+  "source": "https://images.unsplash.com/photo-1785682117028-6fcf2c0b515b?w=2400"
+ },
+ "rack": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?w=2400"
+ }
+}
