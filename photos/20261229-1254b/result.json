@@ -1,0 +1,58 @@
+{
+ "carney": {
+  "ok": true,
+  "width": 1600,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Carney_at_European_Parliament_September_2026.jpg",
+  "commons": {
+   "license": "European Parliament",
+   "author": "European Parliament",
+   "date": "2026-09-17",
+   "description": "Roberta METSOLA, EP President welcomes Mark CARNEY, Canadian Prime Minister",
+   "width": 3500,
+   "height": 5250
+  }
+ },
+ "carney2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mark_Carney_meets_Ursula_von_der_Leyen_2026-09_%284%29.jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "European Commission Audiovisual Service / Photographer : Christophe Licoppe",
+   "date": "2026-09-16",
+   "description": "Mark Carney meets Ursula von der Leyen",
+   "width": 4000,
+   "height": 2667
+  }
+ },
+ "trump": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_J_Trump_votes_in_West_Palm_Beach%2C_Florida%2C_October_24%2C_2026_%28P20261024JB-0612%29.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "Taken on 24 October 2026, 16:17:11",
+   "description": "President Donald J. Trump speaks to the press after voting early in West Palm Beach, Florida, Saturday, October 24, 2026. (Official White House photo by Joyce N. Boghosian)",
+   "width": 3500,
+   "height": 2333
+  }
+ },
+ "lee": {
+  "ok": true,
+  "width": 1350,
+  "height": 1876,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9D%8E%E5%BF%83%E6%BD%94.jpg",
+  "commons": {
+   "license": "CC BY 3.0",
+   "author": "am730",
+   "date": "2018-08-10",
+   "description": "​第39屆金馬獎最佳女主角、第22屆香港電影金像獎最佳女主角",
+   "width": 1350,
+   "height": 1876
+  }
+ }
+}
