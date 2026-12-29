@@ -1,0 +1,3 @@
+blinken_full https://commons.wikimedia.org/wiki/Special:FilePath/Secretary_Blinken_Meets_with_Malaysian_Prime_Minister_%2854055931652%29.jpg
+kishida_full https://commons.wikimedia.org/wiki/Special:FilePath/PM_of_Malaysia_Anwar_Ibrahim_meeting_with_PM_of_Japan_Fumio_Kishida_%282024%29.jpg
+kamala_full https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_meeting_with_Dato%27_Seri_Anwar_Ibrahim_%2848634787683%29.jpg
