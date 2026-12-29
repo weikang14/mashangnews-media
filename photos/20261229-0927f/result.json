@@ -1,0 +1,30 @@
+{
+ "sdk1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Banjir_Sandakan_Januari_2025_01.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "Taufik",
+   "date": "2025-01-16 15:29:21",
+   "description": "Banjir di Sandakan, Sabah, Malaysia pada Januari 2025",
+   "width": 4000,
+   "height": 3000
+  }
+ },
+ "after": {
+  "ok": true,
+  "width": 1350,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Flood_Aftermath_-_Malaysia_%2817053912902%29.jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "CDC Global",
+   "date": "2014-12-31 13:12",
+   "description": "The remains of Limau Kasturi Health Center in Gua Musang District after a massive flood hit 8 districts in Kelantan, Malaysia on December 24, 2014. This is one of the 7 health facilities wiped out during the flood. More than  200,000 people had to be evacuated. Submitted by Rosemawati Ariffin – Mala",
+   "width": 2988,
+   "height": 5312
+  }
+ }
+}
