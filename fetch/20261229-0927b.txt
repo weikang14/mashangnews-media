@@ -1,0 +1,4 @@
+bus0 https://commons.wikimedia.org/wiki/Special:FilePath/Malaysia_School_Bus.jpg?width=2400
+anwar https://commons.wikimedia.org/wiki/Special:FilePath/Rumah_Terbuka_Tahun_Baru_Cina_MCA_2026_20260217_102115_(Anwar_Ibrahim).jpg
+ipk https://commons.wikimedia.org/wiki/Special:FilePath/IPK_Johor_001.jpg?width=2400
+jbcourt https://commons.wikimedia.org/wiki/Special:FilePath/Kompleks_Mahkamah_tinggi_JB.jpg?width=2400
