@@ -1,0 +1,30 @@
+{
+ "c1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Tech_Corner_Grand_Opening_111318_%2821%29_%2830918593917%29.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "United States Embassy  Kuala Lumpur",
+   "date": "2018-11-13 14:27",
+   "description": "American_Tech Corner_Grand_Opening_111318 (21)",
+   "width": 3986,
+   "height": 2658
+  }
+ },
+ "c2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Tech_Corner_Grand_Opening_111318_%281%29_%2830918419957%29.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "United States Embassy  Kuala Lumpur",
+   "date": "2018-11-13 13:28",
+   "description": "American_Tech Corner_Grand_Opening_111318 (1)",
+   "width": 4939,
+   "height": 3293
+  }
+ }
+}
