@@ -1,8 +1,0 @@
-flood https://commons.wikimedia.org/wiki/Special:FilePath/Banjir_1.jpg
-bus https://commons.wikimedia.org/wiki/Special:FilePath/2014_CAM_%28King_Long%2C_Farid%29_Placer-X_2.5L_CDTi_School_Bus_in_Petaling_Jaya%2C_Malaysia_%2801%29.jpg?width=2400
-phone https://commons.wikimedia.org/wiki/Special:FilePath/Banca_m%C3%B3vil.jpg?width=2400
-bursa https://commons.wikimedia.org/wiki/Special:FilePath/Bursa_Malaysia.JPG
-cr7 https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-154.jpg?width=2400
-alb https://commons.wikimedia.org/wiki/Special:FilePath/Anthony_Albanese_at_the_2026_Australian_Labor_Party_National_Conference_%28028A9074%29.jpg?width=2400
-alb2 https://commons.wikimedia.org/wiki/Special:FilePath/Anthony_Albanese_at_the_2026_Australian_Labor_Party_National_Conference_%28028A9068%29.jpg?width=2400
-canel https://commons.wikimedia.org/wiki/Special:FilePath/16.09.2023_-_Encontro_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_Berm%C3%BAdez.jpg?width=2400
