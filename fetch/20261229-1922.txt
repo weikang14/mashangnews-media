@@ -1,0 +1,6 @@
+chow https://commons.wikimedia.org/wiki/Special:FilePath/Chow_Kon_Yeow_2019.jpg
+chow26 https://commons.wikimedia.org/wiki/Special:FilePath/Chow_Kon_Yeow_and_Steven_Sim_on_stage_at_Penang_One_Better_Festival_%282026%29.jpg
+dun https://commons.wikimedia.org/wiki/Special:FilePath/Front_facade_of_the_Penang_State_Assembly_Building_in_2024.jpg
+nersc https://commons.wikimedia.org/wiki/Special:FilePath/Technician_with_laptop_working_on_server_rack_at_NERSC.jpg
+tech https://images.unsplash.com/photo-1785682117028-6fcf2c0b515b?w=2400
+rack https://images.unsplash.com/photo-1695668548342-c0c1ad479aee?w=2400
