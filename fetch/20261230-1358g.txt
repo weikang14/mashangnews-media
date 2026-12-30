@@ -1,0 +1,8 @@
+y1 https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Yunus_And_Anwar_Ibrahim_Press_Conference_Putrajaya_2025-08-12_(PID-0000398).jpg
+y2 https://commons.wikimedia.org/wiki/Special:FilePath/Professor_Muhammad_Yunus_and_Prime_Minister_Anwar_Ibrahim_Joint_Press_Conference_Putrajaya_August_12_2025_(PID-0000399).jpg
+y3 https://commons.wikimedia.org/wiki/Special:FilePath/Anwar_Ibrahim_Welcomes_Muhammad_Yunus_At_Office_Putrajaya_2025-08-12_(PID-0000390).jpg
+m1 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_(51564261966).jpg
+m2 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Brian_McFeeters_courtesy_call_to_Leader_of_the_Opposition_Datuk_Sri_Anwar_Ibrahim_(51564506133).jpg
+k1 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_Lakhdhir_meet_Datuk_Sri_Anwar_Ibrahim_(42635097871).jpg
+k2 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_meeting_with_Dato'_Seri_Anwar_Ibrahim_(48634788278).jpg
+k3 https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_meeting_with_Dato'_Seri_Anwar_Ibrahim_(48635284242).jpg
