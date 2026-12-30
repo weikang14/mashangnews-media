@@ -1,0 +1,86 @@
+{
+ "zahid": {
+  "ok": true,
+  "width": 1901,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumah_Terbuka_Tahun_Baru_Cina_MCA_2026_20260217_102810_(Ahmad_Zahid_Hamidi).jpg",
+  "commons": {
+   "license": "CC0",
+   "author": "Taufik",
+   "date": "2026-02-17 10:28:10",
+   "description": "2026 MCA Chinese New Year Open House",
+   "width": 2004,
+   "height": 2530
+  }
+ },
+ "rts": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Model_view_from_Woodlands_North_RTS_looking_north_into_Malaysia_080622.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "Seloloving",
+   "date": "2022-06-08 15:26:08",
+   "description": "Model view from Woodlands North RTS looking north into Malaysia",
+   "width": 4975,
+   "height": 3316
+  }
+ },
+ "rtssite": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RTS_Woodlands_North_construction_site_20210828_104232.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "ZKang123",
+   "date": "28 August 2021 (according to Exif data)",
+   "description": "Construction site",
+   "width": 4000,
+   "height": 3000
+  }
+ },
+ "school3": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/SK_Dato'_Onn_Jaafar_gate.jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "Countryball mys123",
+   "date": "2026-05-30 15:28:40",
+   "description": "Sekolah Kebangsaan Dato' Onn Jaafar gate",
+   "width": 4000,
+   "height": 3000
+  }
+ },
+ "epfkk": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/KotaKinabalu_Sabah_KWSP-Complex-01.jpg",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "CEphoto, Uwe Aranas",
+   "date": "2015-04-20",
+   "description": "Kota Kinabalu, Sabah: The KWSP Complex (Kumpulan Wang Simpanan Pekerja), also known as Employees' Provident Fund (EPF) Complex",
+   "width": 5760,
+   "height": 3840
+  }
+ },
+ "anwar3": {
+  "ok": true,
+  "width": 2200,
+  "height": 1660,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_of_Bharat,_Shri_Narendra_Damodardas_Modi_with_the_Prime_Minister_of_Malaysia,_Mr._Anwar_Ibrahim_on_the_sidelines_of_the_18th_BRICS_Summit.jpg",
+  "commons": {
+   "license": "GODL-India",
+   "author": "Prime Minister's Office",
+   "date": "2026-09-12",
+   "description": "PM meeting with the Prime Minister of Malaysia, Mr. Anwar Ibrahim on the sidelines of the 18th BRICS Summit at Hyderabad House, in New Delhi on September 12, 2026.",
+   "width": 2200,
+   "height": 1660
+  }
+ }
+}
