@@ -1,0 +1,131 @@
+{
+ "zambry": {
+  "ok": true,
+  "width": 2400,
+  "height": 1598,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Incoming_visit_Malaysia_(53019925253).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "Ministerie van Buitenlandse Zaken",
+   "date": "2023-06-19 11:42",
+   "description": "Minister Hoekstra receives his Malaysian counterpart Minister Zambry Abd Kadir in The Hague, 19 June 2023.\n\n© Netherlands Ministry of Foreign Affairs",
+   "width": 5789,
+   "height": 3854
+  }
+ },
+ "zambry2": {
+  "ok": true,
+  "width": 1431,
+  "height": 2144,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Zambry_Abdul_Kadir_-_2023_(cropped).jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "Department of Foreign Affairs and Trade (DFAT)/Daniel Walding",
+   "date": "2023-05-05 11:48:01",
+   "description": "Senator the Hon. Penny Wong and His Excellency Dato' Seri Diraja Dr. Zambry Abd Kadir at the fifth Australia-Malaysia Annual Foreign Ministers' Meeting in Adelaide on Friday 5 May 2023.",
+   "width": 1431,
+   "height": 2144
+  }
+ },
+ "salleh": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohd_Salleh_Tun_Said_Keruak_-_ITU_Telecom_World_2016_-_Ministerial_Roundtable_(30697657910).jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "R. Farrell, ITU Pictures from Geneva, Switzerland",
+   "date": "2016-11-15 11:51",
+   "description": "Mohd Salleh Tun Said Keruak, Minister of Communications and Multimedia of Malaysia at the ITU Telecom World 2016 in Bangkok.",
+   "width": 3903,
+   "height": 2602
+  }
+ },
+ "waltz": {
+  "ok": true,
+  "width": 1870,
+  "height": 1869,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_portrait_of_Mike_Waltz_as_the_U.S._ambassador_to_the_United_Nations.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "United States Mission to the United Nations",
+   "date": "2026-12-04",
+   "description": "Mike Waltz's official portrait as the U.S. ambassador to the United Nations",
+   "width": 1870,
+   "height": 1869
+  }
+ },
+ "guterres": {
+  "ok": false,
+  "error": "'ascii' codec can't encode character '\\xf3' in position 38: ordinal not in range(128)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_António_Guterres_09.jpg"
+ },
+ "kim": {
+  "ok": true,
+  "width": 1880,
+  "height": 1160,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Kim_Jong-un_at_Diaoyutai_in_Beijing_(2025).jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "President of Russia",
+   "date": "2025-09-03",
+   "description": "Following a reception on the occasion of the 80th anniversary of the end of World War II, General Secretary of the Workers' Party of Korea Kim Jong-un and President of Russia Vladimir Putin were driven in the Aurus vehicle to the President’s Diaoyutai residence in Beijing, where they held bilateral ",
+   "width": 1880,
+   "height": 1160
+  }
+ },
+ "trump": {
+  "ok": true,
+  "width": 1800,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_J._Trump_is_presented_with_an_2026_NBA_Championship_Ring_and_jersey_by_New_York_Knicks_CEO_James_Dolan_in_the_Oval_Office_(55703347036)_(cropped).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "2026-12-07 15:46:40",
+   "description": "President Donald J. Trump is presented with an 2026 NBA Championship Ring and jersey by New York Knicks CEO James Dolan in the Oval Office, Monday, December 7, 2026. (Official White House Photo by Daniel Torok)",
+   "width": 2235,
+   "height": 2980
+  }
+ },
+ "pichai": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundar_Pichai_(2023).jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "Photographer: Lukasz Kobus (European Commission)",
+   "date": "2023-05-24 12:54:26",
+   "description": "Sundar Pichai, during the meeting at the European Commission in Brussels, Belgium.",
+   "width": 5612,
+   "height": 3741
+  }
+ },
+ "haaland": {
+  "ok": true,
+  "width": 1920,
+  "height": 2400,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Erling_Braut_Haaland_Norway.jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "Jahrenvisuals",
+   "date": "2026-09-24 20:21:03",
+   "description": "Erling Braut Haaland playing for Norway during nations league 2026/2027.",
+   "width": 3384,
+   "height": 4230
+  }
+ },
+ "flood": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.pexels.com/photos/14823613/pexels-photo-14823613.jpeg?w=2400"
+ },
+ "flood2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.pexels.com/photos/14823607/pexels-photo-14823607.jpeg?w=2400"
+ }
+}
