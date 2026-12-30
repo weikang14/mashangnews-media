@@ -1,0 +1,30 @@
+{
+ "guterres": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/COP31_-_Ant%C3%B3nio_Guterres_09.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "Xuthoria",
+   "date": "2026-11-13 22:18:11",
+   "description": "António Guterres at COP31 in Antalya, Turkey (November 13, 2026)",
+   "width": 7008,
+   "height": 4672
+  }
+ },
+ "waltz2": {
+  "ok": true,
+  "width": 1932,
+  "height": 2141,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Portrait_of_UN_Ambassador_Mike_Waltz.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "Unknown authorUnknown author",
+   "date": "2025-09",
+   "description": "Official portrait of Mike Waltz, U.S. Ambassador to the UN",
+   "width": 1932,
+   "height": 2141
+  }
+ }
+}
