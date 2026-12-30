@@ -1,0 +1,13 @@
+flag1 https://commons.wikimedia.org/wiki/Special:FilePath/55th_Merdeka_Day_Picture_11.jpg?width=2400
+flag2 https://commons.wikimedia.org/wiki/Special:FilePath/59th_Merdeka_Day%2C_Picture_15.jpg?width=2400
+flag3 https://commons.wikimedia.org/wiki/Special:FilePath/59th_Merdeka_Day%2C_Picture_12.jpg?width=2400
+sgsky https://commons.wikimedia.org/wiki/Special:FilePath/Skyline_of_the_Central_Business_District_with_the_Old_Parliament_House_in_Singapore.jpg?width=2400
+sgriv https://commons.wikimedia.org/wiki/Special:FilePath/Anderson_Bridge_view_south_to_Maybank%2C_BoC_etc.jpg?width=2400
+soy1 https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Starkey_Soybean_Harvest_%2852490323652%29.jpg?width=2400
+soy2 https://commons.wikimedia.org/wiki/Special:FilePath/Mike_Starkey_Soybean_Harvest_%2852490323277%29.jpg?width=2400
+klia1 https://commons.wikimedia.org/wiki/Special:FilePath/KLIA_Terminal_1_05112025_01.jpg?width=2400
+klia7 https://commons.wikimedia.org/wiki/Special:FilePath/KLIA_Terminal_1_05112025_07.jpg?width=2400
+klia10 https://commons.wikimedia.org/wiki/Special:FilePath/KLIA_Terminal_1_05112025_10.jpg?width=2400
+rnr https://commons.wikimedia.org/wiki/Special:FilePath/Kawasan_Rehat_dan_Rawat_Seremban_arah_Utara.jpg?width=2400
+zahamb https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_USA_to_Malaysia_and_UMNO_President_%2830_March_2022%29.jpg?width=2400
+canel https://commons.wikimedia.org/wiki/Special:FilePath/02.12.2023_-_Reuni%C3%A3o_com_o_Presidente_da_Rep%C3%BAblica_de_Cuba%2C_Miguel_D%C3%ADaz-Canel_-_53371725260.jpg?width=2400
