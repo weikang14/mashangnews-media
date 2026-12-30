@@ -1,0 +1,44 @@
+{
+ "p1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pterygoplichthys_disjunctivus_(16061300261).jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 2.0",
+   "author": "harum.koh from Kobe city, Japan",
+   "date": "2014-12-20 16:06",
+   "description": "マダラロリカリア.\n\nat Suma aquarium.",
+   "width": 4608,
+   "height": 3072
+  }
+ },
+ "p2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pterygoplichthys_disjunctivus_(16037457256).jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 2.0",
+   "author": "harum.koh from Kobe city, Japan",
+   "date": "2014-12-20 16:06",
+   "description": "マダラロリカリア.\n\nat Suma aquarium.",
+   "width": 4328,
+   "height": 2885
+  }
+ },
+ "p3": {
+  "ok": true,
+  "width": 2397,
+  "height": 2089,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Plecostomus-Pterygoplichthys_multiradiatus-Front_view.jpg?width=2397",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "HitroMilanese",
+   "date": "2015-09-10 02:31:39",
+   "description": "Front view of Pterygoplichthys multiradiatus",
+   "width": 2397,
+   "height": 2089
+  }
+ }
+}
