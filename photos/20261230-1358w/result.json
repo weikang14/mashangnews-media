@@ -1,0 +1,14 @@
+{
+ "r1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1644872276691-6f7288c6061a?w=2400"
+ },
+ "r2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1200,
+  "source": "https://images.unsplash.com/photo-1745507378788-59817a09b61f?w=2400"
+ }
+}
