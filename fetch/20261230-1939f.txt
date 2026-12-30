@@ -1,0 +1,3 @@
+p1 https://commons.wikimedia.org/wiki/Special:FilePath/Pterygoplichthys_disjunctivus_(16061300261).jpg?width=2400
+p2 https://commons.wikimedia.org/wiki/Special:FilePath/Pterygoplichthys_disjunctivus_(16037457256).jpg?width=2400
+p3 https://commons.wikimedia.org/wiki/Special:FilePath/Plecostomus-Pterygoplichthys_multiradiatus-Front_view.jpg?width=2397
