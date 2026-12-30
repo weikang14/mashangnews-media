@@ -1,0 +1,72 @@
+{
+ "wong": {
+  "ok": true,
+  "width": 1743,
+  "height": 2323,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Lawrence_Wong,_August_2026_(cropped).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "Presidencia de la República del Ecuador",
+   "date": "2026-08-24 00:22:55",
+   "description": "Singapur (Singapur), 23 de agosto del 2026.- El presidente de la República, Daniel Noboa, junto a su comitiva oficial, mantuvo una reunión de trabajo con el Primer ministro y ministro de Finanzas de Singapur, Lawrence Wong.\n\nFoto: Isaac Castillo/Presidencia de la República.",
+   "width": 1743,
+   "height": 2323
+  }
+ },
+ "pgpol": {
+  "ok": true,
+  "width": 2400,
+  "height": 1920,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/(MYS-Penang)_Royal_Malaysia_Police_VEY7600_2024-01-06.jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 2.0",
+   "author": "S5A-0043",
+   "date": "2024-01-06 17:03:37",
+   "description": "Royal Malaysia Police’s VEY7600, a Proton X70 police car. Photo taken on 2024/1/6.",
+   "width": 3578,
+   "height": 2862
+  }
+ },
+ "pgpol2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1350,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/(MYS-Penang)_Royal_Malaysia_Police_VEY7635_2024-01-06.jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 2.0",
+   "author": "S5A-0043",
+   "date": "2024-01-06 17:04:03",
+   "description": "Royal Malaysia Police’s VEY7635, a Proton X70 police car. Photo taken on 2024/1/6.",
+   "width": 3632,
+   "height": 2043
+  }
+ },
+ "gurney": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Gurney_Drive_at_night.jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "HundenvonPenang",
+   "date": "2023-10-15",
+   "description": "Skyline at Gurney Drive, George Town, taken by drone",
+   "width": 8064,
+   "height": 6048
+  }
+ },
+ "pgshop": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/George_Town,_Penang_at_night.jpg?width=2400",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "HundenvonPenang",
+   "date": "2023-10-10",
+   "description": "View of the George Town skyline at night in October 2023",
+   "width": 8064,
+   "height": 6048
+  }
+ }
+}
