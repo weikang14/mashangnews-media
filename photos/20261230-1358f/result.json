@@ -1,0 +1,96 @@
+{
+ "g1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_Trump_is_greeted_by_Malaysian_Prime_Minister_Anwar_Ibrahim_after_his_arrival_at_Kuala_Lumpur_International_Airport_(54883815815).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "2025-10-25 22:06:44",
+   "description": "President Donald Trump is greeted by Malaysian Prime Minister Anwar Ibrahim after his arrival at Kuala Lumpur International Airport in Kuala Lumpur, Malaysia, Sunday, October 25, 2025. (Official White House Photo by Daniel Torok)",
+   "width": 3000,
+   "height": 2000
+  }
+ },
+ "g2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_Trump_is_greeted_by_Malaysian_Prime_Minister_Anwar_Ibrahim_and_others_during_an_arrival_ceremony_at_Kuala_Lumpur_International_Airport_(54883769539).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "2025-10-25 22:07:46",
+   "description": "President Donald Trump is greeted by Malaysian Prime Minister Anwar Ibrahim and others during an arrival ceremony at Kuala Lumpur International Airport in Kuala Lumpur, Malaysia, Sunday, October 25, 2025. (Official White House Photo by Daniel Torok)",
+   "width": 3000,
+   "height": 2000
+  }
+ },
+ "h1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_Trump_participates_in_an_arrival_ceremony_with_Malaysian_Prime_Minister_Anwar_Ibrahim_at_Kuala_Lumpur_International_Airport_(54882653542).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "2025-10-25 22:11:13",
+   "description": "President Donald Trump participates in an arrival ceremony with Malaysian Prime Minister Anwar Ibrahim at Kuala Lumpur International Airport Sunday, October 25, 2025, in Kuala Lumpur, Malaysia. (Official White House Photo by Daniel Torok)",
+   "width": 3000,
+   "height": 2000
+  }
+ },
+ "h2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_Trump_participates_in_an_arrival_ceremony_with_Malaysian_Prime_Minister_Anwar_Ibrahim_at_Kuala_Lumpur_International_Airport_(54883815840).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "2025-10-25 22:11:58",
+   "description": "President Donald Trump participates in an arrival ceremony with Malaysian Prime Minister Anwar Ibrahim at Kuala Lumpur International Airport Sunday, October 25, 2025, in Kuala Lumpur, Malaysia. (Official White House Photo by Daniel Torok)",
+   "width": 3000,
+   "height": 2000
+  }
+ },
+ "b2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/President_Donald_Trump_participates_in_a_bilateral_meeting_with_Malaysian_Prime_Minister_Seri_Anwar_Ibrahim_at_the_Kuala_Lumpur_Convention_Center_(54883829799).jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "The White House",
+   "date": "2025-10-26 01:23:36",
+   "description": "President Donald Trump participates in a bilateral meeting with Malaysian Prime Minister Seri Anwar Ibrahim at the Kuala Lumpur Convention Center Sunday, October 25, 2025, at the ASEAN Summit in Kuala Lumpur, Malaysia. (Official White House Photo by Daniel Torok)",
+   "width": 3000,
+   "height": 2000
+  }
+ },
+ "j1": {
+  "ok": false,
+  "error": "'ascii' codec can't encode character '\\u2013' in position 38: ordinal not in range(128)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/27.10.2025_–_Jantar_de_gala_oferecido_pelo_Primeiro-Ministro_da_Malásia,_Anwar_Ibrahim_e_pela_senhora_Wan_Azizah_Wan_Ismail_(54882436837).jpg"
+ },
+ "j2": {
+  "ok": false,
+  "error": "'ascii' codec can't encode character '\\u2013' in position 38: ordinal not in range(128)",
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/27.10.2025_–_Jantar_de_gala_oferecido_pelo_Primeiro-Ministro_da_Malásia,_Anwar_Ibrahim_e_pela_senhora_Wan_Azizah_Wan_Ismail_(54883309511).jpg"
+ },
+ "old": {
+  "ok": true,
+  "width": 2400,
+  "height": 1623,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/ANWAR_IBRAHIM_(8414250634).jpg",
+  "commons": {
+   "license": "CC BY-SA 2.0",
+   "author": "Firdaus Latif",
+   "date": "2013-01-25 20:15",
+   "description": "kUALA LUMPUR, 27/05/2012. -INDRAF 2.0: CENTER:BIG NAMES:  Opposition leader Datuk Seri Anwar Ibrahim, left DAP national adviser Lim Kit Siang attended the even together with otther Pakatan Rakyat leaders (reporter prakash) Pic Firdaus Latif",
+   "width": 4331,
+   "height": 2929
+  }
+ }
+}
