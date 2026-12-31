@@ -1,4 +1,0 @@
-nco1 https://commons.wikimedia.org/wiki/Special:FilePath/Roadmap_for_Success-_Washington_National_Guard_senior_enlisted_team_visits_Malaysia%2C_Thailand_to_talk_NCO_development_%289050550%29.jpg?width=2600
-nco2 https://commons.wikimedia.org/wiki/Special:FilePath/Roadmap_for_Success-_Washington_National_Guard_senior_enlisted_team_visits_Malaysia%2C_Thailand_to_talk_NCO_development_%289050553%29.jpg?width=2600
-nco3 https://commons.wikimedia.org/wiki/Special:FilePath/Roadmap_for_Success-_Washington_National_Guard_senior_enlisted_team_visits_Malaysia%2C_Thailand_to_talk_NCO_development_%289050549%29.jpg?width=2600
-trg2 https://commons.wikimedia.org/wiki/Special:FilePath/Square_Trenggalek_-_Alun-Alun_Trenggalek_-_panoramio.jpg?width=2560
