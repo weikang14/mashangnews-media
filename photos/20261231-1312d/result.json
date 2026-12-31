@@ -1,0 +1,70 @@
+{
+ "prigi1": {
+  "ok": true,
+  "width": 2048,
+  "height": 1374,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/PELABUHAN_PERIKANAN_NUSANTARA_%28PPN%29_PRIGI_WATULIMO_-_panoramio.jpg",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "Mujiono Leo",
+   "date": "Taken on 10 October 2014",
+   "description": "PELABUHAN PERIKANAN NUSANTARA (PPN) PRIGI WATULIMO",
+   "width": 2048,
+   "height": 1374
+  }
+ },
+ "prigi2": {
+  "ok": true,
+  "width": 2048,
+  "height": 1374,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/PELABUHAN_PERIKANAN_NUSANTARA_%28PPN%29_PRIGI_WATULIMO_-_panoramio_%281%29.jpg",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "Mujiono Leo",
+   "date": "Taken on 10 October 2014",
+   "description": "PELABUHAN PERIKANAN NUSANTARA (PPN) PRIGI WATULIMO",
+   "width": 2048,
+   "height": 1374
+  }
+ },
+ "larung": {
+  "ok": true,
+  "width": 1921,
+  "height": 1078,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/LABUH_LAUT_%22LARUNG_SEMBONYO%22_NELAYAN_PRIGI_2014_-_panoramio.jpg",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "Mujiono Leo",
+   "date": "Taken on 29 September 2014",
+   "description": "LABUH LAUT \"LARUNG SEMBONYO\" NELAYAN PRIGI 2014",
+   "width": 1921,
+   "height": 1078
+  }
+ },
+ "tuban": {
+  "ok": true,
+  "width": 1484,
+  "height": 1037,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Severely_Damaged_Homes_in_Tuban%2C_Indonesia_after_the_earthquake.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "National Agency for Disaster Countermeasure",
+   "date": "2025-10-14",
+   "description": "A Severely damaged building caused by the 6.5 magnitude earthquake that struck off the coast of Tuban Regency, East Java, on Friday 22 March 2024",
+   "width": 1484,
+   "height": 1037
+  }
+ },
+ "jar": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://images.unsplash.com/photo-1788014085347-656a4c3f68d0?w=2400"
+ },
+ "jar2": {
+  "ok": true,
+  "width": 2400,
+  "height": 1557,
+  "source": "https://images.unsplash.com/photo-1788014085353-23ecfcc1b670?w=2400"
+ }
+}

@@ -1,6 +1,0 @@
-prigi1 https://commons.wikimedia.org/wiki/Special:FilePath/PELABUHAN_PERIKANAN_NUSANTARA_%28PPN%29_PRIGI_WATULIMO_-_panoramio.jpg
-prigi2 https://commons.wikimedia.org/wiki/Special:FilePath/PELABUHAN_PERIKANAN_NUSANTARA_%28PPN%29_PRIGI_WATULIMO_-_panoramio_%281%29.jpg
-larung https://commons.wikimedia.org/wiki/Special:FilePath/LABUH_LAUT_%22LARUNG_SEMBONYO%22_NELAYAN_PRIGI_2014_-_panoramio.jpg
-tuban https://commons.wikimedia.org/wiki/Special:FilePath/A_Severely_Damaged_Homes_in_Tuban%2C_Indonesia_after_the_earthquake.jpg
-jar https://images.unsplash.com/photo-1788014085347-656a4c3f68d0?w=2400
-jar2 https://images.unsplash.com/photo-1788014085353-23ecfcc1b670?w=2400
