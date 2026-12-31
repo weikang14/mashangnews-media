@@ -1,0 +1,4 @@
+k1 https://commons.wikimedia.org/wiki/Special:FilePath/Interior_of_main_terminal_building,_KLIA,_2023_(01).jpg?width=2560
+k2 https://commons.wikimedia.org/wiki/Special:FilePath/Kuala_Lumpur_International_Airport_Interior,_Malaysia,_May_2024_(1).jpg?width=2560
+k3 https://commons.wikimedia.org/wiki/Special:FilePath/KLIA_Interior,_Malaysia,_May_2024_(1).jpg?width=2560
+k4 https://commons.wikimedia.org/wiki/Special:FilePath/KLIA_Interior,_Malaysia,_May_2024_(2).jpg?width=2560
