@@ -1,0 +1,10 @@
+f1 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah.jpg
+f2 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah_2.jpg
+f3 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah_3.jpg
+f4 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah_4.jpg
+f5 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah_5.jpg
+f6 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah_6.jpg
+f7 https://commons.wikimedia.org/wiki/Special:FilePath/Tunku_Muhriz_on_the_day_of_the_funeral_of_Tunku_Najihah_7.jpg
+yun_full https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad_Yunus_Presents_Art_Of_Triumph_Book_To_Tuanku_Muhriz_2025-08-13_%28PID-0000367%29.jpg
+pem_full https://commons.wikimedia.org/wiki/Special:FilePath/Pemasyhuran_YDPA_XVII_48.jpg
+emb1_full https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_Shirin_Lakhdhir_meets_Yang_di-Pertuan_Besar_Negeri_Sembilan_DYMM_Tuanku_Muhriz_ibni_Almarhum_Tuanku_Munawir_%2826685923047%29.jpg
