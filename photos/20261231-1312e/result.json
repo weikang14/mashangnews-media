@@ -1,0 +1,21 @@
+{
+ "tff": {
+  "ok": true,
+  "width": 1600,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Teuku_Faisal_Fathani_Official.jpg",
+  "commons": {
+   "license": "CC0",
+   "author": "Lindajul",
+   "date": "2025-11-28",
+   "description": "Teuku Faisal Fathani is the newest head of BMKG, appointed in November 2025.",
+   "width": 1600,
+   "height": 1600
+  }
+ },
+ "muhB": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/x/3840px-x.jpg"
+ }
+}
