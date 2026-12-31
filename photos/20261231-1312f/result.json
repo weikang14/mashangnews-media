@@ -1,0 +1,44 @@
+{
+ "bentong": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/ECRL_Station_Bentong.jpg",
+  "commons": {
+   "license": "CC0",
+   "author": "Lanternskies",
+   "date": "2026-12-12 14:16:01",
+   "description": "A railway station in Bentong",
+   "width": 4000,
+   "height": 3000
+  }
+ },
+ "cher": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Cherating_ECRL_Station_signboard_%28261213%29.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "*angys*",
+   "date": "2026-12-13 19:10:08",
+   "description": "Cherating ECRL Station",
+   "width": 4096,
+   "height": 3072
+  }
+ },
+ "gom": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/ECRL_alignment_illuminated_map_display_at_Gombak_Integrated_Terminal_%28261219%29.jpg",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "*angys*",
+   "date": "2026-12-19 09:55:05",
+   "description": "Gombak Integrated Terminal ECRL Station",
+   "width": 8192,
+   "height": 6144
+  }
+ }
+}
