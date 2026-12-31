@@ -1,0 +1,75 @@
+{
+ "babyh": {
+  "ok": true,
+  "width": 2400,
+  "height": 1352,
+  "source": "https://images.unsplash.com/photo-1618546421236-3c6f5f78add2?w=2400"
+ },
+ "tube1": {
+  "ok": true,
+  "width": 2400,
+  "height": 1645,
+  "source": "https://images.unsplash.com/photo-1617858123189-b26eb62d8eb4?w=2400"
+ },
+ "muhF": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_Shirin_Lakhdhir_meets_Yang_di-Pertuan_Besar_Negeri_Sembilan_DYMM_Tuanku_Muhriz_ibni_Almarhum_Tuanku_Munawir_%2826685922397%29.jpg",
+  "commons": {
+   "license": "Public domain",
+   "author": "United States Embassy  Kuala Lumpur from Kuala Lumpur, Malaysia",
+   "date": "2018-04-19 11:15",
+   "description": "Ambassador Kamala Shirin Lakhdhir meets Yang di-Pertuan Besar Negeri Sembilan DYMM Tuanku Muhriz ibni Almarhum Tuanku Munawir",
+   "width": 5320,
+   "height": 3547
+  }
+ },
+ "mahanF": {
+  "ok": true,
+  "width": 2400,
+  "height": 1278,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahan_Air_A340-313%2C_EP-MMD%2C_as_W5_50_BKK-IKA_%2829400440931%29.jpg",
+  "commons": {
+   "license": "CC BY 2.0",
+   "author": "Charles from Port Chester, New York",
+   "date": "2016-08-06 03:44",
+   "description": "MSN: 164 / Delivery: 21 Apr 1997 (Virgin Atlantic Airways) / Location: Bangkok Suvarnabhumi Airport - BKK",
+   "width": 4608,
+   "height": 2453
+  }
+ },
+ "bukitF": {
+  "ok": true,
+  "width": 2264,
+  "height": 1020,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Aman%2C_Kuala_Lumpur.jpg",
+  "commons": {
+   "license": "CC BY-SA 3.0",
+   "author": "User:Two hundred percent.",
+   "date": "2007-03-03",
+   "description": "Part of Bukit Aman's police facilities, as seen towards the northwest from Dataran Merdeka, in Kuala Lumpur, Malaysia.",
+   "width": 2264,
+   "height": 1020
+  }
+ },
+ "gov": {
+  "ok": true,
+  "width": 538,
+  "height": 798,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Shaik_Abdul_Rasheed_Abdul_Ghaffour.jpg",
+  "commons": {
+   "license": "CC0",
+   "author": "Knsksnsosnsknsk8888",
+   "date": "2023-07-06",
+   "description": "Ghaffour in 2023",
+   "width": 538,
+   "height": 798
+  }
+ },
+ "cream": {
+  "ok": false,
+  "error": "HTTP 404 (site may block hotlinking — try a referer or another source)",
+  "source": "https://images.unsplash.com/photo-1616671276441-2f2c277b8bf6?w=2400"
+ }
+}
