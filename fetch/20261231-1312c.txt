@@ -1,0 +1,7 @@
+babyh https://images.unsplash.com/photo-1618546421236-3c6f5f78add2?w=2400
+tube1 https://images.unsplash.com/photo-1617858123189-b26eb62d8eb4?w=2400
+muhF https://commons.wikimedia.org/wiki/Special:FilePath/Ambassador_Kamala_Shirin_Lakhdhir_meets_Yang_di-Pertuan_Besar_Negeri_Sembilan_DYMM_Tuanku_Muhriz_ibni_Almarhum_Tuanku_Munawir_%2826685922397%29.jpg
+mahanF https://commons.wikimedia.org/wiki/Special:FilePath/Mahan_Air_A340-313%2C_EP-MMD%2C_as_W5_50_BKK-IKA_%2829400440931%29.jpg
+bukitF https://commons.wikimedia.org/wiki/Special:FilePath/Bukit_Aman%2C_Kuala_Lumpur.jpg
+gov https://commons.wikimedia.org/wiki/Special:FilePath/Shaik_Abdul_Rasheed_Abdul_Ghaffour.jpg
+cream https://images.unsplash.com/photo-1616671276441-2f2c277b8bf6?w=2400
