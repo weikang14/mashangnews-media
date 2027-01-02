@@ -1,23 +1,28 @@
 {
  "iran-strike-ig-post": {
   "ok": true,
-  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded"
+  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded",
+  "url": "https://www.instagram.com/p/DhrWUjgjA3M/"
  },
  "us-advisory-ig-post": {
   "ok": true,
-  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded"
+  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded",
+  "url": "https://www.instagram.com/p/DhrWW96DPi5/"
  },
  "ukr-truce-ig-post": {
   "ok": true,
-  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded"
+  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded",
+  "url": "https://www.instagram.com/p/DhrWZnyjPxN/"
  },
  "cuba-second-ig-post": {
   "ok": true,
-  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded"
+  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded",
+  "url": "https://www.instagram.com/p/DhrWcLVDEiL/"
  },
  "akmal-rayer-ig-post": {
   "ok": true,
-  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded"
+  "note": "run 53237394401 log: ok; result push failed (merge conflict), ids not recorded",
+  "url": "https://www.instagram.com/p/DhrWepjDDcb/"
  },
  "iran-strike-ig-story": {
   "ok": true,
