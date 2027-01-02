@@ -1,0 +1,72 @@
+{
+ "hadi": {
+  "ok": true,
+  "width": 1379,
+  "height": 1700,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Abdul_Hadi_Awang_2026.jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "Aremerare",
+   "date": "2026-04-17 21:28:45",
+   "description": "Kuliah Dhuha Tuan Guru",
+   "width": 1379,
+   "height": 1700
+  }
+ },
+ "fahmi": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Solat_jenazah_%26_pengebumian_A._Samad_Said_%28184%29.JPG",
+  "commons": {
+   "license": "CC0",
+   "author": "Ahmad Ali Karim",
+   "date": "2026-11-25 10:16:57",
+   "description": "Funeral of Malaysian litterateur, A. Samad Said at the Saidina Abu Bakar As-Siddiq Mosque, Bangsar (funeral prayer) and the Mont Kiara Muslim Cemetery (burial) on 25 November 2026.",
+   "width": 4160,
+   "height": 6240
+  }
+ },
+ "uniform": {
+  "ok": true,
+  "width": 1920,
+  "height": 1080,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Pakaian_SKS.png",
+  "commons": {
+   "license": "CC BY-SA 4.0",
+   "author": "Ainhayati",
+   "date": "2017-08-29",
+   "description": "Pakaian SKS",
+   "width": 1920,
+   "height": 1080
+  }
+ },
+ "a400": {
+  "ok": true,
+  "width": 2400,
+  "height": 2310,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/RMAF_A400_in_display_MAF_2025_anniversary.jpg",
+  "commons": {
+   "license": "CC BY 4.0",
+   "author": "Kistara",
+   "date": "2025-09-20 12:30:35",
+   "description": "RMAF A400 in display_MAF 2025 anniversary",
+   "width": 2991,
+   "height": 2879
+  }
+ },
+ "modi": {
+  "ok": true,
+  "width": 2200,
+  "height": 1580,
+  "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Prime_Minister_Narendra_Modi_meeting_with_the_Prime_Minister_of_Malaysia%2C_Mr._Anwar_Ibrahim_at_Kuala_Lumpur%2C_in_Malaysia_on_February_08%2C_2026.jpg",
+  "commons": {
+   "license": "GODL-India",
+   "author": "Prime Minister's Office",
+   "date": "2026-02-08",
+   "description": "PM meeting with the Prime Minister of Malaysia, Mr. Anwar Ibrahim at Kuala Lumpur, in Malaysia on February 08, 2026.",
+   "width": 2200,
+   "height": 1580
+  }
+ }
+}
