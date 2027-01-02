@@ -1,0 +1,84 @@
+{
+ "jalili": {
+  "ok": true,
+  "width": 1878,
+  "height": 2400,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/9/97/Saeed_Jalili_12_%28cropped%29_%282%29.jpg"
+ },
+ "mojtaba": {
+  "ok": true,
+  "width": 1365,
+  "height": 2048,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Portrait_of_Mojtaba_Khamenei_%282%29.jpg"
+ },
+ "thaad": {
+  "ok": true,
+  "width": 1500,
+  "height": 1200,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/THAAD_missile_launch_in_2005_-2.jpg"
+ },
+ "narvik": {
+  "ok": true,
+  "width": 2400,
+  "height": 1807,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Buss%2C_Narvik_station_-_20260708_-_08.jpg"
+ },
+ "anwar": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Temu_Anwar_IIUM_15.jpg"
+ },
+ "klia": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Kuala_Lumpur_International_Airport_%2818789311528%29.jpg"
+ },
+ "zahid": {
+  "ok": true,
+  "width": 1153,
+  "height": 1730,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/e/e1/2026_Malacca_state_election_-_BN_results_night_-_20261114_%28127%29_%28dipangkas%29.jpg"
+ },
+ "iium4": {
+  "ok": true,
+  "width": 2400,
+  "height": 1600,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Temu_Anwar_IIUM_04.jpg"
+ },
+ "zaidi": {
+  "ok": true,
+  "width": 1920,
+  "height": 2400,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Secretary_of_War_Pete_Hegseth_hosts_a_bilateral_meeting_with_Iraqi_Prime_Minister_Ali_al-Zaidi_at_the_Pentagon_%2855393734064%29.jpg"
+ },
+ "fad": {
+  "ok": true,
+  "width": 1507,
+  "height": 1152,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/1/17/Fadhlina_Sidek_Meets_Muhammad_Yunus_Kuala_Lumpur_2025-08-13_%28PID-0000373%29.jpg"
+ },
+ "sabahbus": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/0/08/Bus_Sekolah_di_Sabah%2C_Malaysia.jpg"
+ },
+ "chagar": {
+  "ok": true,
+  "width": 2400,
+  "height": 1800,
+  "source": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Bukit_Chagar_flats.jpg"
+ },
+ "saga": {
+  "ok": false,
+  "error": "HTTP 429 (site may block hotlinking — try a referer or another source)",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Proton_Saga_%28MC3%29_02052026.jpg"
+ },
+ "emas": {
+  "ok": false,
+  "error": "HTTP 429 (site may block hotlinking — try a referer or another source)",
+  "source": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%28SGP-Singapore%29_Showcar_Proton_e.MAS_5_No-plate_2026-01-09.jpg"
+ }
+}
